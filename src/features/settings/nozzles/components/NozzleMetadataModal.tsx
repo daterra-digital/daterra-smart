@@ -1,7 +1,7 @@
 // src/features/settings/nozzles/components/NozzleMetadataModal.tsx
 import React, { useState, useEffect, useMemo } from 'react';
 import { X, Check } from 'lucide-react';
-import type { NozzleProfile, TunnelOrientation, UavNozzleMode } from '../../../../schemas/nozzle-profile.schema.ts';
+import { resolveNozzleAtomizationType, type NozzleProfile, type TunnelOrientation, type UavNozzleMode } from '../../../../schemas/nozzle-profile.schema.ts';
 import { EQUIPMENT_TYPES, type EquipmentRecord, type EquipmentType } from '../../../../schemas/equipment.schema.ts';
 import { inferDroneRotorCount } from '../services/nozzleDroneHelpers.ts';
 import { EQUIPMENT_TYPE_LABELS_PT } from '../../../../lib/equipment-math.ts';
@@ -12,6 +12,20 @@ import { inferPrimaryCount, inferSecondaryCount, resizeProfileSlots } from '../s
 import { buildUpdatedMetadataProfile } from '../services/nozzleProfileActions.ts';
 import { getBoomSectorCounts, resizeBoomSlotsBySectorCounts } from '../services/nozzleBoom2dHelpers.ts';
 import { NozzleMetadataGeometryFields } from './NozzleMetadataGeometryFields.tsx';
+import { NozzleAtomizationFields, type NozzleAtomizationDraft } from './NozzleAtomizationFields.tsx';
+
+const toAtomDraft = (p: NozzleProfile): NozzleAtomizationDraft => ({
+  atomizationType: resolveNozzleAtomizationType(p),
+  rotorRpm: String(p.rotorRpm ?? p.uavRotaryRpm ?? 9500),
+  targetVmdUm: String(p.targetVmdUm ?? p.uavTargetDv50Um ?? ''),
+  nominalDv10Um: p.nominalDv10Um ? String(p.nominalDv10Um) : '',
+  nominalDv90Um: p.nominalDv90Um ? String(p.nominalDv90Um) : '',
+  pumpFlowRateLMin: p.pumpFlowRateLMin ? String(p.pumpFlowRateLMin) : '',
+  activeAtomizersCount: String(p.activeAtomizersCount ?? p.activeSlotsCount ?? 4),
+  recommendedFlightSpeedMs: p.recommendedFlightSpeedMs ? String(p.recommendedFlightSpeedMs) : '',
+  recommendedSwathWidthM: p.recommendedSwathWidthM ? String(p.recommendedSwathWidthM) : ''
+});
+const optNum = (s: string): number | undefined => { const n = Number(s); return s.trim() && Number.isFinite(n) && n > 0 ? n : undefined; };
 
 interface NozzleMetadataModalProps {
   isOpen: boolean;
@@ -41,23 +55,21 @@ export const NozzleMetadataModal: React.FC<NozzleMetadataModalProps> = ({
   const [tunnelOrientation, setTunnelOrientation] = useState<TunnelOrientation>('BOTH');
   const [rotorCount, setRotorCount] = useState<4 | 6 | 8>(6);
   const [uavMode, setUavMode] = useState<UavNozzleMode>('HYDRAULIC');
+  const [atomDraft, setAtomDraft] = useState<NozzleAtomizationDraft>(() => toAtomDraft(profile));
   const [airAssisted, setAirAssisted] = useState<boolean>(true);
   const [keypadTarget, setKeypadTarget] = useState<MetadataKeypadTarget>(null);
 
   useEffect(() => {
     if (!isOpen) return;
     const initPrimary = inferPrimaryCount(profile.equipmentType, profile.slots, profile.boomSectors);
-    setName(profile.name);
-    setEquipmentType(profile.equipmentType);
-    setEquipmentId(profile.equipmentId || '');
-    setPressure(profile.referencePressureBar);
-    setPrimaryCount(initPrimary);
+    setName(profile.name); setEquipmentType(profile.equipmentType); setEquipmentId(profile.equipmentId || '');
+    setPressure(profile.referencePressureBar || 3); setPrimaryCount(initPrimary);
     setSecondaryCount(inferSecondaryCount(profile.equipmentType, profile.slots, profile.pneumaticNozzlesPerArm));
     setSectorCounts(profile.equipmentType === '2D_HORIZONTAL' ? getBoomSectorCounts(profile.slots, initPrimary) : [5, 5, 5]);
     setThreeDSectors(profile.threeDSectors === 6 ? 6 : profile.threeDSectors === 4 ? 4 : 2);
-    setTunnelOrientation(profile.tunnelOrientation ?? 'BOTH');
-    setRotorCount(inferDroneRotorCount(profile.slots));
-    setUavMode(profile.uavMode ?? 'HYDRAULIC');
+    setTunnelOrientation(profile.tunnelOrientation ?? 'BOTH'); setRotorCount(inferDroneRotorCount(profile.slots));
+    setUavMode(profile.uavMode ?? (resolveNozzleAtomizationType(profile) === 'centrifugal_cda' ? 'ROTARY_CDA' : 'HYDRAULIC'));
+    setAtomDraft(toAtomDraft(profile));
     setAirAssisted(profile.equipmentType === '2D_HORIZONTAL' ? Boolean(profile.airAssisted) : profile.airAssisted !== false);
   }, [isOpen, profile]);
 
@@ -110,7 +122,12 @@ export const NozzleMetadataModal: React.FC<NozzleMetadataModalProps> = ({
         : profile.slots;
 
     onSave(buildUpdatedMetadataProfile(profile, {
-      name, equipmentType, equipmentId, equipmentName: selectedEq?.name, pressure, airAssisted: supportsAir ? airAssisted : undefined, boomSectors: isBoom2D ? primaryCount : undefined, threeDSectors: is3dFan ? threeDSectors : undefined, tunnelOrientation: isTunnel3d ? tunnelOrientation : undefined, pneumaticArms: isPneumatic3d ? primaryCount : undefined, pneumaticNozzlesPerArm: isPneumatic3d ? secondaryCount : undefined, cannonDeflectorCount: isCannon3d ? secondaryCount : undefined, uavMode: isDroneUav ? uavMode : undefined, slots: baseSlots
+      name, equipmentType, equipmentId, equipmentName: selectedEq?.name, pressure,
+      atomizationType: atomDraft.atomizationType, rotorRpm: optNum(atomDraft.rotorRpm), targetVmdUm: optNum(atomDraft.targetVmdUm),
+      nominalDv10Um: optNum(atomDraft.nominalDv10Um), nominalDv90Um: optNum(atomDraft.nominalDv90Um),
+      pumpFlowRateLMin: optNum(atomDraft.pumpFlowRateLMin), activeAtomizersCount: optNum(atomDraft.activeAtomizersCount) ? Math.round(Number(atomDraft.activeAtomizersCount)) : undefined,
+      recommendedFlightSpeedMs: optNum(atomDraft.recommendedFlightSpeedMs), recommendedSwathWidthM: optNum(atomDraft.recommendedSwathWidthM),
+      airAssisted: supportsAir ? airAssisted : undefined, boomSectors: isBoom2D ? primaryCount : undefined, threeDSectors: is3dFan ? threeDSectors : undefined, tunnelOrientation: isTunnel3d ? tunnelOrientation : undefined, pneumaticArms: isPneumatic3d ? primaryCount : undefined, pneumaticNozzlesPerArm: isPneumatic3d ? secondaryCount : undefined, cannonDeflectorCount: isCannon3d ? secondaryCount : undefined, uavMode: isDroneUav ? uavMode : undefined, slots: baseSlots
     }));
     onClose();
   };
@@ -130,14 +147,23 @@ export const NozzleMetadataModal: React.FC<NozzleMetadataModalProps> = ({
           </div>
           <SearchableRoundedDropdown label="Equipamento Associado (Opcional)" value={selectedEqOption.label} selectedId={equipmentId} options={equipmentOptions} onSelectOption={(opt) => { setEquipmentId(opt.id); const found = equipments.find((e) => e.id === opt.id); if (found) setEquipmentType(found.type); }} onClear={equipmentId ? () => setEquipmentId('') : undefined} />
           <SearchableRoundedDropdown label="Tipologia de Pulverização" required value={EQUIPMENT_TYPE_LABELS_PT[equipmentType]} selectedId={equipmentType} options={typologyOptions} disabled={Boolean(equipmentId)} disabledHint="Tipologia sincronizada com o equipamento associado" onSelectOption={(opt) => { const next = opt.id as EquipmentType; setEquipmentType(next); if (next === '3D_CANNON' && profile.equipmentType !== '3D_CANNON') { setPrimaryCount(6); setSecondaryCount(2); } if (next === 'MANUAL_LANCE' && profile.equipmentType !== 'MANUAL_LANCE') setPrimaryCount(6); }} />
+          <NozzleAtomizationFields
+            draft={atomDraft}
+            onChange={(patch) => {
+              setAtomDraft((prev) => ({ ...prev, ...patch }));
+              if (patch.atomizationType) setUavMode(patch.atomizationType === 'centrifugal_cda' ? 'ROTARY_CDA' : 'HYDRAULIC');
+            }}
+          />
           <NozzleMetadataGeometryFields
             pressure={pressure} primaryCount={primaryCount} sectorCounts={sectorCounts} threeDSectors={threeDSectors} airAssisted={airAssisted}
             isBoom2D={isBoom2D} is3dFan={is3dFan} isTunnel3d={isTunnel3d} isPneumatic3d={isPneumatic3d} isCannon3d={isCannon3d} isDroneUav={isDroneUav} isManualLance={isManualLance}
-            rotorCount={rotorCount} uavMode={uavMode} secondaryCount={secondaryCount} tunnelOrientation={tunnelOrientation} supportsAir={supportsAir}
+            rotorCount={rotorCount} uavMode={uavMode} isCentrifugalCda={atomDraft.atomizationType === 'centrifugal_cda'} secondaryCount={secondaryCount} tunnelOrientation={tunnelOrientation} supportsAir={supportsAir}
             onOpenPressureKeypad={() => setKeypadTarget({ kind: 'pressure' })} onOpenCountKeypad={() => setKeypadTarget({ kind: 'primaryCount' })} onOpenSecondaryKeypad={() => setKeypadTarget({ kind: 'secondaryCount' })} onOpenSectorKeypad={(sectorIdx) => setKeypadTarget({ kind: 'sectorCount', sectorIdx })}
             onStepCount={(delta) => syncSectorsCount(isDroneUav ? Math.max(2, Math.min(12, primaryCount + delta)) : primaryCount + delta)} onStepSecondaryCount={(delta) => setSecondaryCount((prev) => Math.max(isCannon3d ? 0 : 1, Math.min(6, prev + delta)))}
             onStepSectorCount={(idx, delta) => setSectorCounts((prev) => prev.map((c, i) => (i === idx ? Math.max(1, Math.min(30, c + delta)) : c)))}
-            onChangeArms={(arms) => setPrimaryCount(arms)} onChangeThreeDSectors={setThreeDSectors} onChangeTunnelOrientation={setTunnelOrientation} onChangeRotorCount={setRotorCount} onChangeUavMode={setUavMode} onChangeAirAssisted={setAirAssisted}
+            onChangeArms={(arms) => setPrimaryCount(arms)} onChangeThreeDSectors={setThreeDSectors} onChangeTunnelOrientation={setTunnelOrientation} onChangeRotorCount={setRotorCount}
+            onChangeUavMode={(m) => { setUavMode(m); setAtomDraft((prev) => ({ ...prev, atomizationType: m === 'ROTARY_CDA' ? 'centrifugal_cda' : 'hydraulic' })); }}
+            onChangeAirAssisted={setAirAssisted}
           />
         </div>
 

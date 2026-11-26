@@ -14,12 +14,13 @@ import { CultureSection } from '../features/perfis/components/CultureSection';
 import { EquipmentSection } from '../features/settings/equipment/EquipmentSection';
 import { NozzleSection } from '../features/settings/nozzles/NozzleSection';
 import { CalibrationSection } from '../features/perfis/components/calibration/CalibrationSection';
+import { ComplianceReportsSection } from '../features/compliance-reports/ComplianceReportsSection';
 import {
   buildEquipmentPayload,
   INITIAL_EQUIPMENT_FORM
 } from '../features/perfis/services/explorationFormHelpers';
 
-export type ProfileTab = 'cultura' | 'equipamento' | 'bicos' | 'calibracao';
+export type ProfileTab = 'cultura' | 'equipamento' | 'bicos' | 'calibracao' | 'relatorios';
 
 export interface ExplorationViewProps {
   embedded?: boolean;
@@ -1005,6 +1006,14 @@ export const ExplorationView: React.FC<ExplorationViewProps> = ({
             setActiveTab('bicos');
             window.scrollTo({ top: 0, behavior: 'smooth' });
           }}
+        />
+      )}
+
+      {activeTab === 'relatorios' && (
+        <ComplianceReportsSection
+          userId={effectiveUserId}
+          notifySaved={notifySaved}
+          failValidation={failValidation}
         />
       )}
 

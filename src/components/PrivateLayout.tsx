@@ -162,7 +162,7 @@ export const PrivateLayout: React.FC = () => {
         <Outlet />
       </main>
 
-      {!isCalculatorActive && !isAssistenteActive && (
+      {!isAssistenteActive && (
         <div className="mobile-content-spacing md:pb-0">
           <Footer />
         </div>

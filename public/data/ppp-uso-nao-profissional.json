@@ -1,0 +1,4426 @@
+[
+  {
+    "apv_acm": "AV 2083",
+    "nome_comercial": "ACARAME 13 SL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "bbc95da6-951a-4c53-861b-2740310f0a4d",
+          "nome_comum_iso": "ácidos gordos (na forma de sais de potássio)",
+          "cas_number": "109-52-4",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 130.4,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "VIORYL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2022-12-02",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Inseticida",
+    "classificacao_toxicologica": "Atenção; P305+P351+P338; P337+P313; P501b; EUH208; H319; SPgPT4; P280; H412; P264; P270; SPe3; SPe8PT1; SPgPT1; SPgPT3; SP1; EUH401; EUH210; SPgPT5; SPoPT6; SPPT9; SPo5; P102; SPoPT5",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1190",
+    "nome_comercial": "ALEAVI",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 500,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "CERTBEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-06-13",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; SPoPT6; P102; P305+P351+P338; P337+P313; SPPT9; P501b; P262; P101; H319; P270; SPgPT1; EUH401; SP1; P103; SPgPT4",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0437",
+    "nome_comercial": "ARMICARB JARDIM",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e90f8453-db71-4a4e-b399-dee1f71f08c4",
+          "nome_comum_iso": "hidrogenocarbonato de potássio",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 850,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "CERTBEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-09-27",
+      "validade_dossier": "2027-07-01",
+      "limite_comercializacao": "2028-01-01",
+      "limite_aplicacao": "2029-01-01"
+    },
+    "tipo_formulacao": "SP",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "SPoPT5; P501b; P270; P262; P261; EUH401; P102; SPgPT1; SPgPT4; SPo5; SPPT9; SP1; SPe3",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2543",
+    "nome_comercial": "AURAN'CIEL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "459600cb-85fa-4d28-99ed-d8dd8c3d4862",
+          "nome_comum_iso": "óleo de laranja",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 60,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "VIVAGRO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-06-03",
+      "validade_dossier": "2027-04-30",
+      "limite_comercializacao": "2027-10-30",
+      "limite_aplicacao": "2028-10-30"
+    },
+    "tipo_formulacao": "ME",
+    "categoria_fitossanitaria": "Acaricida, Fungicida, Inseticida",
+    "classificacao_toxicologica": "Atenção; P280; P103; P501b; P262; P271; P102; P305+P351+P338; P312; P337+P313; SPgPT3; P304+P340; P261; H332; SPPT9; SPoPT5; EUH208; P264; EUH401; SP1; H319; SPgPT1; SPe8; SPe3; SPgPT4",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0576",
+    "nome_comercial": "AXIENDO CONCENTRADO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "eb6d54c8-e878-43c7-96da-8272b0807359",
+          "nome_comum_iso": "lambda-cialotrina",
+          "cas_number": "91465-08-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.75,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "Syngenta",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-11-21",
+      "validade_dossier": "2027-03-31",
+      "limite_comercializacao": "2027-09-30",
+      "limite_aplicacao": "2028-09-30"
+    },
+    "tipo_formulacao": "ME",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "Atenção; SPgPT4; SPgPT1; SPePT8; P101; H302; P103; P102; P262; P270; P264; H290; EUH208; EUH401; SPoPT5; SPPT9; SPePT6; SPe8; SP1; P501b; P391; P301+P312; H410",
+    "pictogramas_clp": [
+      "GHS07",
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0523",
+    "nome_comercial": "AXIENDO RTU",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "eb6d54c8-e878-43c7-96da-8272b0807359",
+          "nome_comum_iso": "lambda-cialotrina",
+          "cas_number": "91465-08-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.015,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "Syngenta",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-11-08",
+      "validade_dossier": "2027-03-31",
+      "limite_comercializacao": "2027-09-30",
+      "limite_aplicacao": "2028-09-30"
+    },
+    "tipo_formulacao": "ME",
+    "categoria_fitossanitaria": "Inseticida",
+    "classificacao_toxicologica": "Atenção; P501b; P270; P262; H302; H411; P101; SPePT6; SPePT8; SPe8; SPPT5; P102; EUH208; P391; EUH401; SPgPT1; SPgPT4; SP1",
+    "pictogramas_clp": [
+      "GHS09",
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0998",
+    "nome_comercial": "Beloukha Garden",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 500,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "CERTBEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2017-08-25",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; P305+P351+P338; P270; P262; P103; P102; H319; EUH401; SPgPT1; SPPT9; SPoPT6; SP1; P501b; SPgPT4; P101; P337+P313",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2354",
+    "nome_comercial": "Turbopads Jardim",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "FRU-DEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-03-25",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P102; P103; P270; P301+P310; P101; EUH401; SPPT5; SPgPT4; SPgPT1; SP1; SPgPT3; P501b",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1650",
+    "nome_comercial": "BIO COMBO AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "f6d86245-b12e-46fe-bb60-4b131a2c3284",
+          "nome_comum_iso": "enxofre",
+          "cas_number": "7704-34-9",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 4,
+        "unidade_concentracao": "g/L",
+        "equivalente_elemento_puro": 4,
+        "unidade_elemento_puro": "g/L S"
+      },
+      {
+        "substancia": {
+          "id_interno": "bbc95da6-951a-4c53-861b-2740310f0a4d",
+          "nome_comum_iso": "ácidos gordos (na forma de sais de potássio)",
+          "cas_number": "109-52-4",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-07-06",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Acaricida, Fungicida, Inseticida",
+    "classificacao_toxicologica": "EUH401; P101; P270; SPo5; SPPT5; EUH208; P501b; SPgPT3; SPgPT4; SPgPT1; SPe3PT2; SP1; P103; P102; SPgPT5",
+    "natureza_quimica": "INORGANICO",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1831",
+    "nome_comercial": "BIO FUNGICIDA STOP",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e90f8453-db71-4a4e-b399-dee1f71f08c4",
+          "nome_comum_iso": "hidrogenocarbonato de potássio",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 4.25,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "ANL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-09-01",
+      "validade_dossier": "2037-10-31",
+      "limite_comercializacao": "2038-04-30",
+      "limite_aplicacao": "2039-04-30"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "P101; P102; P103; P261; P262; P270; P501b; SP1; EUH401; SPe3; SPoPT5; SPgPT1; SPgPT3; EUH210; SPgPT4",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1217",
+    "nome_comercial": "BIO POLYSECT PRONTO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "7daac3d5-6559-4232-9ab7-8a9f03e770b4",
+          "nome_comum_iso": "óleo de colza",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 16.9,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-07-26",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "SPgPT1; SPe3; P101; P102; SP000; SP1; P103; P270; P501b; EUH401; SPPT9; SPe8; SP000",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1218",
+    "nome_comercial": "BIO POLYSECT SL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "7daac3d5-6559-4232-9ab7-8a9f03e770b4",
+          "nome_comum_iso": "óleo de colza",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 777,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-07-26",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "P103; P501b; EUH401; SPe3; SPe8; SP1; SPPT9; SP000; SPgPT1; SP1; P270; P102; SP000; P101",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2180",
+    "nome_comercial": "BIOX-M AMATEUR",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "7c969075-0d6d-45ce-ae3b-eff79fb375f0",
+          "nome_comum_iso": "óleo de hortelã",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 286,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "XEDA",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2023-09-28",
+      "validade_dossier": "2027-01-31",
+      "limite_comercializacao": "2027-07-31",
+      "limite_aplicacao": "2028-07-31"
+    },
+    "tipo_formulacao": "VP",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "P101; P103; P261; P262; P270; P501b; EUH401; SP1; SPgPT1; SPgPT4; SPgPT6; SPPT9",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1189",
+    "nome_comercial": "BROMORY",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 500,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "CERTBEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-06-13",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; P337+P313; SPPT9; SPgPT1; P262; EUH401; SP1; P103; P101; P305+P351+P338; P102; H319; SPgPT4; SPoPT6; P501b; P270",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0785",
+    "nome_comercial": "COMPO Antilesmas",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 12.5,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2016-01-04",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P262; P101; P102; SPgPT1; SPPT9; SP1; EUH401; P501b; P270",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2185",
+    "nome_comercial": "COMPO BIO Inseticida Polivalente",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "7daac3d5-6559-4232-9ab7-8a9f03e770b4",
+          "nome_comum_iso": "óleo de colza",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 15.27,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2023-11-03",
+      "validade_dossier": "2027-12-15",
+      "limite_comercializacao": "2028-06-15",
+      "limite_aplicacao": "2029-06-15"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Acaricida, Inseticida",
+    "classificacao_toxicologica": "P101; P270; EUH208; P501b; P103; P102; SP1; SPgPT1; EUH401; P260; P262; SPPT9; SPoPT5; SPgPT4; SPe3",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2353",
+    "nome_comercial": "COMPO DELTRA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.01,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "ALBTKI",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-03-24",
+      "validade_dossier": "2027-08-15",
+      "limite_comercializacao": "2028-02-15",
+      "limite_aplicacao": "2029-02-15"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "Atenção; EUH401; SPPT9; SPgPT4; SPgPT1; SPePT8; SPePT6; SPe8; SP1; H410; P101; P103; P270; P262; P391; P501b; P261",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1943",
+    "nome_comercial": "COMPO Fazilo Insecticida Ação Total",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "a6dc94c3-76b0-4916-8fd4-a4156d359780",
+          "nome_comum_iso": "piretrinas",
+          "cas_number": "8003-34-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.2,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "9f2ef54b-e594-4d76-a280-8f59dea5ad1c",
+          "nome_comum_iso": "abamectina",
+          "cas_number": "71751-41-2",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.015,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2022-02-15",
+      "validade_dossier": "2027-04-30",
+      "limite_comercializacao": "2027-10-31",
+      "limite_aplicacao": "2028-10-31"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Acaricida",
+    "classificacao_toxicologica": "P391; P261; P103; P102; H411; P501b; EUH401; SPgPT1; P262; P270; SPgPT4; SPPT9; SPoPT5; P101; SP1",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2256",
+    "nome_comercial": "COMPO Fazilo Insecticida Ação Total Aerosol",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "9f2ef54b-e594-4d76-a280-8f59dea5ad1c",
+          "nome_comum_iso": "abamectina",
+          "cas_number": "71751-41-2",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.015,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "a6dc94c3-76b0-4916-8fd4-a4156d359780",
+          "nome_comum_iso": "piretrinas",
+          "cas_number": "8003-34-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.2,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2024-08-02",
+      "validade_dossier": "2027-06-15",
+      "limite_comercializacao": "2027-12-15",
+      "limite_aplicacao": "2028-12-15"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Acaricida",
+    "classificacao_toxicologica": "P101; SPPT9; SP1; SPo5; SPgPT4; SPgPT1; EUH401; P262; P102; P103; P270; P391; P501b; H411; P261",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2111",
+    "nome_comercial": "COMPO Herbistop Herbicida Concentrado",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 237.59,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2023-01-26",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; H319; SPoPT5; P262; SP1; SPgPT4; SPe4; SPPT9; P101; P102; P270; P261; EUH401; P501b; SPePT6; SPe3; SPgPT1",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0463",
+    "nome_comercial": "DUAXO FUNGICIDA POLIVALENTE",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "da983beb-2f64-4218-b4a0-1969bca90c4e",
+          "nome_comum_iso": "difenoconazol",
+          "cas_number": "119446-68-3",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.167,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-07-04",
+      "validade_dossier": "2027-07-04",
+      "limite_comercializacao": "2028-01-04",
+      "limite_aplicacao": "2029-01-04"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "SPPT9; SP1; P102; P103; P270; P501a; EUH210; EUH401; SPgPT1; SP000",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0515",
+    "nome_comercial": "DUAXO FUNGICIDA POLIVALENTE CONCENTRADO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "da983beb-2f64-4218-b4a0-1969bca90c4e",
+          "nome_comum_iso": "difenoconazol",
+          "cas_number": "119446-68-3",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 16.7,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-09-16",
+      "validade_dossier": "2027-09-16",
+      "limite_comercializacao": "2028-03-16",
+      "limite_aplicacao": "2029-03-16"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "P102; P270; P501a; EUH401; SPgPT1; SP1; SPe3; SPPT9; SP000; H412; P103",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1075",
+    "nome_comercial": "FAZILO INSECTICIDA NATURAL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "9f2ef54b-e594-4d76-a280-8f59dea5ad1c",
+          "nome_comum_iso": "abamectina",
+          "cas_number": "71751-41-2",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.015,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "a6dc94c3-76b0-4916-8fd4-a4156d359780",
+          "nome_comum_iso": "piretrinas",
+          "cas_number": "8003-34-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.2,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2017-12-06",
+      "validade_dossier": "2027-12-06",
+      "limite_comercializacao": "2028-06-06",
+      "limite_aplicacao": "2029-06-06"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Acaricida",
+    "classificacao_toxicologica": "H411; P102; SPPT9; SPoPT5; SP1; SPgPT1; SP000; EUH401; P501b; P391; P270; P262; P261; P103; P101",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0773",
+    "nome_comercial": "FEED & WEED MAX",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "08acc817-ed5d-43a4-8b8a-855d02c64dc2",
+          "nome_comum_iso": "dicamba",
+          "cas_number": "1918-00-9",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1.2,
+        "unidade_concentracao": "g/kg"
+      },
+      {
+        "substancia": {
+          "id_interno": "2252dec7-a43d-455c-8360-2909a09f847e",
+          "nome_comum_iso": "2,4-D",
+          "cas_number": "94-75-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 8,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2016-01-04",
+      "validade_dossier": "2027-12-31",
+      "limite_comercializacao": "2028-06-30",
+      "limite_aplicacao": "2029-06-30"
+    },
+    "tipo_formulacao": "GR",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "P101; P102; P103; P261; P262; P270; EUH401; SP1; SPPT9; SPgPT4; SPgPT1; EUH208; P501b",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0225",
+    "nome_comercial": "FERRAMOL ANTI LIMACOS",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 7,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "Neudorff",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2011-12-12",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPgPT1; SP1; SPPT9; SPgPT4; EUH401; P501b; P270; P262; P103; P102; P101",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1415",
+    "nome_comercial": "FERREX JARDIM",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "FRU-DEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2019-08-26",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPgPT1; SPgPT4; SP000; EUH401; EUH210; P301+P310; P270; P103; P102; SP1; SPPT5",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2576",
+    "nome_comercial": "FERRIFORCE LESMAS E CARACÓIS",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 29.7,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SHAESP",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-09-21",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "GB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPoPT6; SPgPT3; P103; P501b; P101; SPPT9; SPgPT4; SP1; P270; SPgPT1; P261; P273; EUH401; P262; P102; SPoPT4",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1990",
+    "nome_comercial": "FERRIMAX",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 8.1,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SANGOSSE",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2022-05-25",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPPT9; SPgPT4; SPgPT3; SPgPT1; SP1; EUH401; P501b; P270; P262; P103; P102; P101; P273",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2140",
+    "nome_comercial": "FERRONITE",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "DOFF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2023-05-10",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P101; P102; P262; P264; P270; P405; P501b; EUH401; SP1; SPgPT1; SPgPT3; SPPT9",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1906",
+    "nome_comercial": "FLUROKEY",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "b0a1be99-7924-4f4e-9f37-084fef4fea4c",
+          "nome_comum_iso": "fluroxipir (na forma de éster metilheptílico)",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 200,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "IQKEY",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-12-06",
+      "validade_dossier": "2027-12-31",
+      "limite_comercializacao": "2028-06-30",
+      "limite_aplicacao": "2029-06-30"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; EUH401; P391; P103; P261; P102; P101; P262; P270; P501b; SP1; SPe2; SPgPT4; SPoPT5; EUH208; SPe3; H410; SPPT9; SPgPT1",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2370",
+    "nome_comercial": "GRANET ANTIGERME",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "10b67177-cb4d-47ac-99bb-8f958bcc67b2",
+          "nome_comum_iso": "hidrazida maleica (na forma de sal de potássio)",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 180,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "AGROPAME",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-04-24",
+      "validade_dossier": "2033-10-31",
+      "limite_comercializacao": "2034-04-30",
+      "limite_aplicacao": "2035-04-30"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Fitorregulador",
+    "classificacao_toxicologica": "EUH401; SPPT1; SPoPT5; SPgPT4; SPgPT1; SP1; EUH208; P501b; P101; P102; P262; P261; P270; P103; H412",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1081",
+    "nome_comercial": "HELISTAR",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SANGOSSE",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2017-12-15",
+      "validade_dossier": "2027-05-31",
+      "limite_comercializacao": "2027-11-30",
+      "limite_aplicacao": "2028-11-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P262; SPe5; SPe6; SPgPT1; SPPT2; SP1; SPe4; P102; P270; EUH208; EUH401; P501b; P261; SPgPT4",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2453",
+    "nome_comercial": "HERBICLAIR",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "b0a1be99-7924-4f4e-9f37-084fef4fea4c",
+          "nome_comum_iso": "fluroxipir (na forma de éster metilheptílico)",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 200,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "IQKEY",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-12-15",
+      "validade_dossier": "2027-12-31",
+      "limite_comercializacao": "2028-06-30",
+      "limite_aplicacao": "2029-06-30"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; SPPT9; P101; P102; EUH208; P103; SPe3; P261; P270; P391; H410; P501b; SP1; SPe2; SPgPT1; SPgPT4; SPoPT5; P262",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2228",
+    "nome_comercial": "IKEBANA INSECTICIDA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.01,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "ALBTKI",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2024-03-26",
+      "validade_dossier": "2027-08-15",
+      "limite_comercializacao": "2028-02-15",
+      "limite_aplicacao": "2029-02-15"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "Atenção; SPePT6; SPgPT4; SPPT9; SPePT8; SPgPT1; SPe8; SP1; P262; P101; P261; P103; P501b; P391; P270; EUH401; H410",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2530",
+    "nome_comercial": "IKONIK H&G",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "bc721a2a-3577-478d-b704-37d4348f203f",
+          "nome_comum_iso": "piriproxifena",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 100,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "RBAGROEU",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-04-30",
+      "validade_dossier": "2036-07-31",
+      "limite_comercializacao": "2037-01-31",
+      "limite_aplicacao": "2038-01-31"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Fitorregulador",
+    "classificacao_toxicologica": "Atenção; SPe8; SP1; SPe3; SPPT9; SPgPT1; SPgPT4; EUH401; P262; P261; P101; P103; P270; P501b; H410; P102; P391",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1800",
+    "nome_comercial": "INSETICIDA SOLO GR",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "a876a026-7e8a-4879-81c7-0a6cc725204f",
+          "nome_comum_iso": "spinosade",
+          "cas_number": "168316-95-8",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-05-26",
+      "validade_dossier": "2027-04-30",
+      "limite_comercializacao": "2027-10-31",
+      "limite_aplicacao": "2028-10-31"
+    },
+    "tipo_formulacao": "GR",
+    "categoria_fitossanitaria": "Inseticida",
+    "classificacao_toxicologica": "P262; EUH401; P501b; P270; SPgPT3; SPgPT1; SP1; SPgPT4; H412; P101; P102; P103; SPPT9",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2390",
+    "nome_comercial": "IRONITE",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "Vebi",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-06-26",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPgPT3; SP1; SPgPT1; SPgPT4; SPPT9; P501b; P262; P270; P103; P102; P101; EUH401",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1714",
+    "nome_comercial": "KB ANTIMUSGO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e8ac8a19-d8cc-4c10-b990-7c77987a3f7e",
+          "nome_comum_iso": "sulfato de ferro",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 163,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-11-12",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "GR",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "Atenção; H319; H319; SPPT9; P501b; P337+P313; SP1; SPPT9; P102; SPgPT4; SPgPT1; P270; SP1; P102; P337+P313; P305+P351+P338; EUH401; P270; P305+P351+P338; SPgPT4; SPgPT1; P501b; EUH401",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1924",
+    "nome_comercial": "LIMACIDE EVO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SANGOSSE",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2022-01-13",
+      "validade_dossier": "2027-05-31",
+      "limite_comercializacao": "2027-11-30",
+      "limite_aplicacao": "2028-11-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P270; SPe6; P102; SPgPT1; SPgPT4; SPPT2; P262; EUH401; EUH208; P501a; SP1; SPe4; SPe5",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2361",
+    "nome_comercial": "Limafer Jardim",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "FRU-DEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-03-25",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPgPT3; SP1; SPgPT1; SPgPT4; SPPT5; EUH401; P411; P301+P310; P270; P103; P102; P101; P501b",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2149",
+    "nome_comercial": "LIMEX 3",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 30,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2023-06-16",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P101; P102; P103; P262; P270; P501b; EUH401; SP1; SPgPT1; SPgPT3; SPgPT4; SPPT9",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1736",
+    "nome_comercial": "LIMOCIDE J",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "459600cb-85fa-4d28-99ed-d8dd8c3d4862",
+          "nome_comum_iso": "óleo de laranja",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 60,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "VIVAGRO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-12-15",
+      "validade_dossier": "2027-04-30",
+      "limite_comercializacao": "2027-10-31",
+      "limite_aplicacao": "2028-10-31"
+    },
+    "tipo_formulacao": "ME",
+    "categoria_fitossanitaria": "Acaricida, Fungicida, Inseticida",
+    "classificacao_toxicologica": "Atenção; SPe3; SPe8; SPgPT1; H319; H332; SP1; EUH401; P264; EUH208; SPoPT5; SPPT9; SPgPT4; P261; SPgPT3; P103; P501b; P262; P271; P280; P304+P340; P305+P351+P338; P312; P337+P313; P102",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0865",
+    "nome_comercial": "METAREX M",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SANGOSSE",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2016-12-15",
+      "validade_dossier": "2027-05-31",
+      "limite_comercializacao": "2027-11-30",
+      "limite_aplicacao": "2028-11-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P261; P262; P102; P270; P501b; EUH208; EUH401; SP1; SPe5; SPe6; SPePT6; SPgPT1; SPgPT4; SPPT2; SPe4",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0778",
+    "nome_comercial": "NATUREN LIMEX",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2016-01-04",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "GB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPgPT4; SPPT9; SPgPT3; SPgPT1; SP1; EUH401; P501b; P270; P262; P102; P101",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2514",
+    "nome_comercial": "Neudosan® RTU Inseticida Natural",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "bbc95da6-951a-4c53-861b-2740310f0a4d",
+          "nome_comum_iso": "ácidos gordos (na forma de sais de potássio)",
+          "cas_number": "109-52-4",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10.2,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "Neudorff",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-03-27",
+      "validade_dossier": "2027-12-01",
+      "limite_comercializacao": "2028-06-01",
+      "limite_aplicacao": "2029-06-01"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Acaricida, Inseticida",
+    "classificacao_toxicologica": "P103; SPgPT1; P261; P270; P102; P101; SPgPT4; SP1; P501b; SPgPT3; EUH401; P262; SPPT9",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1914",
+    "nome_comercial": "NITIDE JARDIM",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "b0a1be99-7924-4f4e-9f37-084fef4fea4c",
+          "nome_comum_iso": "fluroxipir (na forma de éster metilheptílico)",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 200,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "LAINCO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-12-15",
+      "validade_dossier": "2027-12-31",
+      "limite_comercializacao": "2028-06-30",
+      "limite_aplicacao": "2029-06-30"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; H410; P391; P501b; EUH208; EUH401; SP1; P101; SPgPT4; P102; P261; P262; P270; SPe2; SPe3; SPgPT1; SPoPT5; P103; SPPT9",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2575",
+    "nome_comercial": "PLANTO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 29.7,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SHAESP",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-09-21",
+      "validade_dossier": "2031-12-30",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "GB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPoPT6; SPgPT3; P103; P501b; P101; SPPT9; SPgPT4; SP1; P270; SPgPT1; P261; P273; EUH401; P262; P102; SPoPT4",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1248",
+    "nome_comercial": "Pó de enraizamento",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ce7b7558-ab47-4eff-a236-7d7677c186ed",
+          "nome_comum_iso": "ácido indolilbutírico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 2.5,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "RHIZOPON",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-10-03",
+      "validade_dossier": "2027-05-31",
+      "limite_comercializacao": "2027-11-30",
+      "limite_aplicacao": "2028-11-30"
+    },
+    "tipo_formulacao": "AP",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "SP1; SPPT5; SP000; EUH401; P102; P270; P261; P262",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0193",
+    "nome_comercial": "POLYSECT ULTRA PRONTO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "b583e7a4-6d25-4035-b4dd-a3b6c2b67997",
+          "nome_comum_iso": "acetamipride",
+          "cas_number": "135410-20-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.05,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2010-12-07",
+      "validade_dossier": "2034-02-28",
+      "limite_comercializacao": "2034-08-31",
+      "limite_aplicacao": "2035-08-31"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "P270; P262; P103; P102; P101; P273; P501b; EUH401; SPoPT4; SPo5; SPgPT4; SPgPT1; SPePT8; SPePT6; SPPT5; SPoPT6; SPoPT5; SPe8; SP1; EUH208",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0194",
+    "nome_comercial": "POLYSECT ULTRA SL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "b583e7a4-6d25-4035-b4dd-a3b6c2b67997",
+          "nome_comum_iso": "acetamipride",
+          "cas_number": "135410-20-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 5,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2010-10-20",
+      "validade_dossier": "2034-02-28",
+      "limite_comercializacao": "2034-08-31",
+      "limite_aplicacao": "2035-08-31"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "classificacao_toxicologica": "SPe8; P102; P262; P270; P501b; EUH208; EUH401; SP1; SPePT6; P273; SPgPT1; SPgPT4; SPoPT2; SPoPT4; SPoPT5; SPPT9; P101; SPePT8",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2227",
+    "nome_comercial": "PREV-GARD",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "459600cb-85fa-4d28-99ed-d8dd8c3d4862",
+          "nome_comum_iso": "óleo de laranja",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 61.05,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "OAEU",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2024-03-18",
+      "validade_dossier": "2027-07-31",
+      "limite_comercializacao": "2028-01-31",
+      "limite_aplicacao": "2029-01-31"
+    },
+    "tipo_formulacao": "ME",
+    "categoria_fitossanitaria": "Acaricida, Fungicida, Inseticida",
+    "classificacao_toxicologica": "Atenção; P102; P103; P391; P280; P501b; P337+P313; EUH401; SPoPT6; P270; EUH208; P305+P351+P338; P101; H319; SPgPT4; P302+P352; P264; SPe3; SPoPT4; SPoPT5; SP1; SPe8; SPPT9; SPgPT1; SPgPT3; H315; H411",
+    "pictogramas_clp": [
+      "GHS07",
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0507",
+    "nome_comercial": "PROTECT GARDEN Fungicida Sistémico WG",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "3605035d-fc17-4462-957e-3e1bbf312bd0",
+          "nome_comum_iso": "fosetil (na forma de sal de alumínio)",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 746,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2016-03-29",
+      "validade_dossier": "2027-04-30",
+      "limite_comercializacao": "2027-10-31",
+      "limite_aplicacao": "2028-10-31"
+    },
+    "tipo_formulacao": "WG",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "Atenção; SP1; SPPT9; EUH401; P305+P351+P338; H319; P337+P313; P501b; SPgPT1; EUH210; P102; P261; P262; P264; SPoPT6; SPgPT4; P280; P270",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0235",
+    "nome_comercial": "PROTECT GARDEN Insecticida AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "Deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.0075,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2012-02-23",
+      "validade_dossier": "2027-02-23",
+      "limite_comercializacao": "2027-08-23",
+      "limite_aplicacao": "2028-08-23"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Inseticida",
+    "classificacao_toxicologica": "Atenção; P102; P301+P310; SP1; SPePT6; SP000; SPPT9; EUH401; H410; SPgPT1; P501b; P103; P261; P262; P270; EUH208",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1002",
+    "nome_comercial": "PROTECT GARDEN INSECTICIDA CHOQUE EW",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 15,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-08-21",
+      "validade_dossier": "2027-10-31",
+      "limite_comercializacao": "2028-04-30",
+      "limite_aplicacao": "2029-04-30"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Inseticida, Repelente",
+    "classificacao_toxicologica": "Atenção; SPe3; P391; SPgPT4; SPoPT4; P261; P102; P270; P262; P501b; EUH401; SPoPT6; SPe8; SPoPT5; SPPT9; SPgPT1; SPe3; EUH208; P103; P101; SPo2; P273; SP1; H410",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1508",
+    "nome_comercial": "RAPIDERBA AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 43.06,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-01-13",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "P270; P501b; P102; P103; EUH401; SP1; SPgPT1; SPgPT4; SPPT9",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1827",
+    "nome_comercial": "RAPIDERBA ULTRA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 565.49,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-08-19",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; EUH401; P501b; SPPT9; P337+P313; P102; H412; H319; P302+P352; P280; P305+P351+P338; P362+P364; SPgPT5; H315; SPgPT1; P332+P313; P264; SPgPT4; SP1; P270",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1703",
+    "nome_comercial": "RAPIDINSECT",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "a6dc94c3-76b0-4916-8fd4-a4156d359780",
+          "nome_comum_iso": "piretrinas",
+          "cas_number": "8003-34-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 7,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "7daac3d5-6559-4232-9ab7-8a9f03e770b4",
+          "nome_comum_iso": "óleo de colza",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 700,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-10-23",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Acaricida",
+    "classificacao_toxicologica": "Atenção; SP000; SP1; P101; P103; SPPT9; P234; P262; P270; P391; EUH401; H410; P102; P501b; SPoPT5; SPe8; SPgPT1; SPgPT4",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1893",
+    "nome_comercial": "RAPIDINSECT SPRAY",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "7daac3d5-6559-4232-9ab7-8a9f03e770b4",
+          "nome_comum_iso": "óleo de colza",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "a6dc94c3-76b0-4916-8fd4-a4156d359780",
+          "nome_comum_iso": "piretrinas",
+          "cas_number": "8003-34-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.1,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-11-19",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Acaricida",
+    "classificacao_toxicologica": "SPoPT5; SPPT9; SPo5; SP1; SPe8; P102; P261; SPgPT3; EUH208; P501b; P270; P262; SPgPT1; SPgPT6; P103; H412; P101",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1268",
+    "nome_comercial": "Sanium Pin",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "86bfa6df-06eb-4210-b221-16a530a0bf96",
+          "nome_comum_iso": "flupiradifurona",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-11-09",
+      "validade_dossier": "2027-12-09",
+      "limite_comercializacao": "2028-06-09",
+      "limite_aplicacao": "2029-06-09"
+    },
+    "tipo_formulacao": "PR",
+    "categoria_fitossanitaria": "Inseticida",
+    "classificacao_toxicologica": "SPgPT4; SPePT6; SPPT9; SPgPT1; P273; H411; P102; P262; SPePT8; P270; P391; P501b; EUH401; SP1",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1731",
+    "nome_comercial": "SANIUM SPRAY",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "86bfa6df-06eb-4210-b221-16a530a0bf96",
+          "nome_comum_iso": "flupiradifurona",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.08,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-12-15",
+      "validade_dossier": "2027-12-09",
+      "limite_comercializacao": "2028-06-09",
+      "limite_aplicacao": "2029-06-09"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Inseticida",
+    "classificacao_toxicologica": "SPPT9; SPoPT5; SPgPT4; SP1; SPePT6; SPePT7; SPgPT1; SPo5; EUH401; EUH208; P501b; P273; P270; P262; P261; P103; P102; P101",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1710",
+    "nome_comercial": "Sanium® 25SL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "86bfa6df-06eb-4210-b221-16a530a0bf96",
+          "nome_comum_iso": "flupiradifurona",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-11-10",
+      "validade_dossier": "2027-12-09",
+      "limite_comercializacao": "2028-06-09",
+      "limite_aplicacao": "2029-06-09"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Inseticida",
+    "classificacao_toxicologica": "P273; P270; H411; SP1; SPPT9; SPePT7; SPePT8; SPgPT1; SPgPT4; EUH401; SPo5; SPoPT5; P261; P262; SPePT6; P501b; P391; P101; P102; P103",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1601",
+    "nome_comercial": "SAVIAL DIRECT",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ad2d3f31-d32f-4f68-820a-a5cb7c93c502",
+          "nome_comum_iso": "fosfonatos de potássio",
+          "cas_number": "13977-65-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1.275,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "LAINCO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-04-29",
+      "validade_dossier": "2027-09-30",
+      "limite_comercializacao": "2028-03-31",
+      "limite_aplicacao": "2029-03-31"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "SPgPT4; P264; P270; P102; SPPT9; SPgPT1; SP1; EUH401; SPoPT2; SPoPT5; P501b; P103",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2501",
+    "nome_comercial": "SEITHOR COMPACT",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 550,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SEIPASA",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-03-05",
+      "validade_dossier": "2027-12-01",
+      "limite_comercializacao": "2028-06-01",
+      "limite_aplicacao": "2029-06-01"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; SP1; SPe8; SPgPT4; SPgPT1; SPoPT5; EUH401; P280; P264; P337+P313; P305+P351+P338; P501a; P270; P103; P101; H412; P102; H319; SPPT9",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2563",
+    "nome_comercial": "SEITHOR RTU",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 28.5,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SEIPASA",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-08-18",
+      "validade_dossier": "2027-12-01",
+      "limite_comercializacao": "2028-06-01",
+      "limite_aplicacao": "2029-06-01"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "SPe3; SP1; SPPT1; SPgPT4; SPgPT1; P270; P262; P261; P501b; P501b; EUH401; P102",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1640",
+    "nome_comercial": "Solabiol Herbicida Natural Concentrado",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 250,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-07-01",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "SPgPT4; SPgPT1; SP1; EUH401; P270; P262; P260; SPoPT5; P103; H412; P101; P102; SPPT9; P501b",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1768",
+    "nome_comercial": "Solabiol Herbicida Total",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "e44b1de1-b1b1-4f66-a562-52d7cf81e81c",
+          "nome_comum_iso": "ácido pelargónico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 30,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-03-11",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "EUH208; P501b; P270; P102; SPPT9; SP1; EUH401; SPgPT1; SPgPT4",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0234",
+    "nome_comercial": "SOLABIOL Herbicida Total Natural AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "dceca286-2e61-4a99-8ba8-8df0da76d87b",
+          "nome_comum_iso": "ácidos gordos (C8-C10) (na forma de sais de amónio)",
+          "cas_number": "109-52-4",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 29.7,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2011-10-04",
+      "validade_dossier": "2027-10-04",
+      "limite_comercializacao": "2028-04-04",
+      "limite_aplicacao": "2029-04-04"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "Atenção; SP1; SPgPT1; SPoPT5; SPoPT6; SPPT9; EUH401; P261; P270; SPoPT4; P262; P280; P305+P351+P338; P102; H319; P501b; P337+P313",
+    "pictogramas_clp": [
+      "GHS07"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2154",
+    "nome_comercial": "SOUF AZUMO JARDIM",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "f6d86245-b12e-46fe-bb60-4b131a2c3284",
+          "nome_comum_iso": "enxofre",
+          "cas_number": "7704-34-9",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 800,
+        "unidade_concentracao": "g/kg",
+        "equivalente_elemento_puro": 800,
+        "unidade_elemento_puro": "g/kg S"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "AFEPASA",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2023-06-22",
+      "validade_dossier": "2027-12-31",
+      "limite_comercializacao": "2028-06-30",
+      "limite_aplicacao": "2029-06-30"
+    },
+    "tipo_formulacao": "WG",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "P270; SP1; SPgPT1; SPPT9; SPgPT4; P262; P261; P102; P501b; EUH401; SPgPT3; SPoPT5",
+    "natureza_quimica": "INORGANICO",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1758",
+    "nome_comercial": "SPEEDERBA AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "c0051888-25da-432f-88a6-badaaece3629",
+          "nome_comum_iso": "ácido acético",
+          "cas_number": "64-19-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 60,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2021-02-23",
+      "validade_dossier": "2027-08-31",
+      "limite_comercializacao": "2028-02-28",
+      "limite_aplicacao": "2029-02-28"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Herbicida",
+    "classificacao_toxicologica": "SPPT9; SPoPT5; SPgPT4; SPgPT1; SPePT6; P101; P102; P103; P262; P270; P501b; EUH401; SP1",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1929",
+    "nome_comercial": "TELDOR HORTO SC",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "a042cd19-5f5e-478c-9c23-224b9ebc4526",
+          "nome_comum_iso": "fenehexamida",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 500,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2022-01-18",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "SC",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "H411; P101; P102; SPPT9; SPoPT5; SPgPT4; SPgPT1; SP1; EUH401; EUH208; P501b; P391; P270; P262; P261; P103",
+    "pictogramas_clp": [
+      "GHS09"
+    ],
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2359",
+    "nome_comercial": "TERMIBROT",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "10b67177-cb4d-47ac-99bb-8f958bcc67b2",
+          "nome_comum_iso": "hidrazida maleica (na forma de sal de potássio)",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 180,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "AGROPAME",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-04-01",
+      "validade_dossier": "2033-10-31",
+      "limite_comercializacao": "2034-04-30",
+      "limite_aplicacao": "2035-04-30"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Fitorregulador",
+    "classificacao_toxicologica": "EUH401; SPoPT5; SPPT1; SPgPT4; SPgPT1; SP1; EUH208; P270; P102; P261; P101; P501b; P103; P262; H412",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2512",
+    "nome_comercial": "THOR",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 29.7,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "SHAESP",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2026-03-23",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2032-06-20"
+    },
+    "tipo_formulacao": "GB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "P101; P102; P103; P261; P262; P270; P273; SP1; EUH401; SPoPT4; SPoPT6; SPPT9; SPgPT3; SPgPT4; P501b; SPgPT1",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 2357",
+    "nome_comercial": "Turbodisque Jardim",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 25,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "FRU-DEL",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2025-03-27",
+      "validade_dossier": "2031-12-31",
+      "limite_comercializacao": "2032-06-30",
+      "limite_aplicacao": "2033-06-30"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "classificacao_toxicologica": "SPgPT3; SP1; SPgPT1; SPgPT4; SPPT5; EUH401; P501b; P301+P310; P270; P103; P102; P101; P411",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1638",
+    "nome_comercial": "XOFRE AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "f6d86245-b12e-46fe-bb60-4b131a2c3284",
+          "nome_comum_iso": "enxofre",
+          "cas_number": "7704-34-9",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 4,
+        "unidade_concentracao": "g/L",
+        "equivalente_elemento_puro": 4,
+        "unidade_elemento_puro": "g/L S"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-06-29",
+      "validade_dossier": "2027-12-31",
+      "limite_comercializacao": "2028-06-30",
+      "limite_aplicacao": "2029-06-30"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "P103; P261; P270; P262; P102; EUH208; EUH401; SP1; SPgPT1; SPgPT4; SPPT9; P101; P501b",
+    "natureza_quimica": "INORGANICO",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1982",
+    "nome_comercial": "XOFRE ULTRA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "f6d86245-b12e-46fe-bb60-4b131a2c3284",
+          "nome_comum_iso": "enxofre",
+          "cas_number": "7704-34-9",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 200,
+        "unidade_concentracao": "g/L",
+        "equivalente_elemento_puro": 200,
+        "unidade_elemento_puro": "g/L S"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "EM_VIGOR",
+    "tabela_sifito_origem": "SIFITO · Produtos em Vigor",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2022-05-03",
+      "validade_dossier": "2027-12-31",
+      "limite_comercializacao": "2028-06-30",
+      "limite_aplicacao": "2029-06-30"
+    },
+    "tipo_formulacao": "SC",
+    "categoria_fitossanitaria": "Fungicida",
+    "classificacao_toxicologica": "EUH208; P501b; P270; P262; P261; P103; EUH401; P102; P101; SP1; SPPT9; SPoPT5; SPgPT4; SPgPT1; SPe8",
+    "natureza_quimica": "INORGANICO",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "APV 2251",
+    "nome_comercial": "ANTILESMA EUREKA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 50,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "APV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SHAEUR",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "1990-05-10",
+      "validade_dossier": "2019-10-18",
+      "limite_comercializacao": "2022-04-18",
+      "limite_aplicacao": "2023-04-18"
+    },
+    "tipo_formulacao": "GB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "APV 3836",
+    "nome_comercial": "Bosklawn Supreme",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "2252dec7-a43d-455c-8360-2909a09f847e",
+          "nome_comum_iso": "2,4-D",
+          "cas_number": "94-75-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      },
+      {
+        "substancia": {
+          "id_interno": "08acc817-ed5d-43a4-8b8a-855d02c64dc2",
+          "nome_comum_iso": "dicamba",
+          "cas_number": "1918-00-9",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      },
+      {
+        "substancia": {
+          "id_interno": "3d121df9-9889-44de-85cd-2217640b7604",
+          "nome_comum_iso": "mecoprope-P",
+          "cas_number": "16484-77-8",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "APV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "ATLANLUS",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2007-06-20",
+      "validade_dossier": "2018-08-06",
+      "limite_comercializacao": "2018-12-31",
+      "limite_aplicacao": "2019-12-31"
+    },
+    "tipo_formulacao": "GR",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0202",
+    "nome_comercial": "Calypso AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "250441f0-b344-469f-a8d5-81ca2b30de71",
+          "nome_comum_iso": "tiaclopride",
+          "cas_number": "111988-49-9",
+          "estado_aprovacao_ue": "NAO_APROVADA"
+        },
+        "concentracao": 0.15,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "BAYER",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2011-01-19",
+      "validade_dossier": "2017-01-19",
+      "limite_comercializacao": "2017-07-19",
+      "limite_aplicacao": "2018-07-19"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0577",
+    "nome_comercial": "COMPO FLORANID COM HERBICIDA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "2252dec7-a43d-455c-8360-2909a09f847e",
+          "nome_comum_iso": "2,4-D",
+          "cas_number": "94-75-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 7,
+        "unidade_concentracao": "g/kg"
+      },
+      {
+        "substancia": {
+          "id_interno": "08acc817-ed5d-43a4-8b8a-855d02c64dc2",
+          "nome_comum_iso": "dicamba",
+          "cas_number": "1918-00-9",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "COMPO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2014-01-20",
+      "validade_dossier": "2025-02-20",
+      "limite_comercializacao": "2025-08-20",
+      "limite_aplicacao": "2026-08-20"
+    },
+    "tipo_formulacao": "FG",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1418",
+    "nome_comercial": "Compo Triple Acción",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ad07be3e-d80b-45c9-adae-3d44eaf4daef",
+          "nome_comum_iso": "tebuconazol",
+          "cas_number": "107534-96-3",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.2,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "CANDIDATA_SUBSTITUICAO"
+        },
+        "concentracao": 0.01,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "9f2ef54b-e594-4d76-a280-8f59dea5ad1c",
+          "nome_comum_iso": "abamectina",
+          "cas_number": "71751-41-2",
+          "estado_aprovacao_ue": "CANDIDATA_SUBSTITUICAO"
+        },
+        "concentracao": 0.015,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "ALBTKI",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2019-08-26",
+      "validade_dossier": "2024-10-31",
+      "limite_comercializacao": "2025-04-30",
+      "limite_aplicacao": "2026-04-30"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida, Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1246",
+    "nome_comercial": "CYTHRIN JARDIM",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ef401d27-9bac-4136-b0e5-c2e1693032e8",
+          "nome_comum_iso": "cipermetrina",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "ARYSTABN",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-09-27",
+      "validade_dossier": "2023-10-31",
+      "limite_comercializacao": "2024-04-30",
+      "limite_aplicacao": "2025-04-30"
+    },
+    "tipo_formulacao": "ME",
+    "categoria_fitossanitaria": "Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0633",
+    "nome_comercial": "DESIMO DUO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 30,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "LONZA",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2015-01-22",
+      "validade_dossier": "2021-10-19",
+      "limite_comercializacao": "2021-10-19",
+      "limite_aplicacao": "2022-10-19"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0241",
+    "nome_comercial": "EVERGREEN FEED & WEED NOVO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "c5fa88f3-0ac4-4ee2-a77c-8fdd5efd0c1c",
+          "nome_comum_iso": "mecoprope-P (na forma de éster etilhexílico)",
+          "cas_number": "16484-77-8",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 2.9,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2011-11-28",
+      "validade_dossier": "2017-11-28",
+      "limite_comercializacao": "2018-05-28",
+      "limite_aplicacao": "2019-05-28"
+    },
+    "tipo_formulacao": "FG",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0573",
+    "nome_comercial": "FONGYS ULTRA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1815118e-97b1-4edf-848d-2348583feee1",
+          "nome_comum_iso": "triticonazol",
+          "cas_number": "131983-72-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 10,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-12-10",
+      "validade_dossier": "2021-12-31",
+      "limite_comercializacao": "2022-06-30",
+      "limite_aplicacao": "2023-06-30"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Fungicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0572",
+    "nome_comercial": "FONGYS ULTRA PRONTO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1815118e-97b1-4edf-848d-2348583feee1",
+          "nome_comum_iso": "triticonazol",
+          "cas_number": "131983-72-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.15,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-12-10",
+      "validade_dossier": "2021-12-10",
+      "limite_comercializacao": "2022-06-10",
+      "limite_aplicacao": "2023-06-10"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1450",
+    "nome_comercial": "FUNGIBEN LU",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "7cdd28d3-3fa4-4112-bca1-3b2dffdada2c",
+          "nome_comum_iso": "miclobutanil",
+          "cas_number": "88671-89-0",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.075,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "PRFLOWER",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2019-10-16",
+      "validade_dossier": "2022-05-31",
+      "limite_comercializacao": "2023-03-31",
+      "limite_aplicacao": "2023-11-30"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0719",
+    "nome_comercial": "Helitox H-J",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 30,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "LONZA",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2016-01-08",
+      "validade_dossier": "2021-10-19",
+      "limite_comercializacao": "2021-10-19",
+      "limite_aplicacao": "2022-10-19"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1065",
+    "nome_comercial": "IKEBANA TRIPLE ACCION",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "9f2ef54b-e594-4d76-a280-8f59dea5ad1c",
+          "nome_comum_iso": "abamectina",
+          "cas_number": "71751-41-2",
+          "estado_aprovacao_ue": "CANDIDATA_SUBSTITUICAO"
+        },
+        "concentracao": 0.015,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "ad07be3e-d80b-45c9-adae-3d44eaf4daef",
+          "nome_comum_iso": "tebuconazol",
+          "cas_number": "107534-96-3",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.2,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "CANDIDATA_SUBSTITUICAO"
+        },
+        "concentracao": 0.01,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "ALBTKI",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2017-11-24",
+      "validade_dossier": "2024-10-31",
+      "limite_comercializacao": "2025-04-30",
+      "limite_aplicacao": "2026-04-30"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida, Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1552",
+    "nome_comercial": "INSECTICIDA PLANTAS BOSQUE VERDE",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.0075,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-03-27",
+      "validade_dossier": "2023-10-30",
+      "limite_comercializacao": "2024-04-30",
+      "limite_aplicacao": "2025-04-30"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1541",
+    "nome_comercial": "INSETICIDA SOLO GR",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "a876a026-7e8a-4879-81c7-0a6cc725204f",
+          "nome_comum_iso": "spinosade",
+          "cas_number": "168316-95-8",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2020-03-17",
+      "validade_dossier": "2022-04-30",
+      "limite_comercializacao": "2022-10-31",
+      "limite_aplicacao": "2023-10-31"
+    },
+    "tipo_formulacao": "GR",
+    "categoria_fitossanitaria": "Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1026",
+    "nome_comercial": "IRIBIS",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "097530ab-0a99-4c0c-ad9d-545594da2d06",
+          "nome_comum_iso": "azoxistrobina",
+          "cas_number": "131860-33-8",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 250,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "097530ab-0a99-4c0c-ad9d-545594da2d06",
+          "nome_comum_iso": "azoxistrobina",
+          "cas_number": "131860-33-8",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 250,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "FMC_ES",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2017-10-11",
+      "validade_dossier": "2024-12-31",
+      "limite_comercializacao": "2025-06-30",
+      "limite_aplicacao": "2026-06-30"
+    },
+    "tipo_formulacao": "SC",
+    "categoria_fitossanitaria": "Fungicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1419",
+    "nome_comercial": "Isotek Tripla Ação Garden",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "9f2ef54b-e594-4d76-a280-8f59dea5ad1c",
+          "nome_comum_iso": "abamectina",
+          "cas_number": "71751-41-2",
+          "estado_aprovacao_ue": "CANDIDATA_SUBSTITUICAO"
+        },
+        "concentracao": 0.015,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "ab335e00-86f6-47fd-a37b-117204f66bdf",
+          "nome_comum_iso": "deltametrina",
+          "cas_number": "52918-63-5",
+          "estado_aprovacao_ue": "CANDIDATA_SUBSTITUICAO"
+        },
+        "concentracao": 0.01,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "ad07be3e-d80b-45c9-adae-3d44eaf4daef",
+          "nome_comum_iso": "tebuconazol",
+          "cas_number": "107534-96-3",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.2,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "ALBTKI",
+    "ambito_utilizacao": "Uso não profissional - linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2019-08-26",
+      "validade_dossier": "2024-10-31",
+      "limite_comercializacao": "2025-04-30",
+      "limite_aplicacao": "2026-04-30"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida, Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "APV 3940",
+    "nome_comercial": "LIMACIDE",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 50,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "APV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SHAEUR",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2009-01-05",
+      "validade_dossier": "2019-11-07",
+      "limite_comercializacao": "2022-05-07",
+      "limite_aplicacao": "2023-05-07"
+    },
+    "tipo_formulacao": "GB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1467",
+    "nome_comercial": "LIMACIDE",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "31ef6c8a-c707-4f43-81ba-f8a0a56ad7a1",
+          "nome_comum_iso": "metaldeído",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 50,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SHAEUR",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2019-11-07",
+      "validade_dossier": "2021-10-19",
+      "limite_comercializacao": "2021-10-19",
+      "limite_aplicacao": "2022-10-19"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0730",
+    "nome_comercial": "NEO STOP 0,5% DP",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "7f307236-e748-4f75-a0fc-d29cd3dc199b",
+          "nome_comum_iso": "clorprofame",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 5,
+        "unidade_concentracao": "g/Kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "ARYSTABN",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2016-02-12",
+      "validade_dossier": "2019-07-31",
+      "limite_comercializacao": "2020-01-31",
+      "limite_aplicacao": "2020-10-08"
+    },
+    "tipo_formulacao": "DP",
+    "categoria_fitossanitaria": "Fitorregulador",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0268",
+    "nome_comercial": "PROTECT GARDEN Fungicida AL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "dbf4d303-31fd-4aa2-96e7-5c7dd423742c",
+          "nome_comum_iso": "trifloxistrobina",
+          "cas_number": "141517-21-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.125,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "ad07be3e-d80b-45c9-adae-3d44eaf4daef",
+          "nome_comum_iso": "tebuconazol",
+          "cas_number": "107534-96-3",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.125,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2012-03-01",
+      "validade_dossier": "2024-03-01",
+      "limite_comercializacao": "2024-09-01",
+      "limite_aplicacao": "2025-09-01"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0133",
+    "nome_comercial": "RESOLVA 24H - HERBICIDA TOTAL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "666b113c-f6cb-4033-8d9f-1d9ee19b2e5d",
+          "nome_comum_iso": "glifosato (na forma de sal de amónio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 8.3,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "b64fbffe-b6f9-4e41-80d1-f3fc39f5bc97",
+          "nome_comum_iso": "diquato (na forma de sal dibrometo)",
+          "cas_number": "85-00-7",
+          "estado_aprovacao_ue": "NAO_APROVADA"
+        },
+        "concentracao": 0.3,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "Syngenta",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2009-05-14",
+      "validade_dossier": "2019-01-04",
+      "limite_comercializacao": "2019-07-04",
+      "limite_aplicacao": "2020-02-04"
+    },
+    "tipo_formulacao": "XX",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0134",
+    "nome_comercial": "RESOLVA 24H HERBICIDA TOTAL CONCENTRADO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "b64fbffe-b6f9-4e41-80d1-f3fc39f5bc97",
+          "nome_comum_iso": "diquato (na forma de sal dibrometo)",
+          "cas_number": "85-00-7",
+          "estado_aprovacao_ue": "NAO_APROVADA"
+        },
+        "concentracao": 4.5,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "666b113c-f6cb-4033-8d9f-1d9ee19b2e5d",
+          "nome_comum_iso": "glifosato (na forma de sal de amónio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 153,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "Syngenta",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2009-05-14",
+      "validade_dossier": "2019-01-04",
+      "limite_comercializacao": "2019-07-04",
+      "limite_aplicacao": "2020-02-04"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0246",
+    "nome_comercial": "ROSECLEAR ULTRA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1815118e-97b1-4edf-848d-2348583feee1",
+          "nome_comum_iso": "triticonazol",
+          "cas_number": "131983-72-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 7.5,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2012-03-13",
+      "validade_dossier": "2021-03-13",
+      "limite_comercializacao": "2021-09-13",
+      "limite_aplicacao": "2022-09-13"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Fungicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0247",
+    "nome_comercial": "ROSECLEAR ULTRA PRONTO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1815118e-97b1-4edf-848d-2348583feee1",
+          "nome_comum_iso": "triticonazol",
+          "cas_number": "131983-72-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.15,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "b583e7a4-6d25-4035-b4dd-a3b6c2b67997",
+          "nome_comum_iso": "acetamipride",
+          "cas_number": "135410-20-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 0.05,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2012-03-19",
+      "validade_dossier": "2021-03-19",
+      "limite_comercializacao": "2021-09-19",
+      "limite_aplicacao": "2022-09-19"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Fungicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1137",
+    "nome_comercial": "Roundup 60",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "40621589-318a-4eae-ac70-44bf14e8ff9c",
+          "nome_comum_iso": "glifosato (na forma de sal de potássio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 60,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "BAYER",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-03-05",
+      "validade_dossier": "2022-12-15",
+      "limite_comercializacao": "2023-06-15",
+      "limite_aplicacao": "2024-06-15"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0045",
+    "nome_comercial": "ROUNDUP EXTRA",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "0885ed37-5852-4f1a-b3ee-63ad27acac00",
+          "nome_comum_iso": "glifosato (na forma de sal de isopropilamónio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 170,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2006-10-02",
+      "validade_dossier": "2021-12-31",
+      "limite_comercializacao": "2021-12-31",
+      "limite_aplicacao": "2021-12-31"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0444",
+    "nome_comercial": "ROUNDUP GEL",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "0885ed37-5852-4f1a-b3ee-63ad27acac00",
+          "nome_comum_iso": "glifosato (na forma de sal de isopropilamónio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 7.2,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2013-11-25",
+      "validade_dossier": "2021-12-31",
+      "limite_comercializacao": "2022-06-30",
+      "limite_aplicacao": "2023-06-30"
+    },
+    "tipo_formulacao": "GD",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1143",
+    "nome_comercial": "Roundup Óptimo",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "40621589-318a-4eae-ac70-44bf14e8ff9c",
+          "nome_comum_iso": "glifosato (na forma de sal de potássio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 170,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "BAYER",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2018-03-07",
+      "validade_dossier": "2022-12-15",
+      "limite_comercializacao": "2023-06-15",
+      "limite_aplicacao": "2024-06-15"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0062",
+    "nome_comercial": "ROUNDUP PRONTO",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "0885ed37-5852-4f1a-b3ee-63ad27acac00",
+          "nome_comum_iso": "glifosato (na forma de sal de isopropilamónio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 7.2,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "EGCF",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2006-11-22",
+      "validade_dossier": "2021-12-31",
+      "limite_comercializacao": "2021-12-31",
+      "limite_aplicacao": "2021-12-31"
+    },
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0207",
+    "nome_comercial": "SMART BAYT",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "1cfaf066-ca05-43b9-9a8b-b4441617547f",
+          "nome_comum_iso": "fosfato férrico",
+          "cas_number": null,
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 1,
+        "unidade_concentracao": "g/kg"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "BAYER",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2011-04-12",
+      "validade_dossier": "2017-04-12",
+      "limite_comercializacao": "2017-10-12",
+      "limite_aplicacao": "2018-10-12"
+    },
+    "tipo_formulacao": "RB",
+    "categoria_fitossanitaria": "Moluscicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 1494",
+    "nome_comercial": "Solabiol Inseticida Natural EC",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "0c3859ab-aa79-40ae-b8bc-103513f70508",
+          "nome_comum_iso": "azadiractina",
+          "cas_number": "11141-17-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 4.1,
+        "unidade_concentracao": "g/L"
+      },
+      {
+        "substancia": {
+          "id_interno": "a6dc94c3-76b0-4916-8fd4-a4156d359780",
+          "nome_comum_iso": "piretrinas",
+          "cas_number": "8003-34-7",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 4.2,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SBM",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2019-12-13",
+      "validade_dossier": "2023-08-31",
+      "limite_comercializacao": "2024-02-29",
+      "limite_aplicacao": "2025-03-01"
+    },
+    "tipo_formulacao": "EC",
+    "categoria_fitossanitaria": "Inseticida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0780",
+    "nome_comercial": "SUMICIDIN 5 EW",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "2b19c153-4a07-4be0-a7cb-7c89e85c909e",
+          "nome_comum_iso": "esfenvalerato",
+          "cas_number": "66230-04-4",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 50,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SUMITOMO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2015-12-30",
+      "validade_dossier": "2018-12-31",
+      "limite_comercializacao": "2019-06-30",
+      "limite_aplicacao": "2020-06-30"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0779",
+    "nome_comercial": "SUMICIDIN EXTRA 5%EW",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "2b19c153-4a07-4be0-a7cb-7c89e85c909e",
+          "nome_comum_iso": "esfenvalerato",
+          "cas_number": "66230-04-4",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 50,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "SUMITOMO",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares",
+    "datas_autorizacao": {
+      "submissao_dossier": "2015-12-30",
+      "validade_dossier": "2021-12-31",
+      "limite_comercializacao": "2022-06-30",
+      "limite_aplicacao": "2023-06-30"
+    },
+    "tipo_formulacao": "EW",
+    "categoria_fitossanitaria": "Outros (Adjuvantes / Pós-colheita / Diversos)",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "apv_acm": "AV 0914",
+    "nome_comercial": "TARTAN",
+    "substancias_ativas": [
+      {
+        "substancia": {
+          "id_interno": "0885ed37-5852-4f1a-b3ee-63ad27acac00",
+          "nome_comum_iso": "glifosato (na forma de sal de isopropilamónio)",
+          "cas_number": "1071-83-6",
+          "estado_aprovacao_ue": "APROVADA"
+        },
+        "concentracao": 360,
+        "unidade_concentracao": "g/L"
+      }
+    ],
+    "tipo_autorizacao": "AV",
+    "estado_sifito": "CANCELADA_INTERDITA",
+    "tabela_sifito_origem": "SIFITO · Produtos Interditos",
+    "titular": "BARCLAY",
+    "ambito_utilizacao": "Uso não profissional - linha jardins e hortas familiares e linha plantas de interior",
+    "datas_autorizacao": {
+      "submissao_dossier": "2017-02-24",
+      "validade_dossier": "2019-06-13",
+      "limite_comercializacao": "2019-12-13",
+      "limite_aplicacao": "2019-12-13"
+    },
+    "tipo_formulacao": "SL",
+    "categoria_fitossanitaria": "Herbicida",
+    "natureza_quimica": "ORGANICO_SINTESE",
+    "mobilidade_planta": "CONTACTO",
+    "origem": "SIFITO / Agro Manual 2025",
+    "autorizado_drone_uav": false,
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ]
+  },
+  {
+    "id": "UNP-BIO-REPELL",
+    "nome_comercial": "Repell",
+    "marca": "Biostasia",
+    "gama": "Repell",
+    "linha_comercial": "Uso Doméstico & Urbano · Biostasia",
+    "titular": "BIOSTASIA",
+    "estatuto_regulamentar": "Repelente Urbano / Uso Não Profissional (Não-SIFITO)",
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Repelente (Uso Não Profissional)",
+    "autorizado_drone_uav": false,
+    "substancia_nome": "Óleos essenciais aromáticos e extratos repelentes naturais",
+    "concentracao": 50,
+    "unidade_concentracao": "g/L",
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ],
+    "finalidades": [
+      {
+        "eppo_cultura": "NNNNN",
+        "nome_cultura_pt": "Jardins e Áreas Urbanas",
+        "eppo_inimigo": "INSECTUR",
+        "nome_inimigo_pt": "Repelência de insetos e animais em zonas exteriores",
+        "dose_min": 1,
+        "dose_max": 2,
+        "unidade_ga": "L/100 m²",
+        "volume_calda_min": 50,
+        "volume_calda_max": 100,
+        "bbch": "Uso contínuo",
+        "condicoes": "Pronto a aplicar em perímetros domésticos e jardins."
+      }
+    ],
+    "origem": "Biostasia · Uso Não Profissional"
+  },
+  {
+    "id": "UNP-BIO-LANDCONTROL",
+    "nome_comercial": "Land Control",
+    "marca": "Biostasia",
+    "gama": "Land Control",
+    "linha_comercial": "Uso Doméstico & Urbano · Biostasia",
+    "titular": "BIOSTASIA",
+    "estatuto_regulamentar": "Controlo Urbano / Uso Não Profissional (Não-SIFITO)",
+    "tipo_formulacao": "AL",
+    "categoria_fitossanitaria": "Repelente (Uso Não Profissional)",
+    "autorizado_drone_uav": false,
+    "substancia_nome": "Extratos vegetais naturais e óleos essenciais de barreira",
+    "concentracao": 60,
+    "unidade_concentracao": "g/L",
+    "tags_enriquecimento": [
+      "Uso Não Profissional"
+    ],
+    "finalidades": [
+      {
+        "eppo_cultura": "NNNNN",
+        "nome_cultura_pt": "Jardins, Relvados e Espaços Exteriores",
+        "eppo_inimigo": "VERTEBUR",
+        "nome_inimigo_pt": "Afastamento de fauna urbana indesejada",
+        "dose_min": 1,
+        "dose_max": 2.5,
+        "unidade_ga": "L/100 m²",
+        "volume_calda_min": 50,
+        "volume_calda_max": 100,
+        "bbch": "Uso contínuo",
+        "condicoes": "Aplicação localizada não profissional em zonas exteriores."
+      }
+    ],
+    "origem": "Biostasia · Uso Não Profissional"
+  }
+]

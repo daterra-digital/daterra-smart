@@ -5,7 +5,7 @@ import {
   Search, X, CheckCircle2,
   FlaskConical, Calculator, Gauge, Trees, Scale, ClipboardCheck, 
   CloudSun, Layers, Tractor, ChevronLeft, SlidersHorizontal, 
-  Sparkles, Save, Sprout, AlertCircle, Leaf, Satellite
+  Sparkles, Save, Sprout, AlertCircle, Leaf, Satellite, MapPin
 } from 'lucide-react';
 
 import { db } from '../db/db';
@@ -89,6 +89,16 @@ const TOOLS_CATALOG: ToolModule[] = [
     prioridade: 'alta'
   },
   {
+    id: 'consulta-ppp',
+    name: 'Consulta de Fitofarmacêuticos',
+    category: 'Pulverização',
+    description: 'Consulta canónica de LMR vigente, ecotoxicologia EFSA e regras de pH de calda.',
+    icon: FlaskConical,
+    isCore: true,
+    caminho: '/ferramentas/consulta-ppp',
+    prioridade: 'alta'
+  },
+  {
     id: 'verificador_ph',
     name: 'Consultar pH',
     category: 'Pulverização',
@@ -141,6 +151,16 @@ const TOOLS_CATALOG: ToolModule[] = [
     category: 'Gestão',
     description: 'Registo centralizado de parcelas, culturas, pulverizadores e bicos da exploração.',
     icon: Tractor
+  },
+  {
+    id: 'vistorias_campo',
+    name: 'Monitorização da Cultura',
+    category: 'Gestão',
+    description: 'Ligada à Cultura/Parcela (ou registo rápido no terreno): diagnóstico, evidência fotográfica GNSS, elementos sensíveis e Controlo de Eficiência da Aplicação.',
+    icon: MapPin,
+    isCore: true,
+    caminho: '/ferramentas/vistorias-campo',
+    prioridade: 'alta'
   },
   {
     id: 'satelite_ndvi',
@@ -236,6 +256,16 @@ const TOOLS_CATALOG: ToolModule[] = [
     icon: Trees,
     isCore: true,
     caminho: '/ferramentas/volume-copa',
+    prioridade: 'alta'
+  },
+  {
+    id: 'zonas_tampao_drones',
+    name: 'Limites Operacionais',
+    category: 'Gestão',
+    description: 'Ligada à Cultura/Parcela, áreas desenhadas em Monitorização da Cultura e KML/GeoJSON: cálculo métrico em EPSG:3763 de faixas de segurança terrestres e aéreas.',
+    icon: Satellite,
+    isCore: true,
+    caminho: '/ferramentas/zonas-tampao-drones',
     prioridade: 'alta'
   }
 ];

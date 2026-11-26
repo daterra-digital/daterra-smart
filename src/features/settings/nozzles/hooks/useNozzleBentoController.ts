@@ -144,10 +144,13 @@ export function useNozzleBentoController(userId?: string | null) {
 
   const handleChangeUavMode = useCallback((uavMode: UavNozzleMode) => {
     if (!activeProfile) return;
+    const isCda = uavMode === 'ROTARY_CDA';
     handleUpdateProfile({
-      ...activeProfile, uavMode,
-      uavRotaryRpm: uavMode === 'ROTARY_CDA' ? (activeProfile.uavRotaryRpm ?? 3500) : undefined,
-      uavTargetDv50Um: uavMode === 'ROTARY_CDA' ? (activeProfile.uavTargetDv50Um ?? 150) : undefined
+      ...activeProfile, uavMode, atomizationType: isCda ? 'centrifugal_cda' : 'hydraulic',
+      rotorRpm: isCda ? (activeProfile.rotorRpm ?? activeProfile.uavRotaryRpm ?? 9500) : undefined,
+      uavRotaryRpm: isCda ? (activeProfile.uavRotaryRpm ?? activeProfile.rotorRpm ?? 9500) : undefined,
+      targetVmdUm: isCda ? (activeProfile.targetVmdUm ?? activeProfile.uavTargetDv50Um ?? 180) : activeProfile.targetVmdUm,
+      uavTargetDv50Um: isCda ? (activeProfile.uavTargetDv50Um ?? activeProfile.targetVmdUm ?? 180) : undefined
     });
   }, [activeProfile, handleUpdateProfile]);
 

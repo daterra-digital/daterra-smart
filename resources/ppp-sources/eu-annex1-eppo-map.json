@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "descricao": "Dicionário de equivalência EU Annex I Crops <-> Código EPPO",
+  "mapeamentos": [
+    { "annex1_code": "0151000", "annex1_nome": "Table and wine grapes", "eppo_code": "VITVI", "nome_pt": "Videira" },
+    { "annex1_code": "0130010", "annex1_nome": "Apples", "eppo_code": "MALDO", "nome_pt": "Macieira" },
+    { "annex1_code": "0161030", "annex1_nome": "Olives for oil production", "eppo_code": "OLVEU", "nome_pt": "Oliveira" },
+    { "annex1_code": "0211000", "annex1_nome": "Potatoes", "eppo_code": "SOLTU", "nome_pt": "Batateira" },
+    { "annex1_code": "0231010", "annex1_nome": "Tomatoes", "eppo_code": "LYPES", "nome_pt": "Tomateiro" }
+  ]
+}

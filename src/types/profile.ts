@@ -12,6 +12,11 @@ export type Profile = {
   role: string | null;
   job_title: string | null;
   nif: string | null;
+  cartaoAplicadorNumero?: string | null;
+  cedulaTecnicoResponsavel?: string | null;
+  registoOperadorUasAnac?: string | null;
+  certificadoPilotoRemotoAnac?: string | null;
+  autorizacaoOperadorAereoDgav?: string | null;
   address: string | null;
   postal_code: string | null;
   city: string | null;

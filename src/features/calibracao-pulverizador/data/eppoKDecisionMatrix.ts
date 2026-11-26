@@ -212,7 +212,7 @@ export const EPPO_K_DECISION_MATRIX: EppoKDecisionRow[] = [
     densityLabel: 'Densa',
     adjustmentFactor: 1,
     kLPerM3: 0.033,
-    rationale: 'Massa foliar substancial a exigir boa penetração no dossel.'
+    rationale: 'Massa foliar substancial a exigir boa penetração na copa.'
   },
   // Grupo 5: Pintor à maturação (BBCH 77–89)
   {
@@ -374,7 +374,7 @@ export const EPPO_K_DECISION_MATRIX: EppoKDecisionRow[] = [
     densityLabel: 'Moderada',
     adjustmentFactor: 0.85,
     kLPerM3: 0.030,
-    rationale: 'Dossel em desenvolvimento ativo.'
+    rationale: 'Copa em desenvolvimento ativo.'
   },
   {
     cultureId: 'pereira',
@@ -478,7 +478,7 @@ export const EPPO_K_DECISION_MATRIX: EppoKDecisionRow[] = [
     densityLabel: 'Densa',
     adjustmentFactor: 1,
     kLPerM3: 0.024,
-    rationale: 'Dossel denso pré-floração.'
+    rationale: 'Copa densa pré-floração.'
   },
   // Grupo 2: Desenvolvimento inicial / pós-floração (BBCH 69–72)
   {
@@ -902,7 +902,7 @@ export const EPPO_K_DECISION_MATRIX: EppoKDecisionRow[] = [
     densityLabel: 'Moderada',
     adjustmentFactor: 0.85,
     kLPerM3: 0.030,
-    rationale: 'Dossel em expansão e frutos a crescer.'
+    rationale: 'Copa em expansão e frutos a crescer.'
   },
   {
     cultureId: 'cerejeira',
@@ -1268,7 +1268,7 @@ export const EPPO_K_DECISION_MATRIX: EppoKDecisionRow[] = [
     densityLabel: 'Densa',
     adjustmentFactor: 1,
     kLPerM3: 0.045,
-    rationale: 'Dossel denso com frutos no interior da copa.'
+    rationale: 'Copa densa com frutos no interior da vegetação.'
   },
   // Grupo 4: Pleno vigor (BBCH 71–89)
   {

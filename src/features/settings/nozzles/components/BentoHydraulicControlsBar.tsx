@@ -1,7 +1,7 @@
 // src/features/settings/nozzles/components/BentoHydraulicControlsBar.tsx
 import React from 'react';
-import { Minus, Plus, Wind } from 'lucide-react';
-import type { NozzleProfile, TunnelOrientation, UavNozzleMode } from '../../../../schemas/nozzle-profile.schema.ts';
+import { Disc3, Minus, Plus, Wind } from 'lucide-react';
+import { resolveNozzleAtomizationType, type NozzleProfile, type TunnelOrientation, type UavNozzleMode } from '../../../../schemas/nozzle-profile.schema.ts';
 import { getTypologyCountMeta, inferPrimaryCount, inferSecondaryCount } from '../services/nozzleProfileMath.ts';
 
 interface StepControlProps {
@@ -75,7 +75,10 @@ export const BentoHydraulicControlsBar: React.FC<BentoHydraulicControlsBarProps>
     profile.equipmentType === '3D_AXIAL' || profile.equipmentType === '3D_TANGENTIAL' || profile.equipmentType === '3D_CROSSFLOW' || profile.equipmentType === '3D_TUNNEL';
   const threeDSectors: 2 | 4 | 6 = profile.threeDSectors === 6 ? 6 : profile.threeDSectors === 4 ? 4 : 2;
   const tunnelOri: TunnelOrientation = profile.tunnelOrientation ?? 'BOTH';
-  const uavMode: UavNozzleMode = profile.uavMode ?? 'HYDRAULIC';
+  const isCda = resolveNozzleAtomizationType(profile) === 'centrifugal_cda';
+  const uavMode: UavNozzleMode = isCda ? 'ROTARY_CDA' : (profile.uavMode ?? 'HYDRAULIC');
+  const rpmVal = profile.rotorRpm ?? profile.uavRotaryRpm;
+  const vmdVal = profile.targetVmdUm ?? profile.uavTargetDv50Um;
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
@@ -125,6 +128,19 @@ export const BentoHydraulicControlsBar: React.FC<BentoHydraulicControlsBarProps>
               </button>
             ))}
           </div>
+        </div>
+      )}
+
+      {isCda && (
+        <div className="sm:col-span-2 p-2.5 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-between gap-2 flex-wrap">
+          <span className="text-[11px] font-black text-[#114037] inline-flex items-center gap-1.5">
+            <Disc3 className="w-3.5 h-3.5 text-[#3CA64C] shrink-0" />
+            Atomização Centrífuga (Sem Pressão Hidráulica)
+          </span>
+          <span className="text-[11px] font-mono font-bold text-[#1D734B]">
+            {rpmVal ? `${Math.round(rpmVal)} RPM` : 'RPM N/D'} · {vmdVal ? `VMD ${Math.round(vmdVal)} µm` : 'VMD N/D'}
+            {profile.pumpFlowRateLMin ? ` · ${profile.pumpFlowRateLMin.toFixed(1).replace('.', ',')} L/min` : ''}
+          </span>
         </div>
       )}
 

@@ -47,6 +47,16 @@ export const EquipmentUavAerodynamicsFields: React.FC<EquipmentUavAerodynamicsFi
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 items-end">
+        <label className="block space-y-1">
+          <span className="text-xs font-semibold text-[#114037] block">N.º de Série ou Matrícula UAV</span>
+          <input type="text" value={form.uavNumeroSerieOuMatricula} onChange={(e) => onUpdate({ uavNumeroSerieOuMatricula: e.target.value })}
+            placeholder="Ex: DJI-T50-PT001" className="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-xs font-semibold text-slate-900 outline-none focus:border-[#114037] input-mono" />
+        </label>
+        <NumericKeypadField label="MTOM — Massa Máx. Descolagem (kg)" value={form.uavMtomKg} unit="kg" placeholder="Ex: 92,0"
+          onOpenKeypad={() => onOpenKeypad('uavMtomKg')} onClear={() => onUpdate({ uavMtomKg: '' })} />
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 items-end">
         <NumericKeypadField
           label="Altura de voo acima da copa (m)"
           value={form.uavFlightHeightM}

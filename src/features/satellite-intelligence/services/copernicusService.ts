@@ -9,7 +9,7 @@ export function calculateNdviModulation(ndvi: number, baseVolumeLha: number): Nd
   
   // Coeficiente de biomassa foliar proporcional ao NDVI
   // Em culturas perenes: NDVI 0.75-0.80 corresponde a pleno desenvolvimento foliar (fator ~1.0)
-  // NDVI inferior (< 0.55) indica dossel ralo ou início de ciclo, permitindo redução proporcional de calda.
+  // NDVI inferior (< 0.55) indica copa rala ou início de ciclo, permitindo redução proporcional de calda.
   const factor = 0.42 + (clampedNdvi * 0.70);
   const modulatedVolumeLha = Math.round(baseVolumeLha * factor);
   const volumeDiffLha = modulatedVolumeLha - baseVolumeLha;

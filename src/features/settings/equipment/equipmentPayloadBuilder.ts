@@ -140,13 +140,13 @@ export function buildEquipmentRecordFromForm(
     }),
     iso16122Inspection: stripUndefinedFields({
       lastInspectionDate: form.lastInspectionDate || undefined,
-      pressureGaugeOk: form.pressureGaugeOk,
-      antiDripValveOk: form.antiDripValveOk,
-      nozzleWearWithin10Pct: form.nozzleWearWithin10Pct,
-      hoseAndTriggerOk: isManual ? form.hoseAndTriggerOk : undefined,
-      pumpAndFiltersOk: form.pumpAndFiltersOk,
-      controlsAndRegulationOk: form.controlsAndRegulationOk,
-      notes: optStr(form.notes)
+      cippSeloNumero: form.type === 'UAV_DRONE' ? undefined : optStr(form.cippSeloNumero),
+      cippEntidade: form.type === 'UAV_DRONE' ? undefined : optStr(form.cippEntidade),
+      cippUltimaInspecao: form.type === 'UAV_DRONE' ? undefined : (form.cippUltimaInspecao || undefined),
+      cippValidade: form.type === 'UAV_DRONE' ? undefined : (form.cippValidade || undefined),
+      pressureGaugeOk: form.pressureGaugeOk, antiDripValveOk: form.antiDripValveOk,
+      nozzleWearWithin10Pct: form.nozzleWearWithin10Pct, hoseAndTriggerOk: isManual ? form.hoseAndTriggerOk : undefined,
+      pumpAndFiltersOk: form.pumpAndFiltersOk, controlsAndRegulationOk: form.controlsAndRegulationOk, notes: optStr(form.notes)
     }),
     notes: optStr(form.notes),
     lastUpdatedAt: new Date().toISOString()

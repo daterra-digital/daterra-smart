@@ -8,6 +8,7 @@ import type { CultureKeypadField } from '../services/cultureKeypadHelpers.ts';
 import { WINDBREAK_OPTIONS } from '../data/cultureGeometryOptions.ts';
 import { SearchableRoundedDropdown } from './SearchableRoundedDropdown.tsx';
 import { NumericKeypadField } from './NumericKeypadField.tsx';
+import { CultureRegulatoryFields } from './CultureRegulatoryFields.tsx';
 
 export interface CultureSpatialContextFieldsProps {
   form: CultureV11FormState;
@@ -66,6 +67,8 @@ export const CultureSpatialContextFields: React.FC<CultureSpatialContextFieldsPr
           onClear={() => onUpdate({ parcelSlopePct: '' })}
         />
       </div>
+
+      <CultureRegulatoryFields form={form} fieldErrors={fieldErrors} onUpdate={onUpdate} onOpenKeypad={onOpenKeypad} />
     </div>
   );
 };

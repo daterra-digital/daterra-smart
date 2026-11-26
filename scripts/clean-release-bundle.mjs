@@ -52,12 +52,15 @@ function cleanDir(dir, relPrefix = '') {
     const full = path.join(dir, entry.name);
     const rel = relPrefix ? `${relPrefix}/${entry.name}` : entry.name;
     if (entry.isDirectory()) {
-      if (rel === 'assets') {
+      if (rel === 'assets' || rel === 'data' || rel.startsWith('data/')) {
         cleanDir(full, rel);
       } else {
         fs.rmSync(full, { recursive: true, force: true });
         removedCount++;
       }
+      continue;
+    }
+    if (relPrefix === 'data' || relPrefix.startsWith('data/')) {
       continue;
     }
     if (relPrefix === 'assets') {

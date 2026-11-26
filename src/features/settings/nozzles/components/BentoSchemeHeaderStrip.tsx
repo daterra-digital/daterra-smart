@@ -1,6 +1,6 @@
 // src/features/settings/nozzles/components/BentoSchemeHeaderStrip.tsx
 import React from 'react';
-import type { NozzleProfile } from '../../../../schemas/nozzle-profile.schema.ts';
+import { resolveNozzleAtomizationType, type NozzleProfile } from '../../../../schemas/nozzle-profile.schema.ts';
 import { getEquipmentTypeLabelPt } from '../../../../lib/equipment-math.ts';
 import { BentoSchemeActionsMenu } from './BentoSchemeActionsMenu.tsx';
 
@@ -25,8 +25,12 @@ export const BentoSchemeHeaderStrip: React.FC<BentoSchemeHeaderStripProps> = ({
   onApplySelectedToAll
 }) => {
   const typeLabel = getEquipmentTypeLabelPt(profile.equipmentType);
+  const isCda = resolveNozzleAtomizationType(profile) === 'centrifugal_cda';
   const pressureStr = profile.referencePressureBar.toFixed(1).replace('.', ',');
-  const flowStr = profile.totalActiveFlowLMin.toFixed(2).replace('.', ',');
+  const flowVal = isCda && profile.pumpFlowRateLMin ? profile.pumpFlowRateLMin : profile.totalActiveFlowLMin;
+  const flowStr = flowVal.toFixed(2).replace('.', ',');
+  const rpmVal = profile.rotorRpm ?? profile.uavRotaryRpm;
+  const vmdVal = profile.targetVmdUm ?? profile.uavTargetDv50Um;
 
   return (
     <div className="space-y-2 pb-3 border-b border-slate-100">
@@ -57,9 +61,15 @@ export const BentoSchemeHeaderStrip: React.FC<BentoSchemeHeaderStripProps> = ({
           {typeLabel}
         </span>
 
-        <span className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-medium whitespace-nowrap bg-slate-100 text-slate-700 border border-slate-200">
-          Pressão {pressureStr} bar
-        </span>
+        {isCda ? (
+          <span className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-bold whitespace-nowrap bg-emerald-100 text-[#114037] border border-emerald-300">
+            Atomização Centrífuga (Sem Pressão Hidráulica){rpmVal ? ` · ${Math.round(rpmVal)} RPM` : ''}{vmdVal ? ` · VMD ${Math.round(vmdVal)} µm` : ''}
+          </span>
+        ) : (
+          <span className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-medium whitespace-nowrap bg-slate-100 text-slate-700 border border-slate-200">
+            Pressão {pressureStr} bar
+          </span>
+        )}
 
         <span className="inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-medium whitespace-nowrap bg-slate-100 text-slate-700 border border-slate-200">
           Bicos Ativos {profile.activeSlotsCount}/{profile.totalSlotsCount}

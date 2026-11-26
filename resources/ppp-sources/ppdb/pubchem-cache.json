@@ -1,0 +1,2226 @@
+{
+  "1332-40-7": {
+    "cas_number": "1332-40-7",
+    "molecular_weight": 213.57,
+    "log_kow": null,
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T20:40:21.362Z"
+  },
+  "7704-34-9": {
+    "cas_number": "7704-34-9",
+    "molecular_weight": 32.07,
+    "log_kow": 0.5,
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T20:40:22.044Z"
+  },
+  "ditianão": {
+    "query_key": "ditianão",
+    "cas_number": "3347-22-6",
+    "molecular_formula": "C14H4N2O2S2",
+    "molecular_weight": 296.3,
+    "log_kow": 2.8,
+    "iupac_name": "5,10-dioxobenzo[g][1,4]benzodithiine-2,3-dicarbonitrile",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:05:48.981Z"
+  },
+  "acetamipride": {
+    "query_key": "acetamipride",
+    "cas_number": "160430-64-8",
+    "molecular_formula": "C10H11ClN4",
+    "molecular_weight": 222.67,
+    "log_kow": 1.4,
+    "iupac_name": "N-[(6-chloro-3-pyridinyl)methyl]-N'-cyano-N-methylethanimidamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:05:53.607Z"
+  },
+  "enxofre": {
+    "query_key": "enxofre",
+    "cas_number": "7704-34-9",
+    "molecular_formula": "S",
+    "molecular_weight": 32.07,
+    "log_kow": 0.5,
+    "iupac_name": "sulfane",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:05:55.052Z"
+  },
+  "fludioxonil": {
+    "query_key": "fludioxonil",
+    "cas_number": "131341-86-1",
+    "molecular_formula": "C12H6F2N2O2",
+    "molecular_weight": 248.18,
+    "log_kow": 2.6,
+    "iupac_name": "4-(2,2-difluoro-1,3-benzodioxol-4-yl)-1H-pyrrole-3-carbonitrile",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:05:56.875Z"
+  },
+  "3347-22-6": {
+    "query_key": "3347-22-6",
+    "cas_number": "3347-22-6",
+    "molecular_formula": "C14H4N2O2S2",
+    "molecular_weight": 296.3,
+    "log_kow": 2.8,
+    "iupac_name": "5,10-dioxobenzo[g][1,4]benzodithiine-2,3-dicarbonitrile",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:05:57.191Z"
+  },
+  "160430-64-8": {
+    "query_key": "160430-64-8",
+    "cas_number": "160430-64-8",
+    "molecular_formula": "C10H11ClN4",
+    "molecular_weight": 222.67,
+    "log_kow": 1.4,
+    "iupac_name": "N-[(6-chloro-3-pyridinyl)methyl]-N'-cyano-N-methylethanimidamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:05:57.786Z"
+  },
+  "131341-86-1": {
+    "query_key": "131341-86-1",
+    "cas_number": "131341-86-1",
+    "molecular_formula": "C12H6F2N2O2",
+    "molecular_weight": 248.18,
+    "log_kow": 2.6,
+    "iupac_name": "4-(2,2-difluoro-1,3-benzodioxol-4-yl)-1H-pyrrole-3-carbonitrile",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:05:58.365Z"
+  },
+  "pirimetanil": {
+    "query_key": "pirimetanil",
+    "cas_number": "53112-28-0",
+    "molecular_formula": "C12H13N3",
+    "molecular_weight": 199.25,
+    "log_kow": 2.9,
+    "iupac_name": "4,6-dimethyl-N-phenylpyrimidin-2-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:16:44.385Z"
+  },
+  "53112-28-0": {
+    "query_key": "53112-28-0",
+    "cas_number": "53112-28-0",
+    "molecular_formula": "C12H13N3",
+    "molecular_weight": 199.25,
+    "log_kow": 2.9,
+    "iupac_name": "4,6-dimethyl-N-phenylpyrimidin-2-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T21:16:48.668Z"
+  },
+  "(Z)-7-tetradecenal": {
+    "query_key": "(Z)-7-tetradecenal",
+    "cas_number": "65128-96-3",
+    "molecular_formula": "C14H26O",
+    "molecular_weight": 210.36,
+    "log_kow": 5,
+    "iupac_name": "(Z)-tetradec-7-enal",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:39.889Z"
+  },
+  "rescalure": {
+    "query_key": "rescalure",
+    "cas_number": "64309-03-1",
+    "molecular_formula": "C16H28O2",
+    "molecular_weight": 252.39,
+    "log_kow": 5.5,
+    "iupac_name": "[(3S)-3-methyl-6-prop-1-en-2-yldec-9-enyl] acetate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:40.655Z"
+  },
+  "abamectina": {
+    "query_key": "abamectina",
+    "cas_number": "71751-41-2",
+    "molecular_formula": "C95H142O28",
+    "molecular_weight": 1732.1,
+    "log_kow": null,
+    "iupac_name": "(1'R,2R,3S,4'S,6S,8'R,10'E,12'S,13'S,14'E,16'E,20'R,21'R,24'S)-2-[(2S)-butan-2-yl]-21',24'-dihydroxy-12'-[(2R,4S,5S,6S)-5-[(2S,4S,5S,6S)-5-hydroxy-4-methoxy-6-methyloxan-2-yl]oxy-4-methoxy-6-methyloxan-2-yl]oxy-3,11',13',22'-tetramethylspiro[2,3-dihydropyran-6,6'-3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene]-2'-one;(1'R,2R,3S,4'S,6S,8'R,10'E,12'S,13'S,14'E,16'E,20'R,21'R,24'S)-21',24'-dihydroxy-12'-[(2R,4S,5S,6S)-5-[(2S,4S,5S,6S)-5-hydroxy-4-methoxy-6-methyloxan-2-yl]oxy-4-methoxy-6-methyloxan-2-yl]oxy-3,11',13',22'-tetramethyl-2-propan-2-ylspiro[2,3-dihydropyran-6,6'-3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene]-2'-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:41.221Z"
+  },
+  "spinosade": {
+    "query_key": "spinosade",
+    "cas_number": "168316-95-8",
+    "molecular_formula": "C83H132N2O20",
+    "molecular_weight": 1477.9,
+    "log_kow": null,
+    "iupac_name": "(1S,2S,5R,7S,9S,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-4,14-dimethyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione;(1S,2R,5S,7R,9R,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-14-methyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:42.962Z"
+  },
+  "tebuconazol": {
+    "query_key": "tebuconazol",
+    "cas_number": "107534-96-3",
+    "molecular_formula": "C16H22ClN3O",
+    "molecular_weight": 307.82,
+    "log_kow": 3.7,
+    "iupac_name": "1-(4-chlorophenyl)-4,4-dimethyl-3-(1,2,4-triazol-1-ylmethyl)pentan-3-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:43.722Z"
+  },
+  "metalaxil": {
+    "query_key": "metalaxil",
+    "cas_number": "57837-19-1",
+    "molecular_formula": "C15H21NO4",
+    "molecular_weight": 279.33,
+    "log_kow": 1.6,
+    "iupac_name": "methyl 2-(N-(2-methoxyacetyl)-2,6-dimethylanilino)propanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:45.480Z"
+  },
+  "metconazol": {
+    "query_key": "metconazol",
+    "cas_number": "125116-23-6",
+    "molecular_formula": "C17H22ClN3O",
+    "molecular_weight": 319.8,
+    "log_kow": 3.7,
+    "iupac_name": "5-[(4-chlorophenyl)methyl]-2,2-dimethyl-1-(1,2,4-triazol-1-ylmethyl)cyclopentan-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:46.834Z"
+  },
+  "65128-96-3": {
+    "query_key": "65128-96-3",
+    "cas_number": "65128-96-3",
+    "molecular_formula": "C14H26O",
+    "molecular_weight": 210.36,
+    "log_kow": 5,
+    "iupac_name": "(Z)-tetradec-7-enal",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:48.234Z"
+  },
+  "64309-03-1": {
+    "query_key": "64309-03-1",
+    "cas_number": "64309-03-1",
+    "molecular_formula": "C16H28O2",
+    "molecular_weight": 252.39,
+    "log_kow": 5.5,
+    "iupac_name": "[(3S)-3-methyl-6-prop-1-en-2-yldec-9-enyl] acetate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:48.779Z"
+  },
+  "71751-41-2": {
+    "query_key": "71751-41-2",
+    "cas_number": "71751-41-2",
+    "molecular_formula": "C95H142O28",
+    "molecular_weight": 1732.1,
+    "log_kow": null,
+    "iupac_name": "(1'R,2R,3S,4'S,6S,8'R,10'E,12'S,13'S,14'E,16'E,20'R,21'R,24'S)-2-[(2S)-butan-2-yl]-21',24'-dihydroxy-12'-[(2R,4S,5S,6S)-5-[(2S,4S,5S,6S)-5-hydroxy-4-methoxy-6-methyloxan-2-yl]oxy-4-methoxy-6-methyloxan-2-yl]oxy-3,11',13',22'-tetramethylspiro[2,3-dihydropyran-6,6'-3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene]-2'-one;(1'R,2R,3S,4'S,6S,8'R,10'E,12'S,13'S,14'E,16'E,20'R,21'R,24'S)-21',24'-dihydroxy-12'-[(2R,4S,5S,6S)-5-[(2S,4S,5S,6S)-5-hydroxy-4-methoxy-6-methyloxan-2-yl]oxy-4-methoxy-6-methyloxan-2-yl]oxy-3,11',13',22'-tetramethyl-2-propan-2-ylspiro[2,3-dihydropyran-6,6'-3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene]-2'-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:49.418Z"
+  },
+  "168316-95-8": {
+    "query_key": "168316-95-8",
+    "cas_number": "168316-95-8",
+    "molecular_formula": "C83H132N2O20",
+    "molecular_weight": 1477.9,
+    "log_kow": null,
+    "iupac_name": "(1S,2S,5R,7S,9S,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-4,14-dimethyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione;(1S,2R,5S,7R,9R,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-14-methyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:49.979Z"
+  },
+  "107534-96-3": {
+    "query_key": "107534-96-3",
+    "cas_number": "107534-96-3",
+    "molecular_formula": "C16H22ClN3O",
+    "molecular_weight": 307.82,
+    "log_kow": 3.7,
+    "iupac_name": "1-(4-chlorophenyl)-4,4-dimethyl-3-(1,2,4-triazol-1-ylmethyl)pentan-3-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:50.731Z"
+  },
+  "57837-19-1": {
+    "query_key": "57837-19-1",
+    "cas_number": "57837-19-1",
+    "molecular_formula": "C15H21NO4",
+    "molecular_weight": 279.33,
+    "log_kow": 1.6,
+    "iupac_name": "methyl 2-(N-(2-methoxyacetyl)-2,6-dimethylanilino)propanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:51.533Z"
+  },
+  "125116-23-6": {
+    "query_key": "125116-23-6",
+    "cas_number": "125116-23-6",
+    "molecular_formula": "C17H22ClN3O",
+    "molecular_weight": 319.8,
+    "log_kow": 3.7,
+    "iupac_name": "5-[(4-chlorophenyl)methyl]-2,2-dimethyl-1-(1,2,4-triazol-1-ylmethyl)cyclopentan-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T22:56:52.272Z"
+  },
+  "butóxido de piperonilo": {
+    "query_key": "butóxido de piperonilo",
+    "cas_number": "51-03-6",
+    "molecular_formula": "C19H30O5",
+    "molecular_weight": 338.4,
+    "log_kow": 3.7,
+    "iupac_name": "5-[2-(2-butoxyethoxy)ethoxymethyl]-6-propyl-1,3-benzodioxole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:38:57.923Z"
+  },
+  "(E)-5-decen-1-ol": {
+    "query_key": "(E)-5-decen-1-ol",
+    "cas_number": "56578-18-8",
+    "molecular_formula": "C10H20O",
+    "molecular_weight": 156.26,
+    "log_kow": 3.1,
+    "iupac_name": "(E)-dec-5-en-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:39:10.101Z"
+  },
+  "bixafene": {
+    "query_key": "bixafene",
+    "cas_number": "581809-46-3",
+    "molecular_formula": "C18H12Cl2F3N3O",
+    "molecular_weight": 414.2,
+    "log_kow": 4.7,
+    "iupac_name": "N-[2-(3,4-dichlorophenyl)-4-fluorophenyl]-3-(difluoromethyl)-1-methylpyrazole-4-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:39:19.911Z"
+  },
+  "etileno": {
+    "query_key": "etileno",
+    "cas_number": "74-85-1",
+    "molecular_formula": "C2H4",
+    "molecular_weight": 28.05,
+    "log_kow": 1.2,
+    "iupac_name": "ethene",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:39:21.340Z"
+  },
+  "dodecan-1-ol": {
+    "query_key": "dodecan-1-ol",
+    "cas_number": "112-53-8",
+    "molecular_formula": "C12H26O",
+    "molecular_weight": 186.33,
+    "log_kow": 5.1,
+    "iupac_name": "dodecan-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:39:47.814Z"
+  },
+  "MCPA": {
+    "query_key": "MCPA",
+    "cas_number": "94-74-6",
+    "molecular_formula": "C9H9ClO3",
+    "molecular_weight": 200.62,
+    "log_kow": 2.6,
+    "iupac_name": "2-(4-chloro-2-methylphenoxy)acetic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:39:48.468Z"
+  },
+  "pirimicarbe": {
+    "query_key": "pirimicarbe",
+    "cas_number": "23103-98-2",
+    "molecular_formula": "C11H18N4O2",
+    "molecular_weight": 238.29,
+    "log_kow": 1.7,
+    "iupac_name": "[2-(dimethylamino)-5,6-dimethylpyrimidin-4-yl] N,N-dimethylcarbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:20.144Z"
+  },
+  "ácido acético": {
+    "query_key": "ácido acético",
+    "cas_number": "64-19-7",
+    "molecular_formula": "C2H4O2",
+    "molecular_weight": 60.05,
+    "log_kow": -0.2,
+    "iupac_name": "acetic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:29.138Z"
+  },
+  "tiabendazol": {
+    "query_key": "tiabendazol",
+    "cas_number": "148-79-8",
+    "molecular_formula": "C10H7N3S",
+    "molecular_weight": 201.25,
+    "log_kow": 2.5,
+    "iupac_name": "4-(1H-benzimidazol-2-yl)-1,3-thiazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:30.007Z"
+  },
+  "zirame": {
+    "query_key": "zirame",
+    "cas_number": "137-30-4",
+    "molecular_formula": "C6H12N2S4Zn",
+    "molecular_weight": 305.8,
+    "log_kow": null,
+    "iupac_name": "zinc bis(N,N-dimethylcarbamodithioate)",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:30.365Z"
+  },
+  "metenamina": {
+    "query_key": "metenamina",
+    "cas_number": "100-97-0",
+    "molecular_formula": "C6H12N4",
+    "molecular_weight": 140.19,
+    "log_kow": 0.3,
+    "iupac_name": "1,3,5,7-tetrazatricyclo[3.3.1.13,7]decane",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:40.717Z"
+  },
+  "oxamil": {
+    "query_key": "oxamil",
+    "cas_number": "23135-22-0",
+    "molecular_formula": "C7H13N3O3S",
+    "molecular_weight": 219.26,
+    "log_kow": -0.5,
+    "iupac_name": "methyl 2-(dimethylamino)-N-(methylcarbamoyloxy)-2-oxoethanimidothioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:41.651Z"
+  },
+  "propiconazol": {
+    "query_key": "propiconazol",
+    "cas_number": "60207-90-1",
+    "molecular_formula": "C15H17Cl2N3O2",
+    "molecular_weight": 342.2,
+    "log_kow": 3.5,
+    "iupac_name": "1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2-yl]methyl]-1,2,4-triazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:48.354Z"
+  },
+  "benoxacor": {
+    "query_key": "benoxacor",
+    "cas_number": "98730-04-2",
+    "molecular_formula": "C11H11Cl2NO2",
+    "molecular_weight": 260.11,
+    "log_kow": 2.8,
+    "iupac_name": "2,2-dichloro-1-(3-methyl-2,3-dihydro-1,4-benzoxazin-4-yl)ethanone",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:51.565Z"
+  },
+  "Imidaclopride": {
+    "query_key": "Imidaclopride",
+    "cas_number": "138261-41-3",
+    "molecular_formula": "C9H10ClN5O2",
+    "molecular_weight": 255.66,
+    "log_kow": 1.2,
+    "iupac_name": "(NE)-N-[1-[(6-chloro-3-pyridinyl)methyl]imidazolidin-2-ylidene]nitramide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:52.693Z"
+  },
+  "amitrol": {
+    "query_key": "amitrol",
+    "cas_number": "61-82-5",
+    "molecular_formula": "C2H4N4",
+    "molecular_weight": 84.08,
+    "log_kow": -0.4,
+    "iupac_name": "1H-1,2,4-triazol-5-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:40:57.493Z"
+  },
+  "metomil": {
+    "query_key": "metomil",
+    "cas_number": "16752-77-5",
+    "molecular_formula": "C5H10N2O2S",
+    "molecular_weight": 162.21,
+    "log_kow": 0.6,
+    "iupac_name": "methyl N-(methylcarbamoyloxy)ethanimidothioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:00.806Z"
+  },
+  "Oxamil": {
+    "query_key": "Oxamil",
+    "cas_number": "23135-22-0",
+    "molecular_formula": "C7H13N3O3S",
+    "molecular_weight": 219.26,
+    "log_kow": -0.5,
+    "iupac_name": "methyl 2-(dimethylamino)-N-(methylcarbamoyloxy)-2-oxoethanimidothioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:06.982Z"
+  },
+  "ciromazina": {
+    "query_key": "ciromazina",
+    "cas_number": "66215-27-8",
+    "molecular_formula": "C6H10N6",
+    "molecular_weight": 166.18,
+    "log_kow": -0.2,
+    "iupac_name": "2-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:11.056Z"
+  },
+  "66230-04-4": {
+    "query_key": "66230-04-4",
+    "cas_number": "66230-04-4",
+    "molecular_formula": "C25H22ClNO3",
+    "molecular_weight": 419.9,
+    "log_kow": 6.2,
+    "iupac_name": "[(S)-cyano-(3-phenoxyphenyl)methyl] (2S)-2-(4-chlorophenyl)-3-methylbutanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:13.423Z"
+  },
+  "79622-59-6": {
+    "query_key": "79622-59-6",
+    "cas_number": "79622-59-6",
+    "molecular_formula": "C13H4Cl2F6N4O4",
+    "molecular_weight": 465.09,
+    "log_kow": 6,
+    "iupac_name": "3-chloro-N-[3-chloro-2,6-dinitro-4-(trifluoromethyl)phenyl]-5-(trifluoromethyl)pyridin-2-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:14.187Z"
+  },
+  "8003-34-7": {
+    "query_key": "8003-34-7",
+    "cas_number": "8003-34-7",
+    "molecular_formula": "C43H56O8",
+    "molecular_weight": 700.9,
+    "log_kow": null,
+    "iupac_name": "cis-[(1S)-2-methyl-4-oxo-3-[(2Z)-penta-2,4-dienyl]cyclopent-2-en-1-yl] (1R,3R)-2,2-dimethyl-3-(2-methylprop-1-enyl)cyclopropane-1-carboxylate;cis-[(1S)-2-methyl-4-oxo-3-[(2Z)-penta-2,4-dienyl]cyclopent-2-en-1-yl] (1R,3R)-3-[(E)-3-methoxy-2-methyl-3-oxoprop-1-enyl]-2,2-dimethylcyclopropane-1-carboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:14.812Z"
+  },
+  "865318-97-4": {
+    "query_key": "865318-97-4",
+    "cas_number": "865318-97-4",
+    "molecular_formula": "C15H25N5",
+    "molecular_weight": 275.39,
+    "log_kow": 4.6,
+    "iupac_name": "5-ethyl-6-octyl-[1,2,4]triazolo[1,5-a]pyrimidin-7-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:15.604Z"
+  },
+  "57966-95-7": {
+    "query_key": "57966-95-7",
+    "cas_number": "57966-95-7",
+    "molecular_formula": "C7H10N4O3",
+    "molecular_weight": 198.18,
+    "log_kow": 0.7,
+    "iupac_name": "(1E)-2-(ethylcarbamoylamino)-N-methoxy-2-oxoethanimidoyl cyanide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:16.334Z"
+  },
+  "78587-05-0": {
+    "query_key": "78587-05-0",
+    "cas_number": "78587-05-0",
+    "molecular_formula": "C17H21ClN2O2S",
+    "molecular_weight": 352.9,
+    "log_kow": 4.5,
+    "iupac_name": "(4S,5S)-5-(4-chlorophenyl)-N-cyclohexyl-4-methyl-2-oxo-1,3-thiazolidine-3-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:17.089Z"
+  },
+  "52918-63-5": {
+    "query_key": "52918-63-5",
+    "cas_number": "52918-63-5",
+    "molecular_formula": "C22H19Br2NO3",
+    "molecular_weight": 505.2,
+    "log_kow": 6.2,
+    "iupac_name": "trans-[(S)-cyano-(3-phenoxyphenyl)methyl] (1R,3R)-3-(2,2-dibromoethenyl)-2,2-dimethylcyclopropane-1-carboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:18.034Z"
+  },
+  "51-03-6": {
+    "query_key": "51-03-6",
+    "cas_number": "51-03-6",
+    "molecular_formula": "C19H30O5",
+    "molecular_weight": 338.4,
+    "log_kow": 3.7,
+    "iupac_name": "5-[2-(2-butoxyethoxy)ethoxymethyl]-6-propyl-1,3-benzodioxole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:18.762Z"
+  },
+  "500008-45-7": {
+    "query_key": "500008-45-7",
+    "cas_number": "500008-45-7",
+    "molecular_formula": "C18H14BrCl2N5O2",
+    "molecular_weight": 483.1,
+    "log_kow": 4.8,
+    "iupac_name": "3-bromo-N-[4-chloro-2-methyl-6-(methylcarbamoyl)phenyl]-1-(3-chloro-2-pyridinyl)pyrazole-5-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:19.500Z"
+  },
+  "135410-20-7": {
+    "query_key": "135410-20-7",
+    "cas_number": "135410-20-7",
+    "molecular_formula": "C10H11ClN4",
+    "molecular_weight": 222.67,
+    "log_kow": 1.4,
+    "iupac_name": "N-[(6-chloro-3-pyridinyl)methyl]-N'-cyano-N-methylethanimidamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:20.226Z"
+  },
+  "74070-46-5": {
+    "query_key": "74070-46-5",
+    "cas_number": "74070-46-5",
+    "molecular_formula": "C12H9ClN2O3",
+    "molecular_weight": 264.66,
+    "log_kow": 3.8,
+    "iupac_name": "2-chloro-6-nitro-3-phenoxyaniline",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:21.072Z"
+  },
+  "29232-93-7": {
+    "query_key": "29232-93-7",
+    "cas_number": "29232-93-7",
+    "molecular_formula": "C11H20N3O3PS",
+    "molecular_weight": 305.34,
+    "log_kow": 4.2,
+    "iupac_name": "4-dimethoxyphosphinothioyloxy-N,N-diethyl-6-methylpyrimidin-2-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:21.911Z"
+  },
+  "13977-65-6": {
+    "query_key": "13977-65-6",
+    "cas_number": "13977-65-6",
+    "molecular_formula": "HKO3P+",
+    "molecular_weight": 119.078,
+    "log_kow": null,
+    "iupac_name": "potassium phosphenic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:22.646Z"
+  },
+  "40487-42-1": {
+    "query_key": "40487-42-1",
+    "cas_number": "40487-42-1",
+    "molecular_formula": "C13H19N3O4",
+    "molecular_weight": 281.31,
+    "log_kow": 5.2,
+    "iupac_name": "3,4-dimethyl-2,6-dinitro-N-pentan-3-ylaniline",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:23.398Z"
+  },
+  "133-07-3": {
+    "query_key": "133-07-3",
+    "cas_number": "133-07-3",
+    "molecular_formula": "C9H4Cl3NO2S",
+    "molecular_weight": 296.6,
+    "log_kow": 2.8,
+    "iupac_name": "2-(trichloromethylsulfanyl)isoindole-1,3-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:24.139Z"
+  },
+  "5915-41-3": {
+    "query_key": "5915-41-3",
+    "cas_number": "5915-41-3",
+    "molecular_formula": "C9H16ClN5",
+    "molecular_weight": 229.71,
+    "log_kow": 3.1,
+    "iupac_name": "2-N-tert-butyl-6-chloro-4-N-ethyl-1,3,5-triazine-2,4-diamine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:24.873Z"
+  },
+  "156052-68-5": {
+    "query_key": "156052-68-5",
+    "cas_number": "156052-68-5",
+    "molecular_formula": "C14H16Cl3NO2",
+    "molecular_weight": 336.6,
+    "log_kow": 4.3,
+    "iupac_name": "3,5-dichloro-N-(1-chloro-3-methyl-2-oxopentan-3-yl)-4-methylbenzamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:25.520Z"
+  },
+  "131860-33-8": {
+    "query_key": "131860-33-8",
+    "cas_number": "131860-33-8",
+    "molecular_formula": "C22H17N3O5",
+    "molecular_weight": 403.4,
+    "log_kow": 3.7,
+    "iupac_name": "methyl (E)-2-[2-[6-(2-cyanophenoxy)pyrimidin-4-yl]oxyphenyl]-3-methoxyprop-2-enoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:26.088Z"
+  },
+  "119446-68-3": {
+    "query_key": "119446-68-3",
+    "cas_number": "119446-68-3",
+    "molecular_formula": "C19H17Cl2N3O3",
+    "molecular_weight": 406.3,
+    "log_kow": 4,
+    "iupac_name": "1-[[2-[2-chloro-4-(4-chlorophenoxy)phenyl]-4-methyl-1,3-dioxolan-2-yl]methyl]-1,2,4-triazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:26.846Z"
+  },
+  "175013-18-0": {
+    "query_key": "175013-18-0",
+    "cas_number": "175013-18-0",
+    "molecular_formula": "C19H18ClN3O4",
+    "molecular_weight": 387.8,
+    "log_kow": 4.1,
+    "iupac_name": "methyl N-[2-[[1-(4-chlorophenyl)pyrazol-3-yl]oxymethyl]phenyl]-N-methoxycarbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:27.581Z"
+  },
+  "91465-08-6": {
+    "query_key": "91465-08-6",
+    "cas_number": "91465-08-6",
+    "molecular_formula": "C23H19ClF3NO3",
+    "molecular_weight": 449.8,
+    "log_kow": 6.1,
+    "iupac_name": "trans-[(R)-cyano-(3-phenoxyphenyl)methyl] (1S,3S)-3-[(Z)-2-chloro-3,3,3-trifluoroprop-1-enyl]-2,2-dimethylcyclopropane-1-carboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:28.315Z"
+  },
+  "56578-18-8": {
+    "query_key": "56578-18-8",
+    "cas_number": "56578-18-8",
+    "molecular_formula": "C10H20O",
+    "molecular_weight": 156.26,
+    "log_kow": 3.1,
+    "iupac_name": "(E)-dec-5-en-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:28.889Z"
+  },
+  "67601-06-3": {
+    "query_key": "67601-06-3",
+    "cas_number": "67601-06-3",
+    "molecular_formula": "C16H28O2",
+    "molecular_weight": 252.39,
+    "log_kow": 5.5,
+    "iupac_name": "[(3R,6S)-3-methyl-6-prop-1-en-2-yldec-9-enyl] acetate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:29.467Z"
+  },
+  "97-53-0": {
+    "query_key": "97-53-0",
+    "cas_number": "97-53-0",
+    "molecular_formula": "C10H12O2",
+    "molecular_weight": 164.2,
+    "log_kow": 2,
+    "iupac_name": "2-methoxy-4-prop-2-enylphenol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:30.077Z"
+  },
+  "106-24-1": {
+    "query_key": "106-24-1",
+    "cas_number": "106-24-1",
+    "molecular_formula": "C10H18O",
+    "molecular_weight": 154.25,
+    "log_kow": 2.9,
+    "iupac_name": "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:30.694Z"
+  },
+  "66246-88-6": {
+    "query_key": "66246-88-6",
+    "cas_number": "66246-88-6",
+    "molecular_formula": "C13H15Cl2N3",
+    "molecular_weight": 284.18,
+    "log_kow": 4.4,
+    "iupac_name": "1-[2-(2,4-dichlorophenyl)pentyl]-1,2,4-triazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:31.287Z"
+  },
+  "133-06-2": {
+    "query_key": "133-06-2",
+    "cas_number": "133-06-2",
+    "molecular_formula": "C9H8Cl3NO2S",
+    "molecular_weight": 300.6,
+    "log_kow": 2.4,
+    "iupac_name": "2-(trichloromethylsulfanyl)-3a,4,7,7a-tetrahydroisoindole-1,3-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:31.985Z"
+  },
+  "581809-46-3": {
+    "query_key": "581809-46-3",
+    "cas_number": "581809-46-3",
+    "molecular_formula": "C18H12Cl2F3N3O",
+    "molecular_weight": 414.2,
+    "log_kow": 4.7,
+    "iupac_name": "N-[2-(3,4-dichlorophenyl)-4-fluorophenyl]-3-(difluoromethyl)-1-methylpyrazole-4-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:32.599Z"
+  },
+  "178928-70-6": {
+    "query_key": "178928-70-6",
+    "cas_number": "178928-70-6",
+    "molecular_formula": "C14H15Cl2N3OS",
+    "molecular_weight": 344.3,
+    "log_kow": 2.7,
+    "iupac_name": "2-[2-(1-chlorocyclopropyl)-3-(2-chlorophenyl)-2-hydroxypropyl]-1H-1,2,4-triazole-3-thione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:33.237Z"
+  },
+  "141517-21-7": {
+    "query_key": "141517-21-7",
+    "cas_number": "141517-21-7",
+    "molecular_formula": "C20H19F3N2O4",
+    "molecular_weight": 408.4,
+    "log_kow": 4.9,
+    "iupac_name": "methyl (2E)-2-methoxyimino-2-[2-[[(E)-1-[3-(trifluoromethyl)phenyl]ethylideneamino]oxymethyl]phenyl]acetate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:33.997Z"
+  },
+  "74-85-1": {
+    "query_key": "74-85-1",
+    "cas_number": "74-85-1",
+    "molecular_formula": "C2H4",
+    "molecular_weight": 28.05,
+    "log_kow": 1.2,
+    "iupac_name": "ethene",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:34.613Z"
+  },
+  "94-75-7": {
+    "query_key": "94-75-7",
+    "cas_number": "94-75-7",
+    "molecular_formula": "C8H6Cl2O3",
+    "molecular_weight": 221.03,
+    "log_kow": 2.8,
+    "iupac_name": "2-(2,4-dichlorophenoxy)acetic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:35.239Z"
+  },
+  "112281-77-3": {
+    "query_key": "112281-77-3",
+    "cas_number": "112281-77-3",
+    "molecular_formula": "C13H11Cl2F4N3O",
+    "molecular_weight": 372.14,
+    "log_kow": 4.4,
+    "iupac_name": "1-[2-(2,4-dichlorophenyl)-3-(1,1,2,2-tetrafluoroethoxy)propyl]-1,2,4-triazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:35.874Z"
+  },
+  "25057-89-0": {
+    "query_key": "25057-89-0",
+    "cas_number": "25057-89-0",
+    "molecular_formula": "C10H12N2O3S",
+    "molecular_weight": 240.28,
+    "log_kow": 2.8,
+    "iupac_name": "2,2-dioxo-3-propan-2-yl-1H-2lambda6,1,3-benzothiadiazin-4-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:36.502Z"
+  },
+  "114311-32-9": {
+    "query_key": "114311-32-9",
+    "cas_number": "114311-32-9",
+    "molecular_formula": "C15H19N3O4",
+    "molecular_weight": 305.33,
+    "log_kow": 0.9,
+    "iupac_name": "5-(methoxymethyl)-2-(4-methyl-5-oxo-4-propan-2-yl-1H-imidazol-2-yl)pyridine-3-carboxylic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:37.255Z"
+  },
+  "121552-61-2": {
+    "query_key": "121552-61-2",
+    "cas_number": "121552-61-2",
+    "molecular_formula": "C14H15N3",
+    "molecular_weight": 225.29,
+    "log_kow": 3.1,
+    "iupac_name": "4-cyclopropyl-6-methyl-N-phenylpyrimidin-2-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:38.015Z"
+  },
+  "53939-28-9": {
+    "query_key": "53939-28-9",
+    "cas_number": "53939-28-9",
+    "molecular_formula": "C16H30O",
+    "molecular_weight": 238.41,
+    "log_kow": 6.1,
+    "iupac_name": "(Z)-hexadec-11-enal",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:38.748Z"
+  },
+  "52888-80-9": {
+    "query_key": "52888-80-9",
+    "cas_number": "52888-80-9",
+    "molecular_formula": "C14H21NOS",
+    "molecular_weight": 251.39,
+    "log_kow": 3.9,
+    "iupac_name": "S-benzyl N,N-dipropylcarbamothioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:39.479Z"
+  },
+  "1918-00-9": {
+    "query_key": "1918-00-9",
+    "cas_number": "1918-00-9",
+    "molecular_formula": "C8H6Cl2O3",
+    "molecular_weight": 221.03,
+    "log_kow": 2.2,
+    "iupac_name": "3,6-dichloro-2-methoxybenzoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:40.227Z"
+  },
+  "33956-49-9": {
+    "query_key": "33956-49-9",
+    "cas_number": "33956-49-9",
+    "molecular_formula": "C12H22O",
+    "molecular_weight": 182.3,
+    "log_kow": 3.9,
+    "iupac_name": "(8E,10E)-dodeca-8,10-dien-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:40.960Z"
+  },
+  "35554-44-0": {
+    "query_key": "35554-44-0",
+    "cas_number": "35554-44-0",
+    "molecular_formula": "C14H14Cl2N2O",
+    "molecular_weight": 297.2,
+    "log_kow": 3.8,
+    "iupac_name": "1-[2-(2,4-dichlorophenyl)-2-prop-2-enoxyethyl]imidazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:41.704Z"
+  },
+  "946578-00-3": {
+    "query_key": "946578-00-3",
+    "cas_number": "946578-00-3",
+    "molecular_formula": "C10H10F3N3OS",
+    "molecular_weight": 277.27,
+    "log_kow": 2.2,
+    "iupac_name": "[methyl-oxo-[1-[6-(trifluoromethyl)-3-pyridinyl]ethyl]-lambda6-sulfanylidene]cyanamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:42.319Z"
+  },
+  "58594-45-9": {
+    "query_key": "58594-45-9",
+    "cas_number": "58594-45-9",
+    "molecular_formula": "C18H34O",
+    "molecular_weight": 266.5,
+    "log_kow": 7.2,
+    "iupac_name": "(Z)-octadec-13-enal",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:43.042Z"
+  },
+  "112-53-8": {
+    "query_key": "112-53-8",
+    "cas_number": "112-53-8",
+    "molecular_formula": "C12H26O",
+    "molecular_weight": 186.33,
+    "log_kow": 5.1,
+    "iupac_name": "dodecan-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:43.645Z"
+  },
+  "94-74-6": {
+    "query_key": "94-74-6",
+    "cas_number": "94-74-6",
+    "molecular_formula": "C9H9ClO3",
+    "molecular_weight": 200.62,
+    "log_kow": 2.6,
+    "iupac_name": "2-(4-chloro-2-methylphenoxy)acetic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:44.387Z"
+  },
+  "958647-10-4": {
+    "query_key": "958647-10-4",
+    "cas_number": "958647-10-4",
+    "molecular_formula": "C19H14F4N2OS2",
+    "molecular_weight": 426.5,
+    "log_kow": 5.6,
+    "iupac_name": "(2Z)-2-[2-fluoro-5-(trifluoromethyl)phenyl]sulfanyl-2-[3-(2-methoxyphenyl)-1,3-thiazolidin-2-ylidene]acetonitrile",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:45.079Z"
+  },
+  "112-72-1": {
+    "query_key": "112-72-1",
+    "cas_number": "112-72-1",
+    "molecular_formula": "C14H30O",
+    "molecular_weight": 214.39,
+    "log_kow": 6.2,
+    "iupac_name": "tetradecan-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:45.823Z"
+  },
+  "66332-96-5": {
+    "query_key": "66332-96-5",
+    "cas_number": "66332-96-5",
+    "molecular_formula": "C17H16F3NO2",
+    "molecular_weight": 323.31,
+    "log_kow": 3.7,
+    "iupac_name": "N-(3-propan-2-yloxyphenyl)-2-(trifluoromethyl)benzamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:46.563Z"
+  },
+  "41483-43-6": {
+    "query_key": "41483-43-6",
+    "cas_number": "41483-43-6",
+    "molecular_formula": "C13H24N4O3S",
+    "molecular_weight": 316.42,
+    "log_kow": 2.7,
+    "iupac_name": "[5-butyl-2-(ethylamino)-6-methylpyrimidin-4-yl] N,N-dimethylsulfamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:47.397Z"
+  },
+  "76738-62-0": {
+    "query_key": "76738-62-0",
+    "cas_number": "76738-62-0",
+    "molecular_formula": "C15H20ClN3O",
+    "molecular_weight": 293.79,
+    "log_kow": 3.2,
+    "iupac_name": "(2S,3S)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1,2,4-triazol-1-yl)pentan-3-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:48.120Z"
+  },
+  "23103-98-2": {
+    "query_key": "23103-98-2",
+    "cas_number": "23103-98-2",
+    "molecular_formula": "C11H18N4O2",
+    "molecular_weight": 238.29,
+    "log_kow": 1.7,
+    "iupac_name": "[2-(dimethylamino)-5,6-dimethylpyrimidin-4-yl] N,N-dimethylcarbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:48.868Z"
+  },
+  "42576-02-3": {
+    "query_key": "42576-02-3",
+    "cas_number": "42576-02-3",
+    "molecular_formula": "C14H9Cl2NO5",
+    "molecular_weight": 342.1,
+    "log_kow": 4.5,
+    "iupac_name": "methyl 5-(2,4-dichlorophenoxy)-2-nitrobenzoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:49.605Z"
+  },
+  "64-19-7": {
+    "query_key": "64-19-7",
+    "cas_number": "64-19-7",
+    "molecular_formula": "C2H4O2",
+    "molecular_weight": 60.05,
+    "log_kow": -0.2,
+    "iupac_name": "acetic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:50.345Z"
+  },
+  "148-79-8": {
+    "query_key": "148-79-8",
+    "cas_number": "148-79-8",
+    "molecular_formula": "C10H7N3S",
+    "molecular_weight": 201.25,
+    "log_kow": 2.5,
+    "iupac_name": "4-(1H-benzimidazol-2-yl)-1,3-thiazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:51.115Z"
+  },
+  "137-30-4": {
+    "query_key": "137-30-4",
+    "cas_number": "137-30-4",
+    "molecular_formula": "C6H12N2S4Zn",
+    "molecular_weight": 305.8,
+    "log_kow": null,
+    "iupac_name": "zinc bis(N,N-dimethylcarbamodithioate)",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:51.834Z"
+  },
+  "2164-08-1": {
+    "query_key": "2164-08-1",
+    "cas_number": "2164-08-1",
+    "molecular_formula": "C13H18N2O2",
+    "molecular_weight": 234.29,
+    "log_kow": 1.7,
+    "iupac_name": "3-cyclohexyl-1,5,6,7-tetrahydrocyclopenta[d]pyrimidine-2,4-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:52.578Z"
+  },
+  "36734-19-7": {
+    "query_key": "36734-19-7",
+    "cas_number": "36734-19-7",
+    "molecular_formula": "C13H13Cl2N3O3",
+    "molecular_weight": 330.16,
+    "log_kow": 3.1,
+    "iupac_name": "3-(3,5-dichlorophenyl)-2,4-dioxo-N-propan-2-ylimidazolidine-1-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:53.310Z"
+  },
+  "110488-70-5": {
+    "query_key": "110488-70-5",
+    "cas_number": "110488-70-5",
+    "molecular_formula": "C21H22ClNO4",
+    "molecular_weight": 387.9,
+    "log_kow": 3.9,
+    "iupac_name": "3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)-1-morpholin-4-ylprop-2-en-1-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:54.228Z"
+  },
+  "8018-01-7": {
+    "query_key": "8018-01-7",
+    "cas_number": "8018-01-7",
+    "molecular_formula": "C8H12MnN4S8Zn",
+    "molecular_weight": 541.1,
+    "log_kow": null,
+    "iupac_name": "zinc;manganese(2+);bis(N-[2-(sulfidocarbothioylamino)ethyl]carbamodithioate)",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:54.964Z"
+  },
+  "100-97-0": {
+    "query_key": "100-97-0",
+    "cas_number": "100-97-0",
+    "molecular_formula": "C6H12N4",
+    "molecular_weight": 140.19,
+    "log_kow": 0.3,
+    "iupac_name": "1,3,5,7-tetrazatricyclo[3.3.1.13,7]decane",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:55.677Z"
+  },
+  "23135-22-0": {
+    "query_key": "23135-22-0",
+    "cas_number": "23135-22-0",
+    "molecular_formula": "C7H13N3O3S",
+    "molecular_weight": 219.26,
+    "log_kow": -0.5,
+    "iupac_name": "methyl 2-(dimethylamino)-N-(methylcarbamoyloxy)-2-oxoethanimidothioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:56.415Z"
+  },
+  "21087-64-9": {
+    "query_key": "21087-64-9",
+    "cas_number": "21087-64-9",
+    "molecular_formula": "C8H14N4OS",
+    "molecular_weight": 214.29,
+    "log_kow": 1.7,
+    "iupac_name": "4-amino-6-tert-butyl-3-methylsulfanyl-1,2,4-triazin-5-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:57.066Z"
+  },
+  "88671-89-0": {
+    "query_key": "88671-89-0",
+    "cas_number": "88671-89-0",
+    "molecular_formula": "C15H17ClN4",
+    "molecular_weight": 288.77,
+    "log_kow": 2.9,
+    "iupac_name": "2-(4-chlorophenyl)-2-(1,2,4-triazol-1-ylmethyl)hexanenitrile",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:57.681Z"
+  },
+  "60207-90-1": {
+    "query_key": "60207-90-1",
+    "cas_number": "60207-90-1",
+    "molecular_formula": "C15H17Cl2N3O2",
+    "molecular_weight": 342.2,
+    "log_kow": 3.5,
+    "iupac_name": "1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3-dioxolan-2-yl]methyl]-1,2,4-triazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:58.292Z"
+  },
+  "98730-04-2": {
+    "query_key": "98730-04-2",
+    "cas_number": "98730-04-2",
+    "molecular_formula": "C11H11Cl2NO2",
+    "molecular_weight": 260.11,
+    "log_kow": 2.8,
+    "iupac_name": "2,2-dichloro-1-(3-methyl-2,3-dihydro-1,4-benzoxazin-4-yl)ethanone",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:58.964Z"
+  },
+  "94361-06-5": {
+    "query_key": "94361-06-5",
+    "cas_number": "94361-06-5",
+    "molecular_formula": "C15H18ClN3O",
+    "molecular_weight": 291.77,
+    "log_kow": 2.9,
+    "iupac_name": "2-(4-chlorophenyl)-3-cyclopropyl-1-(1,2,4-triazol-1-yl)butan-2-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:41:59.608Z"
+  },
+  "138261-41-3": {
+    "query_key": "138261-41-3",
+    "cas_number": "138261-41-3",
+    "molecular_formula": "C9H10ClN5O2",
+    "molecular_weight": 255.66,
+    "log_kow": 1.2,
+    "iupac_name": "(NE)-N-[1-[(6-chloro-3-pyridinyl)methyl]imidazolidin-2-ylidene]nitramide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:42:00.248Z"
+  },
+  "61-82-5": {
+    "query_key": "61-82-5",
+    "cas_number": "61-82-5",
+    "molecular_formula": "C2H4N4",
+    "molecular_weight": 84.08,
+    "log_kow": -0.4,
+    "iupac_name": "1H-1,2,4-triazol-5-amine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:42:00.811Z"
+  },
+  "76674-21-0": {
+    "query_key": "76674-21-0",
+    "cas_number": "76674-21-0",
+    "molecular_formula": "C16H13F2N3O",
+    "molecular_weight": 301.29,
+    "log_kow": 2.3,
+    "iupac_name": "1-(2-fluorophenyl)-1-(4-fluorophenyl)-2-(1,2,4-triazol-1-yl)ethanol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:42:01.460Z"
+  },
+  "16752-77-5": {
+    "query_key": "16752-77-5",
+    "cas_number": "16752-77-5",
+    "molecular_formula": "C5H10N2O2S",
+    "molecular_weight": 162.21,
+    "log_kow": 0.6,
+    "iupac_name": "methyl N-(methylcarbamoyloxy)ethanimidothioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:42:02.138Z"
+  },
+  "1071-83-6": {
+    "query_key": "1071-83-6",
+    "cas_number": "1071-83-6",
+    "molecular_formula": "C3H8NO5P",
+    "molecular_weight": 169.07,
+    "log_kow": -4.6,
+    "iupac_name": "2-(phosphonomethylamino)acetic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:42:02.756Z"
+  },
+  "133855-98-8": {
+    "query_key": "133855-98-8",
+    "cas_number": "133855-98-8",
+    "molecular_formula": "C17H13ClFN3O",
+    "molecular_weight": 329.8,
+    "log_kow": 3.2,
+    "iupac_name": "1-[[(2S,3R)-3-(2-chlorophenyl)-2-(4-fluorophenyl)oxiran-2-yl]methyl]-1,2,4-triazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:42:03.391Z"
+  },
+  "66215-27-8": {
+    "query_key": "66215-27-8",
+    "cas_number": "66215-27-8",
+    "molecular_formula": "C6H10N6",
+    "molecular_weight": 166.18,
+    "log_kow": -0.2,
+    "iupac_name": "2-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-22T23:42:04.009Z"
+  },
+  "hexitiazox": {
+    "query_key": "hexitiazox",
+    "cas_number": "78587-05-0",
+    "molecular_formula": "C17H21ClN2O2S",
+    "molecular_weight": 352.9,
+    "log_kow": 4.5,
+    "iupac_name": "(4S,5S)-5-(4-chlorophenyl)-N-cyclohexyl-4-methyl-2-oxo-1,3-thiazolidine-3-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:04.420Z"
+  },
+  "deltametrina": {
+    "query_key": "deltametrina",
+    "cas_number": "52918-63-5",
+    "molecular_formula": "C22H19Br2NO3",
+    "molecular_weight": 505.2,
+    "log_kow": 6.2,
+    "iupac_name": "trans-[(S)-cyano-(3-phenoxyphenyl)methyl] (1R,3R)-3-(2,2-dibromoethenyl)-2,2-dimethylcyclopropane-1-carboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:04.930Z"
+  },
+  "aclonifena": {
+    "query_key": "aclonifena",
+    "cas_number": "74070-46-5",
+    "molecular_formula": "C12H9ClN2O3",
+    "molecular_weight": 264.66,
+    "log_kow": 3.8,
+    "iupac_name": "2-chloro-6-nitro-3-phenoxyaniline",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:05.791Z"
+  },
+  "pendimetalina": {
+    "query_key": "pendimetalina",
+    "cas_number": "40487-42-1",
+    "molecular_formula": "C13H19N3O4",
+    "molecular_weight": 281.31,
+    "log_kow": 5.2,
+    "iupac_name": "3,4-dimethyl-2,6-dinitro-N-pentan-3-ylaniline",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:06.334Z"
+  },
+  "terbutilazina": {
+    "query_key": "terbutilazina",
+    "cas_number": "5915-41-3",
+    "molecular_formula": "C9H16ClN5",
+    "molecular_weight": 229.71,
+    "log_kow": 3.1,
+    "iupac_name": "2-N-tert-butyl-6-chloro-4-N-ethyl-1,3,5-triazine-2,4-diamine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:10.705Z"
+  },
+  "azadiractina": {
+    "query_key": "azadiractina",
+    "cas_number": "11141-17-6",
+    "molecular_formula": "C35H44O16",
+    "molecular_weight": 720.7,
+    "log_kow": -0.6,
+    "iupac_name": "dimethyl (1S,4S,5R,6S,7S,8R,11S,12R,14S,15R)-12-acetyloxy-4,7-dihydroxy-6-[(1S,2S,6S,8S,9R,11S)-2-hydroxy-11-methyl-5,7,10-trioxatetracyclo[6.3.1.02,6.09,11]dodec-3-en-9-yl]-6-methyl-14-[(E)-2-methylbut-2-enoyl]oxy-3,9-dioxatetracyclo[6.6.1.01,5.011,15]pentadecane-4,11-dicarboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:11.943Z"
+  },
+  "zoxamida": {
+    "query_key": "zoxamida",
+    "cas_number": "156052-68-5",
+    "molecular_formula": "C14H16Cl3NO2",
+    "molecular_weight": 336.6,
+    "log_kow": 4.3,
+    "iupac_name": "3,5-dichloro-N-(1-chloro-3-methyl-2-oxopentan-3-yl)-4-methylbenzamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:13.349Z"
+  },
+  "azoxistrobina": {
+    "query_key": "azoxistrobina",
+    "cas_number": "131860-33-8",
+    "molecular_formula": "C22H17N3O5",
+    "molecular_weight": 403.4,
+    "log_kow": 3.7,
+    "iupac_name": "methyl (E)-2-[2-[6-(2-cyanophenoxy)pyrimidin-4-yl]oxyphenyl]-3-methoxyprop-2-enoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:14.201Z"
+  },
+  "piraclostrobina": {
+    "query_key": "piraclostrobina",
+    "cas_number": "175013-18-0",
+    "molecular_formula": "C19H18ClN3O4",
+    "molecular_weight": 387.8,
+    "log_kow": 4.1,
+    "iupac_name": "methyl N-[2-[[1-(4-chlorophenyl)pyrazol-3-yl]oxymethyl]phenyl]-N-methoxycarbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:15.026Z"
+  },
+  "captana": {
+    "query_key": "captana",
+    "cas_number": "133-06-2",
+    "molecular_formula": "C9H8Cl3NO2S",
+    "molecular_weight": 300.6,
+    "log_kow": 2.4,
+    "iupac_name": "2-(trichloromethylsulfanyl)-3a,4,7,7a-tetrahydroisoindole-1,3-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:23.334Z"
+  },
+  "trifloxistrobina": {
+    "query_key": "trifloxistrobina",
+    "cas_number": "141517-21-7",
+    "molecular_formula": "C20H19F3N2O4",
+    "molecular_weight": 408.4,
+    "log_kow": 4.9,
+    "iupac_name": "methyl (2E)-2-methoxyimino-2-[2-[[(E)-1-[3-(trifluoromethyl)phenyl]ethylideneamino]oxymethyl]phenyl]acetate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:24.114Z"
+  },
+  "bentazona": {
+    "query_key": "bentazona",
+    "cas_number": "25057-89-0",
+    "molecular_formula": "C10H12N2O3S",
+    "molecular_weight": 240.28,
+    "log_kow": 2.8,
+    "iupac_name": "2,2-dioxo-3-propan-2-yl-1H-2lambda6,1,3-benzothiadiazin-4-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:26.066Z"
+  },
+  "boscalide": {
+    "query_key": "boscalide",
+    "cas_number": "188425-85-6",
+    "molecular_formula": "C18H12Cl2N2O",
+    "molecular_weight": 343.2,
+    "log_kow": 4.9,
+    "iupac_name": "2-chloro-N-[2-(4-chlorophenyl)phenyl]pyridine-3-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:27.159Z"
+  },
+  "dióxido de carbono": {
+    "query_key": "dióxido de carbono",
+    "cas_number": "124-38-9",
+    "molecular_formula": "CO2",
+    "molecular_weight": 44.009,
+    "log_kow": 0.9,
+    "iupac_name": "carbon dioxide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:43.294Z"
+  },
+  "Azoxistrobina": {
+    "query_key": "Azoxistrobina",
+    "cas_number": "131860-33-8",
+    "molecular_formula": "C22H17N3O5",
+    "molecular_weight": 403.4,
+    "log_kow": 3.7,
+    "iupac_name": "methyl (E)-2-[2-[6-(2-cyanophenoxy)pyrimidin-4-yl]oxyphenyl]-3-methoxyprop-2-enoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:21:48.004Z"
+  },
+  "(Z)-8-dodecen-1-ol": {
+    "query_key": "(Z)-8-dodecen-1-ol",
+    "cas_number": "40642-40-8",
+    "molecular_formula": "C12H24O",
+    "molecular_weight": 184.32,
+    "log_kow": 4.2,
+    "iupac_name": "(Z)-dodec-8-en-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:00.806Z"
+  },
+  "ácido benzóico": {
+    "query_key": "ácido benzóico",
+    "cas_number": "65-85-0",
+    "molecular_formula": "C7H6O2",
+    "molecular_weight": 122.12,
+    "log_kow": 1.9,
+    "iupac_name": "benzoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:08.355Z"
+  },
+  "Deltametrina": {
+    "query_key": "Deltametrina",
+    "cas_number": "52918-63-5",
+    "molecular_formula": "C22H19Br2NO3",
+    "molecular_weight": 505.2,
+    "log_kow": 6.2,
+    "iupac_name": "trans-[(S)-cyano-(3-phenoxyphenyl)methyl] (1R,3R)-3-(2,2-dibromoethenyl)-2,2-dimethylcyclopropane-1-carboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:16.420Z"
+  },
+  "iprodiona": {
+    "query_key": "iprodiona",
+    "cas_number": "36734-19-7",
+    "molecular_formula": "C13H13Cl2N3O3",
+    "molecular_weight": 330.16,
+    "log_kow": 3.1,
+    "iupac_name": "3-(3,5-dichlorophenyl)-2,4-dioxo-N-propan-2-ylimidazolidine-1-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:30.294Z"
+  },
+  "dimetomorfe": {
+    "query_key": "dimetomorfe",
+    "cas_number": null,
+    "molecular_formula": "C21H22ClNO4",
+    "molecular_weight": 387.9,
+    "log_kow": 3.9,
+    "iupac_name": "3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)-1-morpholin-4-ylprop-2-en-1-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:31.260Z"
+  },
+  "miclobutanil": {
+    "query_key": "miclobutanil",
+    "cas_number": "88671-89-0",
+    "molecular_formula": "C15H17ClN4",
+    "molecular_weight": 288.77,
+    "log_kow": 2.9,
+    "iupac_name": "2-(4-chlorophenyl)-2-(1,2,4-triazol-1-ylmethyl)hexanenitrile",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:34.801Z"
+  },
+  "Iprodiona": {
+    "query_key": "Iprodiona",
+    "cas_number": "36734-19-7",
+    "molecular_formula": "C13H13Cl2N3O3",
+    "molecular_weight": 330.16,
+    "log_kow": 3.1,
+    "iupac_name": "3-(3,5-dichlorophenyl)-2,4-dioxo-N-propan-2-ylimidazolidine-1-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:45.253Z"
+  },
+  "109-52-4": {
+    "query_key": "109-52-4",
+    "cas_number": "109-52-4",
+    "molecular_formula": "C5H10O2",
+    "molecular_weight": 102.13,
+    "log_kow": 1.4,
+    "iupac_name": "pentanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:50.235Z"
+  },
+  "76578-12-6": {
+    "query_key": "76578-12-6",
+    "cas_number": "76578-12-6",
+    "molecular_formula": "C17H13ClN2O4",
+    "molecular_weight": 344.7,
+    "log_kow": 3.6,
+    "iupac_name": "2-[4-(6-chloroquinoxalin-2-yl)oxyphenoxy]propanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:50.790Z"
+  },
+  "7440-50-8": {
+    "query_key": "7440-50-8",
+    "cas_number": "7440-50-8",
+    "molecular_formula": "Cu",
+    "molecular_weight": 63.55,
+    "log_kow": null,
+    "iupac_name": "copper",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:51.519Z"
+  },
+  "2439-10-3": {
+    "query_key": "2439-10-3",
+    "cas_number": "2439-10-3",
+    "molecular_formula": "C15H33N3O2",
+    "molecular_weight": 287.44,
+    "log_kow": null,
+    "iupac_name": "acetic acid;2-dodecylguanidine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:52.316Z"
+  },
+  "119791-41-2": {
+    "query_key": "119791-41-2",
+    "cas_number": "119791-41-2",
+    "molecular_formula": "C49H75NO13",
+    "molecular_weight": 886.1,
+    "log_kow": 4.1,
+    "iupac_name": "(1'R,3S,4'S,6S,8'R,10'E,12'S,13'S,14'E,16'E,20'R,21'R,24'S)-2-[(2S)-butan-2-yl]-21',24'-dihydroxy-12'-[(2R,4S,5S,6S)-4-methoxy-5-[(2S,4S,5R,6S)-4-methoxy-6-methyl-5-(methylamino)oxan-2-yl]oxy-6-methyloxan-2-yl]oxy-3,11',13',22'-tetramethylspiro[2,3-dihydropyran-6,6'-3,7,19-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa-10,14,16,22-tetraene]-2'-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:53.074Z"
+  },
+  "158062-67-0": {
+    "query_key": "158062-67-0",
+    "cas_number": "158062-67-0",
+    "molecular_formula": "C9H6F3N3O",
+    "molecular_weight": 229.16,
+    "log_kow": 0.8,
+    "iupac_name": "N-(cyanomethyl)-4-(trifluoromethyl)pyridine-3-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:53.784Z"
+  },
+  "111479-05-1": {
+    "query_key": "111479-05-1",
+    "cas_number": "111479-05-1",
+    "molecular_formula": "C22H22ClN3O5",
+    "molecular_weight": 443.9,
+    "log_kow": 4.6,
+    "iupac_name": "2-(propan-2-ylideneamino)oxyethyl (2R)-2-[4-(6-chloroquinoxalin-2-yl)oxyphenoxy]propanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:54.568Z"
+  },
+  "11141-17-6": {
+    "query_key": "11141-17-6",
+    "cas_number": "11141-17-6",
+    "molecular_formula": "C35H44O16",
+    "molecular_weight": 720.7,
+    "log_kow": -0.6,
+    "iupac_name": "dimethyl (1S,4S,5R,6S,7S,8R,11S,12R,14S,15R)-12-acetyloxy-4,7-dihydroxy-6-[(1S,2S,6S,8S,9R,11S)-2-hydroxy-11-methyl-5,7,10-trioxatetracyclo[6.3.1.02,6.09,11]dodec-3-en-9-yl]-6-methyl-14-[(E)-2-methylbut-2-enoyl]oxy-3,9-dioxatetracyclo[6.6.1.01,5.011,15]pentadecane-4,11-dicarboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:55.321Z"
+  },
+  "400852-66-6": {
+    "query_key": "400852-66-6",
+    "cas_number": "400852-66-6",
+    "molecular_formula": "C16H19N5O9S2",
+    "molecular_weight": 489.5,
+    "log_kow": 0.3,
+    "iupac_name": "2-[(4,6-dimethoxypyrimidin-2-yl)carbamoylsulfamoyl]-4-(methanesulfonamidomethyl)benzoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:56.098Z"
+  },
+  "374726-62-2": {
+    "query_key": "374726-62-2",
+    "cas_number": "374726-62-2",
+    "molecular_formula": "C23H22ClNO4",
+    "molecular_weight": 411.9,
+    "log_kow": 3.9,
+    "iupac_name": "2-(4-chlorophenyl)-N-[2-(3-methoxy-4-prop-2-ynoxyphenyl)ethyl]-2-prop-2-ynoxyacetamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:56.991Z"
+  },
+  "120116-88-3": {
+    "query_key": "120116-88-3",
+    "cas_number": "120116-88-3",
+    "molecular_formula": "C13H13ClN4O2S",
+    "molecular_weight": 324.79,
+    "log_kow": 2.6,
+    "iupac_name": "4-chloro-2-cyano-N,N-dimethyl-5-(4-methylphenyl)imidazole-1-sulfonamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:57.742Z"
+  },
+  "111991-09-4": {
+    "query_key": "111991-09-4",
+    "cas_number": "111991-09-4",
+    "molecular_formula": "C15H18N6O6S",
+    "molecular_weight": 410.4,
+    "log_kow": 0.6,
+    "iupac_name": "2-[(4,6-dimethoxypyrimidin-2-yl)carbamoylsulfamoyl]-N,N-dimethylpyridine-3-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:58.481Z"
+  },
+  "122931-48-0": {
+    "query_key": "122931-48-0",
+    "cas_number": "122931-48-0",
+    "molecular_formula": "C14H17N5O7S2",
+    "molecular_weight": 431.4,
+    "log_kow": 0.7,
+    "iupac_name": "1-(4,6-dimethoxypyrimidin-2-yl)-3-[(3-ethylsulfonyl-2-pyridinyl)sulfonyl]urea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:22:59.239Z"
+  },
+  "185119-76-0": {
+    "query_key": "185119-76-0",
+    "cas_number": "185119-76-0",
+    "molecular_formula": "C13H12IN5O6S",
+    "molecular_weight": 493.24,
+    "log_kow": 1.9,
+    "iupac_name": "4-iodo-2-[(4-methoxy-6-methyl-1,3,5-triazin-2-yl)carbamoylsulfamoyl]benzoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:00.049Z"
+  },
+  "243973-20-8": {
+    "query_key": "243973-20-8",
+    "cas_number": "243973-20-8",
+    "molecular_formula": "C23H32N2O4",
+    "molecular_weight": 400.5,
+    "log_kow": 4.6,
+    "iupac_name": "[8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydropyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl] 2,2-dimethylpropanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:00.779Z"
+  },
+  "145701-23-1": {
+    "query_key": "145701-23-1",
+    "cas_number": "145701-23-1",
+    "molecular_formula": "C12H8F3N5O3S",
+    "molecular_weight": 359.29,
+    "log_kow": 1.6,
+    "iupac_name": "N-(2,6-difluorophenyl)-8-fluoro-5-methoxy-[1,2,4]triazolo[1,5-c]pyrimidine-2-sulfonamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:01.510Z"
+  },
+  "24579-73-5": {
+    "query_key": "24579-73-5",
+    "cas_number": "24579-73-5",
+    "molecular_formula": "C9H20N2O2",
+    "molecular_weight": 188.27,
+    "log_kow": 1.2,
+    "iupac_name": "propyl N-[3-(dimethylamino)propyl]carbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:02.272Z"
+  },
+  "533-74-4": {
+    "query_key": "533-74-4",
+    "cas_number": "533-74-4",
+    "molecular_formula": "C5H10N2S2",
+    "molecular_weight": 162.3,
+    "log_kow": 1.3,
+    "iupac_name": "3,5-dimethyl-1,3,5-thiadiazinane-2-thione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:03.043Z"
+  },
+  "57960-19-7": {
+    "query_key": "57960-19-7",
+    "cas_number": "57960-19-7",
+    "molecular_formula": "C24H32O4",
+    "molecular_weight": 384.5,
+    "log_kow": 7.6,
+    "iupac_name": "(3-dodecyl-1,4-dioxonaphthalen-2-yl) acetate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:03.767Z"
+  },
+  "188425-85-6": {
+    "query_key": "188425-85-6",
+    "cas_number": "188425-85-6",
+    "molecular_formula": "C18H12Cl2N2O",
+    "molecular_weight": 343.2,
+    "log_kow": 4.9,
+    "iupac_name": "2-chloro-N-[2-(4-chlorophenyl)phenyl]pyridine-3-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:04.508Z"
+  },
+  "219714-96-2": {
+    "query_key": "219714-96-2",
+    "cas_number": "219714-96-2",
+    "molecular_formula": "C16H14F5N5O5S",
+    "molecular_weight": 483.4,
+    "log_kow": 2.9,
+    "iupac_name": "2-(2,2-difluoroethoxy)-N-(5,8-dimethoxy-[1,2,4]triazolo[1,5-c]pyrimidin-2-yl)-6-(trifluoromethyl)benzenesulfonamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:05.268Z"
+  },
+  "153233-91-1": {
+    "query_key": "153233-91-1",
+    "cas_number": "153233-91-1",
+    "molecular_formula": "C21H23F2NO2",
+    "molecular_weight": 359.4,
+    "log_kow": 5.4,
+    "iupac_name": "4-(4-tert-butyl-2-ethoxyphenyl)-2-(2,6-difluorophenyl)-4,5-dihydro-1,3-oxazole",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:05.953Z"
+  },
+  "41394-05-2": {
+    "query_key": "41394-05-2",
+    "cas_number": "41394-05-2",
+    "molecular_formula": "C10H10N4O",
+    "molecular_weight": 202.21,
+    "log_kow": 0.7,
+    "iupac_name": "4-amino-3-methyl-6-phenyl-1,2,4-triazin-5-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:06.697Z"
+  },
+  "67129-08-2": {
+    "query_key": "67129-08-2",
+    "cas_number": "67129-08-2",
+    "molecular_formula": "C14H16ClN3O",
+    "molecular_weight": 277.75,
+    "log_kow": 2.7,
+    "iupac_name": "2-chloro-N-(2,6-dimethylphenyl)-N-(pyrazol-1-ylmethyl)acetamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:07.462Z"
+  },
+  "83066-88-0": {
+    "query_key": "83066-88-0",
+    "cas_number": "83066-88-0",
+    "molecular_formula": "C15H12F3NO4",
+    "molecular_weight": 327.25,
+    "log_kow": 2.9,
+    "iupac_name": "(2R)-2-[4-[[5-(trifluoromethyl)-2-pyridinyl]oxy]phenoxy]propanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:08.265Z"
+  },
+  "94125-34-5": {
+    "query_key": "94125-34-5",
+    "cas_number": "94125-34-5",
+    "molecular_formula": "C15H16F3N5O4S",
+    "molecular_weight": 419.4,
+    "log_kow": 3.4,
+    "iupac_name": "1-(4-methoxy-6-methyl-1,3,5-triazin-2-yl)-3-[2-(3,3,3-trifluoropropyl)phenyl]sulfonylurea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:09.136Z"
+  },
+  "120923-37-7": {
+    "query_key": "120923-37-7",
+    "cas_number": "120923-37-7",
+    "molecular_formula": "C9H15N5O7S2",
+    "molecular_weight": 369.4,
+    "log_kow": -0.2,
+    "iupac_name": "1-(4,6-dimethoxypyrimidin-2-yl)-3-[methyl(methylsulfonyl)sulfamoyl]urea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:10.315Z"
+  },
+  "104040-78-0": {
+    "query_key": "104040-78-0",
+    "cas_number": "104040-78-0",
+    "molecular_formula": "C13H12F3N5O5S",
+    "molecular_weight": 407.33,
+    "log_kow": 2,
+    "iupac_name": "1-(4,6-dimethoxypyrimidin-2-yl)-3-[[3-(trifluoromethyl)-2-pyridinyl]sulfonyl]urea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:11.066Z"
+  },
+  "105512-06-9": {
+    "query_key": "105512-06-9",
+    "cas_number": "105512-06-9",
+    "molecular_formula": "C17H13ClFNO4",
+    "molecular_weight": 349.7,
+    "log_kow": 3.9,
+    "iupac_name": "prop-2-ynyl (2R)-2-[4-[(5-chloro-3-fluoro-2-pyridinyl)oxy]phenoxy]propanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:11.855Z"
+  },
+  "180409-60-3": {
+    "query_key": "180409-60-3",
+    "cas_number": "180409-60-3",
+    "molecular_formula": "C20H17F5N2O2",
+    "molecular_weight": 412.4,
+    "log_kow": 5,
+    "iupac_name": "N-[(Z)-N-(cyclopropylmethoxy)-C-[2,3-difluoro-6-(trifluoromethyl)phenyl]carbonimidoyl]-2-phenylacetamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:12.591Z"
+  },
+  "15165-67-0": {
+    "query_key": "15165-67-0",
+    "cas_number": "15165-67-0",
+    "molecular_formula": "C9H8Cl2O3",
+    "molecular_weight": 235.06,
+    "log_kow": 3.4,
+    "iupac_name": "(2R)-2-(2,4-dichlorophenoxy)propanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:13.352Z"
+  },
+  "124-38-9": {
+    "query_key": "124-38-9",
+    "cas_number": "124-38-9",
+    "molecular_formula": "CO2",
+    "molecular_weight": 44.009,
+    "log_kow": 0.9,
+    "iupac_name": "carbon dioxide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:14.077Z"
+  },
+  "173159-57-4": {
+    "query_key": "173159-57-4",
+    "cas_number": "173159-57-4",
+    "molecular_formula": "C17H20N6O7S",
+    "molecular_weight": 452.4,
+    "log_kow": 0.5,
+    "iupac_name": "2-[(4,6-dimethoxypyrimidin-2-yl)carbamoylsulfamoyl]-4-formamido-N,N-dimethylbenzamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:14.803Z"
+  },
+  "23422-53-9": {
+    "query_key": "23422-53-9",
+    "cas_number": "23422-53-9",
+    "molecular_formula": "C11H16ClN3O2",
+    "molecular_weight": 257.72,
+    "log_kow": null,
+    "iupac_name": "[3-(dimethylaminomethylideneamino)phenyl] N-methylcarbamate;hydrochloride",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:15.727Z"
+  },
+  "16484-77-8": {
+    "query_key": "16484-77-8",
+    "cas_number": "16484-77-8",
+    "molecular_formula": "C10H11ClO3",
+    "molecular_weight": 214.64,
+    "log_kow": 3.1,
+    "iupac_name": "(2R)-2-(4-chloro-2-methylphenoxy)propanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:16.544Z"
+  },
+  "149877-41-8": {
+    "query_key": "149877-41-8",
+    "cas_number": "149877-41-8",
+    "molecular_formula": "C17H20N2O3",
+    "molecular_weight": 300.35,
+    "log_kow": 4.2,
+    "iupac_name": "propan-2-yl N-(2-methoxy-5-phenylanilino)carbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:17.277Z"
+  },
+  "102851-06-9": {
+    "query_key": "102851-06-9",
+    "cas_number": "102851-06-9",
+    "molecular_formula": "C26H22ClF3N2O3",
+    "molecular_weight": 502.9,
+    "log_kow": 7.7,
+    "iupac_name": "[cyano-(3-phenoxyphenyl)methyl] (2R)-2-[2-chloro-4-(trifluoromethyl)anilino]-3-methylbutanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:18.589Z"
+  },
+  "95617-09-7": {
+    "query_key": "95617-09-7",
+    "cas_number": "95617-09-7",
+    "molecular_formula": "C16H12ClNO5",
+    "molecular_weight": 333.72,
+    "log_kow": 3.4,
+    "iupac_name": "2-[4-[(6-chloro-1,3-benzoxazol-2-yl)oxy]phenoxy]propanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:19.325Z"
+  },
+  "3060-89-7": {
+    "query_key": "3060-89-7",
+    "cas_number": "3060-89-7",
+    "molecular_formula": "C9H11BrN2O2",
+    "molecular_weight": 259.1,
+    "log_kow": 2.4,
+    "iupac_name": "3-(4-bromophenyl)-1-methoxy-1-methylurea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:19.883Z"
+  },
+  "40843-25-2": {
+    "query_key": "40843-25-2",
+    "cas_number": "40843-25-2",
+    "molecular_formula": "C15H12Cl2O4",
+    "molecular_weight": 327.2,
+    "log_kow": 5,
+    "iupac_name": "2-[4-(2,4-dichlorophenoxy)phenoxy]propanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:20.606Z"
+  },
+  "173662-97-0": {
+    "query_key": "173662-97-0",
+    "cas_number": "173662-97-0",
+    "molecular_formula": "C19H23NO3",
+    "molecular_weight": 313.4,
+    "log_kow": 3.3,
+    "iupac_name": "2-[2-[(2,5-dimethylphenoxy)methyl]phenyl]-2-methoxy-N-methylacetamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:21.335Z"
+  },
+  "40642-40-8": {
+    "query_key": "40642-40-8",
+    "cas_number": "40642-40-8",
+    "molecular_formula": "C12H24O",
+    "molecular_weight": 184.32,
+    "log_kow": 4.2,
+    "iupac_name": "(Z)-dodec-8-en-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:22.050Z"
+  },
+  "875915-78-9": {
+    "query_key": "875915-78-9",
+    "cas_number": "875915-78-9",
+    "molecular_formula": "C20H25NO3S",
+    "molecular_weight": 359.5,
+    "log_kow": 4.7,
+    "iupac_name": "3-methyl-N-[2-methyl-1-(2-methyl-4-propan-2-yloxyphenyl)-1-oxopropan-2-yl]thiophene-2-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:22.799Z"
+  },
+  "348635-87-0": {
+    "query_key": "348635-87-0",
+    "cas_number": "348635-87-0",
+    "molecular_formula": "C13H13BrFN5O4S2",
+    "molecular_weight": 466.3,
+    "log_kow": 2.4,
+    "iupac_name": "3-(3-bromo-6-fluoro-2-methylindol-1-yl)sulfonyl-N,N-dimethyl-1,2,4-triazole-1-sulfonamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:23.588Z"
+  },
+  "120928-09-8": {
+    "query_key": "120928-09-8",
+    "cas_number": "120928-09-8",
+    "molecular_formula": "C20H22N2O",
+    "molecular_weight": 306.4,
+    "log_kow": 5.7,
+    "iupac_name": "4-[2-(4-tert-butylphenyl)ethoxy]quinazoline",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:24.417Z"
+  },
+  "9008-22-4": {
+    "query_key": "9008-22-4",
+    "cas_number": "9008-22-4",
+    "molecular_formula": "C18H32O16",
+    "molecular_weight": 504.4,
+    "log_kow": -5.8,
+    "iupac_name": "(3R,4S,5R,6R)-4-[(3R,4S,5R,6R)-3,5-dihydroxy-6-(hydroxymethyl)-4-[(3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]oxy-6-(hydroxymethyl)oxane-2,3,5-triol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:25.149Z"
+  },
+  "140923-17-7": {
+    "query_key": "140923-17-7",
+    "cas_number": "140923-17-7",
+    "molecular_formula": "C18H28N2O3",
+    "molecular_weight": 320.4,
+    "log_kow": 3.7,
+    "iupac_name": "propan-2-yl N-[(2S)-3-methyl-1-[1-(4-methylphenyl)ethylamino]-1-oxobutan-2-yl]carbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:25.889Z"
+  },
+  "65-85-0": {
+    "query_key": "65-85-0",
+    "cas_number": "65-85-0",
+    "molecular_formula": "C7H6O2",
+    "molecular_weight": 122.12,
+    "log_kow": 1.9,
+    "iupac_name": "benzoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:26.610Z"
+  },
+  "103361-09-7": {
+    "query_key": "103361-09-7",
+    "cas_number": "103361-09-7",
+    "molecular_formula": "C19H15FN2O4",
+    "molecular_weight": 354.3,
+    "log_kow": 1.8,
+    "iupac_name": "2-(7-fluoro-3-oxo-4-prop-2-ynyl-1,4-benzoxazin-6-yl)-4,5,6,7-tetrahydroisoindole-1,3-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:27.421Z"
+  },
+  "1003318-67-9": {
+    "query_key": "1003318-67-9",
+    "cas_number": "1003318-67-9",
+    "molecular_formula": "C24H22F5N5O2S",
+    "molecular_weight": 539.5,
+    "log_kow": 4.4,
+    "iupac_name": "1-[4-[4-[5-(2,6-difluorophenyl)-4,5-dihydro-1,2-oxazol-3-yl]-1,3-thiazol-2-yl]piperidin-1-yl]-2-[5-methyl-3-(trifluoromethyl)pyrazol-1-yl]ethanone",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:28.258Z"
+  },
+  "1417782-03-6": {
+    "query_key": "1417782-03-6",
+    "cas_number": "1417782-03-6",
+    "molecular_formula": "C18H15ClF3N3O2",
+    "molecular_weight": 397.8,
+    "log_kow": 4,
+    "iupac_name": "2-[4-(4-chlorophenoxy)-2-(trifluoromethyl)phenyl]-1-(1,2,4-triazol-1-yl)propan-2-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:28.968Z"
+  },
+  "83055-99-6": {
+    "query_key": "83055-99-6",
+    "cas_number": "83055-99-6",
+    "molecular_formula": "C16H18N4O7S",
+    "molecular_weight": 410.4,
+    "log_kow": 1.6,
+    "iupac_name": "methyl 2-[(4,6-dimethoxypyrimidin-2-yl)carbamoylsulfamoylmethyl]benzoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:29.584Z"
+  },
+  "68157-60-8": {
+    "query_key": "68157-60-8",
+    "cas_number": "68157-60-8",
+    "molecular_formula": "C12H10ClN3O",
+    "molecular_weight": 247.68,
+    "log_kow": 2.4,
+    "iupac_name": "1-(2-chloro-4-pyridinyl)-3-phenylurea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:30.481Z"
+  },
+  "189278-12-4": {
+    "query_key": "189278-12-4",
+    "cas_number": "189278-12-4",
+    "molecular_formula": "C14H17IN2O2",
+    "molecular_weight": 372.2,
+    "log_kow": 3.7,
+    "iupac_name": "6-iodo-2-propoxy-3-propylquinazolin-4-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:31.231Z"
+  },
+  "361377-29-9": {
+    "query_key": "361377-29-9",
+    "cas_number": "361377-29-9",
+    "molecular_formula": "C21H16ClFN4O5",
+    "molecular_weight": 458.8,
+    "log_kow": 5.1,
+    "iupac_name": "(E)-1-[2-[6-(2-chlorophenoxy)-5-fluoropyrimidin-4-yl]oxyphenyl]-1-(5,6-dihydro-1,4,2-dioxazin-3-yl)-N-methoxymethanimine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:32.019Z"
+  },
+  "69327-76-0": {
+    "query_key": "69327-76-0",
+    "cas_number": "69327-76-0",
+    "molecular_formula": "C16H23N3OS",
+    "molecular_weight": 305.4,
+    "log_kow": 3.8,
+    "iupac_name": "2-tert-butylimino-5-phenyl-3-propan-2-yl-1,3,5-thiadiazinan-4-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:32.771Z"
+  },
+  "330-55-2": {
+    "query_key": "330-55-2",
+    "cas_number": "330-55-2",
+    "molecular_formula": "C9H10Cl2N2O2",
+    "molecular_weight": 249.09,
+    "log_kow": 3.2,
+    "iupac_name": "3-(3,4-dichlorophenyl)-1-methoxy-1-methylurea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:34.080Z"
+  },
+  "142469-14-5": {
+    "query_key": "142469-14-5",
+    "cas_number": "142469-14-5",
+    "molecular_formula": "C13H9F6N5O4S",
+    "molecular_weight": 445.3,
+    "log_kow": 3.1,
+    "iupac_name": "1-[4-methoxy-6-(trifluoromethyl)-1,3,5-triazin-2-yl]-3-[2-(trifluoromethyl)phenyl]sulfonylurea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:34.828Z"
+  },
+  "64628-44-0": {
+    "query_key": "64628-44-0",
+    "cas_number": "64628-44-0",
+    "molecular_formula": "C15H10ClF3N2O3",
+    "molecular_weight": 358.7,
+    "log_kow": 5.6,
+    "iupac_name": "2-chloro-N-[[4-(trifluoromethoxy)phenyl]carbamoyl]benzamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:35.587Z"
+  },
+  "9016-72-2": {
+    "query_key": "9016-72-2",
+    "cas_number": "9016-72-2",
+    "molecular_formula": "C5H10N2S4",
+    "molecular_weight": 226.4,
+    "log_kow": 1.7,
+    "iupac_name": "1-(dithiocarboxyamino)propan-2-ylcarbamodithioic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:36.361Z"
+  },
+  "74115-24-5": {
+    "query_key": "74115-24-5",
+    "cas_number": "74115-24-5",
+    "molecular_formula": "C14H8Cl2N4",
+    "molecular_weight": 303.1,
+    "log_kow": 3.2,
+    "iupac_name": "3,6-bis(2-chlorophenyl)-1,2,4,5-tetrazine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:37.090Z"
+  },
+  "173584-44-6": {
+    "query_key": "173584-44-6",
+    "cas_number": "173584-44-6",
+    "molecular_formula": "C22H17ClF3N3O7",
+    "molecular_weight": 527.8,
+    "log_kow": 4.8,
+    "iupac_name": "methyl (4aS)-7-chloro-2-[methoxycarbonyl-[4-(trifluoromethoxy)phenyl]carbamoyl]-3,5-dihydroindeno[1,2-e][1,3,4]oxadiazine-4a-carboxylate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:37.835Z"
+  },
+  "77182-82-2": {
+    "query_key": "77182-82-2",
+    "cas_number": "77182-82-2",
+    "molecular_formula": "C5H15N2O4P",
+    "molecular_weight": 198.16,
+    "log_kow": null,
+    "iupac_name": "azanium 2-amino-4-[hydroxy(methyl)phosphoryl]butanoate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:38.559Z"
+  },
+  "13684-56-5": {
+    "query_key": "13684-56-5",
+    "cas_number": "13684-56-5",
+    "molecular_formula": "C16H16N2O4",
+    "molecular_weight": 300.31,
+    "log_kow": 3.4,
+    "iupac_name": "[3-(ethoxycarbonylamino)phenyl] N-phenylcarbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:39.327Z"
+  },
+  "135158-54-2": {
+    "query_key": "135158-54-2",
+    "cas_number": "135158-54-2",
+    "molecular_formula": "C8H6N2OS2",
+    "molecular_weight": 210.3,
+    "log_kow": 2.3,
+    "iupac_name": "S-methyl 1,2,3-benzothiadiazole-7-carbothioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:40.072Z"
+  },
+  "1861-40-1": {
+    "query_key": "1861-40-1",
+    "cas_number": "1861-40-1",
+    "molecular_formula": "C13H16F3N3O4",
+    "molecular_weight": 335.28,
+    "log_kow": 5.3,
+    "iupac_name": "N-butyl-N-ethyl-2,6-dinitro-4-(trifluoromethyl)aniline",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:40.821Z"
+  },
+  "732-11-6": {
+    "query_key": "732-11-6",
+    "cas_number": "732-11-6",
+    "molecular_formula": "C11H12NO4PS2",
+    "molecular_weight": 317.3,
+    "log_kow": 2.8,
+    "iupac_name": "2-(dimethoxyphosphinothioylsulfanylmethyl)isoindole-1,3-dione",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:41.553Z"
+  },
+  "111988-49-9": {
+    "query_key": "111988-49-9",
+    "cas_number": "111988-49-9",
+    "molecular_formula": "C10H9ClN4S",
+    "molecular_weight": 252.72,
+    "log_kow": 2.2,
+    "iupac_name": "[3-[(6-chloro-3-pyridinyl)methyl]-1,3-thiazolidin-2-ylidene]cyanamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:42.337Z"
+  },
+  "87392-12-9": {
+    "query_key": "87392-12-9",
+    "cas_number": "87392-12-9",
+    "molecular_formula": "C15H22ClNO2",
+    "molecular_weight": 283.79,
+    "log_kow": 3.1,
+    "iupac_name": "2-chloro-N-(2-ethyl-6-methylphenyl)-N-[(2S)-1-methoxypropan-2-yl]acetamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:43.030Z"
+  },
+  "210880-92-5": {
+    "query_key": "210880-92-5",
+    "cas_number": "210880-92-5",
+    "molecular_formula": "C6H8ClN5O2S",
+    "molecular_weight": 249.68,
+    "log_kow": 1.3,
+    "iupac_name": "1-[(2-chloro-1,3-thiazol-5-yl)methyl]-3-methyl-2-nitroguanidine",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:43.757Z"
+  },
+  "85-00-7": {
+    "query_key": "85-00-7",
+    "cas_number": "85-00-7",
+    "molecular_formula": "C12H12Br2N2",
+    "molecular_weight": 344.04,
+    "log_kow": null,
+    "iupac_name": "7,10-diazoniatricyclo[8.4.0.02,7]tetradeca-1(14),2,4,6,10,12-hexaene dibromide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:44.508Z"
+  },
+  "35367-38-5": {
+    "query_key": "35367-38-5",
+    "cas_number": "35367-38-5",
+    "molecular_formula": "C14H9ClF2N2O2",
+    "molecular_weight": 310.68,
+    "log_kow": 3.9,
+    "iupac_name": "N-[(4-chlorophenyl)carbamoyl]-2,6-difluorobenzamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:45.328Z"
+  },
+  "94-82-6": {
+    "query_key": "94-82-6",
+    "cas_number": "94-82-6",
+    "molecular_formula": "C10H10Cl2O3",
+    "molecular_weight": 249.09,
+    "log_kow": 3.5,
+    "iupac_name": "4-(2,4-dichlorophenoxy)butanoic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:46.059Z"
+  },
+  "67747-09-5": {
+    "query_key": "67747-09-5",
+    "cas_number": "67747-09-5",
+    "molecular_formula": "C15H16Cl3N3O2",
+    "molecular_weight": 376.7,
+    "log_kow": 4.6,
+    "iupac_name": "N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]imidazole-1-carboxamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:46.909Z"
+  },
+  "137-26-8": {
+    "query_key": "137-26-8",
+    "cas_number": "137-26-8",
+    "molecular_formula": "C6H12N2S4",
+    "molecular_weight": 240.4,
+    "log_kow": 1.7,
+    "iupac_name": "dimethylcarbamothioylsulfanyl N,N-dimethylcarbamodithioate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:47.634Z"
+  },
+  "131983-72-7": {
+    "query_key": "131983-72-7",
+    "cas_number": "131983-72-7",
+    "molecular_formula": "C17H20ClN3O",
+    "molecular_weight": 317.8,
+    "log_kow": 3.1,
+    "iupac_name": "(5E)-5-[(4-chlorophenyl)methylidene]-2,2-dimethyl-1-(1,2,4-triazol-1-ylmethyl)cyclopentan-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:48.412Z"
+  },
+  "120162-55-2": {
+    "query_key": "120162-55-2",
+    "cas_number": "120162-55-2",
+    "molecular_formula": "C13H16N10O5S",
+    "molecular_weight": 424.4,
+    "log_kow": 0.3,
+    "iupac_name": "1-(4,6-dimethoxypyrimidin-2-yl)-3-[1-methyl-4-(2-methyltetrazol-5-yl)pyrazol-5-yl]sulfonylurea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:49.379Z"
+  },
+  "34123-59-6": {
+    "query_key": "34123-59-6",
+    "cas_number": "34123-59-6",
+    "molecular_formula": "C12H18N2O",
+    "molecular_weight": 206.28,
+    "log_kow": 2.9,
+    "iupac_name": "1,1-dimethyl-3-(4-propan-2-ylphenyl)urea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:50.168Z"
+  },
+  "125225-28-7": {
+    "query_key": "125225-28-7",
+    "cas_number": "125225-28-7",
+    "molecular_formula": "C18H24ClN3O",
+    "molecular_weight": 333.9,
+    "log_kow": 4.1,
+    "iupac_name": "2-[(4-chlorophenyl)methyl]-5-propan-2-yl-1-(1,2,4-triazol-1-ylmethyl)cyclopentan-1-ol",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:50.902Z"
+  },
+  "103055-07-8": {
+    "query_key": "103055-07-8",
+    "cas_number": "103055-07-8",
+    "molecular_formula": "C17H8Cl2F8N2O3",
+    "molecular_weight": 511.1,
+    "log_kow": 6.4,
+    "iupac_name": "N-[[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)phenyl]carbamoyl]-2,6-difluorobenzamide",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:51.649Z"
+  },
+  "2032-65-7": {
+    "query_key": "2032-65-7",
+    "cas_number": "2032-65-7",
+    "molecular_formula": "C11H15NO2S",
+    "molecular_weight": 225.31,
+    "log_kow": 2.9,
+    "iupac_name": "(3,5-dimethyl-4-methylsulfanylphenyl) N-methylcarbamate",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:52.444Z"
+  },
+  "66063-05-6": {
+    "query_key": "66063-05-6",
+    "cas_number": "66063-05-6",
+    "molecular_formula": "C19H21ClN2O",
+    "molecular_weight": 328.8,
+    "log_kow": 4.8,
+    "iupac_name": "1-[(4-chlorophenyl)methyl]-1-cyclopentyl-3-phenylurea",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:53.726Z"
+  },
+  "19666-30-9": {
+    "query_key": "19666-30-9",
+    "cas_number": "19666-30-9",
+    "molecular_formula": "C15H18Cl2N2O3",
+    "molecular_weight": 345.2,
+    "log_kow": 4.8,
+    "iupac_name": "5-tert-butyl-3-(2,4-dichloro-5-propan-2-yloxyphenyl)-1,3,4-oxadiazol-2-one",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:54.484Z"
+  },
+  "413615-35-7": {
+    "query_key": "413615-35-7",
+    "cas_number": "413615-35-7",
+    "molecular_formula": "C15H18FN3O3S",
+    "molecular_weight": 339.4,
+    "log_kow": 2.8,
+    "iupac_name": "[(2S)-1-[[(1R)-1-(6-fluoro-1,3-benzothiazol-2-yl)ethyl]amino]-3-methyl-1-oxobutan-2-yl]carbamic acid",
+    "fonte": "PUBCHEM_LIVE",
+    "consultado_em": "2026-11-23T00:23:55.220Z"
+  }
+}

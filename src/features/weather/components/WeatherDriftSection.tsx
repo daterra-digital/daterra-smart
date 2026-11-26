@@ -1,7 +1,7 @@
 // src/features/weather/components/WeatherDriftSection.tsx
 import React, { useMemo, useState, useEffect } from 'react';
 import { Table, LineChart } from 'lucide-react';
-import type { FullWeatherData } from '../types.ts';
+import type { FullWeatherData, WeatherLocation } from '../types.ts';
 import type { ActiveMachineContext } from '../weatherWeekAggregator.ts';
 import { useWeatherTime } from '../services/weatherTimeService.ts';
 import { CACHE_DURATION_MS } from '../services/weatherCacheService.ts';
@@ -9,15 +9,17 @@ import { buildHourlyDriftSeries } from '../utils/weatherDriftEvaluator.ts';
 import { computeContextScaleFactor, getIrdOperationalBand } from '../utils/irdOperationalThresholds.ts';
 import { formatDecimalPt, parseWindDirection } from '../utils/windDirection.ts';
 import { WeatherDriftChartSvg } from './charts/WeatherDriftChartSvg.tsx';
+import { SprayAuditPdfButton } from './SprayAuditPdfButton.tsx';
 
 interface WeatherDriftSectionProps {
   readonly data: FullWeatherData | null;
   readonly locationName: string;
+  readonly location?: WeatherLocation | null;
   readonly selectedDateIso: string | null;
   readonly context?: ActiveMachineContext | null;
 }
 
-export const WeatherDriftSection: React.FC<WeatherDriftSectionProps> = ({ data, locationName, selectedDateIso, context }) => {
+export const WeatherDriftSection: React.FC<WeatherDriftSectionProps> = ({ data, locationName, location, selectedDateIso, context }) => {
   const currentHourIso = useWeatherTime();
   const [selectedIdx, setSelectedIdx] = useState(0);
   const [showTable, setShowTable] = useState(false);
@@ -63,9 +65,12 @@ export const WeatherDriftSection: React.FC<WeatherDriftSectionProps> = ({ data, 
           </div>
           <p className="text-xs text-slate-500">Escala 0–200% · Limiar máximo aceitável da parcela: {acceptableLimitPct}%</p>
         </div>
-        <button type="button" onClick={() => setShowTable((v) => !v)} className="touch-target px-3.5 py-1.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 inline-flex items-center gap-1.5 cursor-pointer shrink-0">
-          {showTable ? <><LineChart className="w-4 h-4 text-[#114037]" /><span>Ver Gráfico</span></> : <><Table className="w-4 h-4 text-slate-500" /><span>Ver Tabela</span></>}
-        </button>
+        <div className="flex flex-wrap items-center gap-2">
+          <SprayAuditPdfButton data={data} locationName={locationName} location={location} context={context} activePoint={activePoint} activeIrd={activeIrd} hourlySeries={hourlySeries} scaleFactor={scaleFactor} minScore={minScore} selectedIdx={selectedIdx} />
+          <button type="button" onClick={() => setShowTable((v) => !v)} className="touch-target px-3.5 py-1.5 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 inline-flex items-center gap-1.5 cursor-pointer shrink-0">
+            {showTable ? <><LineChart className="w-4 h-4 text-[#114037]" /><span>Ver Gráfico</span></> : <><Table className="w-4 h-4 text-slate-500" /><span>Ver Tabela</span></>}
+          </button>
+        </div>
       </div>
 
       {hourlySeries.length === 0 ? (

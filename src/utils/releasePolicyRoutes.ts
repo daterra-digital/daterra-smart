@@ -14,7 +14,9 @@ export const READY_TOOL_IDS = new Set<string>([
   'comparador_bicos',
   'calc_velocidade_real',
   'calc_volume_copa',
-  'calc_aplicacao_manual'
+  'calc_aplicacao_manual',
+  'vistorias_campo',
+  'zonas_tampao_drones'
 ]);
 
 /**
@@ -54,7 +56,9 @@ export const CANONICAL_TOOL_ROUTES: Record<string, string> = {
   '/ferramentas/comparador-bicos': 'comparador_bicos',
   '/ferramentas/velocidade-real': 'calc_velocidade_real',
   '/ferramentas/volume-copa': 'calc_volume_copa',
-  '/ferramentas/aplicacao-manual': 'calc_aplicacao_manual'
+  '/ferramentas/aplicacao-manual': 'calc_aplicacao_manual',
+  '/ferramentas/vistorias-campo': 'vistorias_campo',
+  '/ferramentas/zonas-tampao-drones': 'zonas_tampao_drones'
 };
 
 /**

@@ -113,7 +113,7 @@ export const WeatherSaasView: React.FC = () => {
           <WeeklyDecisionSummaryCards current={data?.current} schedule={weeklySchedule} isCached={data?.current?.isCached} hasNetworkError={!!error && !data} context={context} hourly={data?.hourly || []} />
           <WeeklyForecastGrid dailyWindows={weeklySchedule.dailyWindows} selectedDateIso={selectedDateIso} onSelectDate={setSelectedDateIso} hasActiveProfile={Boolean(context && (context.calibrationId || context.cultureId))} />
           <HourlyPlannerExpanded hourly={data?.hourly || []} hourlyFull={data?.hourlyFull} context={context} selectedDateIso={selectedDateIso} />
-          <WeatherDriftSection data={data} locationName={currentLocation.name} selectedDateIso={selectedDateIso} context={context} />
+          <WeatherDriftSection data={data} locationName={currentLocation.name} location={currentLocation} selectedDateIso={selectedDateIso} context={context} />
           <SprayChartsModule selectedDateIso={selectedDateIso} />
         </div>
       )}

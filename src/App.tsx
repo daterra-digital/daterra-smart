@@ -29,6 +29,7 @@ import { SmartDebitoView } from './features/smart-debito/SmartDebitoView';
 import { SatelliteIntelligenceView } from './features/satellite-intelligence';
 import { MisturaView } from './views/MisturaView';
 import { PhCheckerView } from './views/PhCheckerView';
+import { PppConsultaView } from './features/ppp-consulta/PppConsultaView';
 import { EppoDoseCalculator } from './features/ajuste-dose-eppo';
 import { ConcentracaoCaldaCalculator } from './features/mistura-concentracao';
 import { DoseCaldaCalculator } from './features/mistura-dose';
@@ -40,6 +41,8 @@ import { TabelasDebitoHubView, DebitoTrabalhoView } from './features/calculators
 import { AplicacaoManualCalculator } from './features/aplicacao-manual';
 import { AgriChatView } from './features/agri-chat/AgriChatView';
 import { WeatherSaasView } from './features/weather/views/WeatherSaasView';
+import { FieldInspectionsView } from './features/field-inspections/FieldInspectionsView';
+import { DroneBuffersView } from './features/drone-buffers/DroneBuffersView';
 import { ProjetoAgrosmartView } from './views/ProjetoAgrosmartView';
 import { AboutView } from './views/AboutView';
 import { HelpView } from './views/HelpView';
@@ -95,6 +98,7 @@ export const AppContent: React.FC = () => {
             <Route path="/tools/dose" element={<DoseCaldaCalculator />} />
             <Route path="/tools/calc_dose" element={<DoseCaldaCalculator />} />
             <Route path="/ferramentas/verificador-ph" element={<PhCheckerView />} />
+            <Route path="/ferramentas/consulta-ppp" element={<PppConsultaView />} />
             <Route path="/ferramentas/consulta-ph" element={<ConsultaPhCalculator />} />
             <Route path="/tools/consulta-ph" element={<ConsultaPhCalculator />} />
             <Route path="/tools/calc_ph" element={<ConsultaPhCalculator />} />
@@ -106,6 +110,8 @@ export const AppContent: React.FC = () => {
             <Route path="/tools/aplicacao-manual" element={<AplicacaoManualCalculator />} />
             <Route path="/tools/calc_aplicacao_manual" element={<AplicacaoManualCalculator />} />
             <Route path="/ferramentas/risco-deriva" element={isIrdEnabledForEnv(getDaterraEnvironment()) ? <IrdCalculatorView /> : <Navigate to="/ferramentas" replace />} />
+            <Route path="/ferramentas/vistorias-campo" element={<FieldInspectionsView />} />
+            <Route path="/ferramentas/zonas-tampao-drones" element={<DroneBuffersView />} />
 
             {/* Ferramentas Restritas ao Plano PRO (Gated via TierRouteGuard) */}
             <Route element={<TierRouteGuard requiredTier="pro" />}>

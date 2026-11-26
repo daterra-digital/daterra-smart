@@ -11,6 +11,7 @@ import {
   Wrench,
   Gauge,
   ShieldCheck,
+  FileCheck2,
   type LucideIcon
 } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
@@ -24,7 +25,7 @@ export type SettingsSubmenu =
   | 'ajuda'
   | 'sobre';
 
-export type ExplorationSubTab = 'cultura' | 'equipamento' | 'bicos' | 'calibracao';
+export type ExplorationSubTab = 'cultura' | 'equipamento' | 'bicos' | 'calibracao' | 'relatorios';
 
 export interface SettingsSubmenuNavProps {
   activeSubmenu: SettingsSubmenu;
@@ -63,6 +64,7 @@ interface ExplorationTabDef {
   id: ExplorationSubTab;
   icon: LucideIcon;
   labelKey: string;
+  fallback?: string;
   badge?: string;
 }
 
@@ -70,7 +72,8 @@ const EXPLORATION_TABS: ExplorationTabDef[] = [
   { id: 'cultura', icon: Sprout, labelKey: 'exploration.tabs.culture', badge: 'RC' },
   { id: 'equipamento', icon: Wrench, labelKey: 'exploration.tabs.equipment', badge: 'RC' },
   { id: 'bicos', icon: Gauge, labelKey: 'exploration.tabs.nozzles', badge: 'RC' },
-  { id: 'calibracao', icon: ShieldCheck, labelKey: 'exploration.tabs.calibration', badge: 'RC' }
+  { id: 'calibracao', icon: ShieldCheck, labelKey: 'exploration.tabs.calibration', badge: 'RC' },
+  { id: 'relatorios', icon: FileCheck2, labelKey: 'exploration.tabs.complianceReports', fallback: 'Relatórios & Conformidade' }
 ];
 
 export const SettingsSubmenuNav: React.FC<SettingsSubmenuNavProps> = ({
@@ -142,7 +145,7 @@ export const SettingsSubmenuNav: React.FC<SettingsSubmenuNavProps> = ({
                 }`}
               >
                 <Icon className="w-4 h-4 text-[#3CA64C]" />
-                <span>{t(tab.labelKey)}</span>
+                <span>{tab.fallback ? t(tab.labelKey, tab.fallback) : t(tab.labelKey)}</span>
                 {tab.badge && (
                   <span className="px-1.5 py-0.5 rounded-md text-[9px] font-black bg-amber-100 text-amber-950 border border-amber-400 uppercase tracking-wider">
                     {tab.badge}

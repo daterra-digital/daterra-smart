@@ -85,6 +85,10 @@ const isoDateCheck = z.refine<string>(
  */
 export const Iso16122InspectionSchema = z.object({
   lastInspectionDate: z.optional(z.string().check(isoDateCheck)),
+  cippSeloNumero: optTrimmedStr(),
+  cippEntidade: optTrimmedStr(),
+  cippUltimaInspecao: z.optional(z.string().check(isoDateCheck)),
+  cippValidade: z.optional(z.string().check(isoDateCheck)),
   pressureGaugeOk: z.boolean(),
   antiDripValveOk: z.boolean(),
   nozzleWearWithin10Pct: z.boolean(),

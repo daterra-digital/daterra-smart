@@ -2,6 +2,10 @@
 import React from 'react';
 import { useTranslation } from '../../../context/LanguageContext.tsx';
 import { CultureFocusedEditorModal } from '../../perfis/components/CultureFocusedEditorModal.tsx';
+import {
+  UserProfileRegulatorySection,
+  type UserProfileRegulatoryData
+} from './UserProfileRegulatorySection.tsx';
 
 export interface UserProfileFocusedEditorProps {
   isOpen: boolean;
@@ -19,6 +23,7 @@ export interface UserProfileFocusedEditorProps {
   address: string;
   postalCode: string;
   city: string;
+  regulatory: UserProfileRegulatoryData;
   onChangeFirstName: (v: string) => void;
   onChangeLastName: (v: string) => void;
   onChangeMobile: (v: string) => void;
@@ -29,6 +34,7 @@ export interface UserProfileFocusedEditorProps {
   onChangeAddress: (v: string) => void;
   onChangePostalCode: (v: string) => void;
   onChangeCity: (v: string) => void;
+  onChangeRegulatory: (patch: Partial<UserProfileRegulatoryData>) => void;
   onClose: () => void;
   onSave: () => Promise<void>;
 }
@@ -116,6 +122,8 @@ export const UserProfileFocusedEditor: React.FC<UserProfileFocusedEditorProps> =
           </label>
         </div>
       </div>
+
+      <UserProfileRegulatorySection data={p.regulatory} disabled={busy} onChange={p.onChangeRegulatory} />
     </CultureFocusedEditorModal>
   );
 };

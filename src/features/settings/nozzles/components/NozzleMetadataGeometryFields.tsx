@@ -23,6 +23,7 @@ export interface NozzleMetadataGeometryFieldsProps {
   isManualLance?: boolean;
   rotorCount?: 4 | 6 | 8;
   uavMode?: UavNozzleMode;
+  isCentrifugalCda?: boolean;
   secondaryCount?: number;
   tunnelOrientation?: TunnelOrientation;
   supportsAir: boolean;
@@ -42,23 +43,25 @@ export interface NozzleMetadataGeometryFieldsProps {
 }
 
 export const NozzleMetadataGeometryFields: React.FC<NozzleMetadataGeometryFieldsProps> = ({
-  pressure, primaryCount, sectorCounts = [], threeDSectors, airAssisted, isBoom2D = false, is3dFan, isTunnel3d = false, isPneumatic3d = false, isCannon3d = false, isDroneUav = false, isManualLance = false, rotorCount = 6, uavMode = 'HYDRAULIC', secondaryCount = 2, tunnelOrientation = 'BOTH', supportsAir, onOpenPressureKeypad, onOpenCountKeypad, onOpenSecondaryKeypad, onOpenSectorKeypad, onStepCount, onStepSecondaryCount, onStepSectorCount, onChangeArms, onChangeThreeDSectors, onChangeTunnelOrientation, onChangeRotorCount, onChangeUavMode, onChangeAirAssisted
+  pressure, primaryCount, sectorCounts = [], threeDSectors, airAssisted, isBoom2D = false, is3dFan, isTunnel3d = false, isPneumatic3d = false, isCannon3d = false, isDroneUav = false, isManualLance = false, rotorCount = 6, uavMode = 'HYDRAULIC', isCentrifugalCda = false, secondaryCount = 2, tunnelOrientation = 'BOTH', supportsAir, onOpenPressureKeypad, onOpenCountKeypad, onOpenSecondaryKeypad, onOpenSectorKeypad, onStepCount, onStepSecondaryCount, onStepSectorCount, onChangeArms, onChangeThreeDSectors, onChangeTunnelOrientation, onChangeRotorCount, onChangeUavMode, onChangeAirAssisted
 }) => {
   const activeRampCount = isTunnel3d && tunnelOrientation === 'BOTH' ? 4 : 2;
   return (
     <>
-      {/* 4. Pressão de Trabalho */}
-      <div>
-        <label className="block text-xs font-semibold text-[#114037] mb-1.5">Pressão de Trabalho (bar)</label>
-        <button
-          type="button"
-          onClick={onOpenPressureKeypad}
-          className="w-full h-[44px] px-3.5 bg-white border border-slate-200 rounded-xl text-xs font-mono font-bold text-slate-900 flex items-center justify-between cursor-pointer hover:border-[#114037] tabular-nums"
-        >
-          <span>{pressure.toFixed(1).replace('.', ',')} bar</span>
-          <span className="text-[11px] text-[#3CA64C] font-extrabold uppercase">Alterar</span>
-        </button>
-      </div>
+      {/* 4. Pressão de Trabalho (oculta em modo Atomização Centrífuga CDA) */}
+      {!isCentrifugalCda && (
+        <div>
+          <label className="block text-xs font-semibold text-[#114037] mb-1.5">Pressão de Trabalho (bar)</label>
+          <button
+            type="button"
+            onClick={onOpenPressureKeypad}
+            className="w-full h-[44px] px-3.5 bg-white border border-slate-200 rounded-xl text-xs font-mono font-bold text-slate-900 flex items-center justify-between cursor-pointer hover:border-[#114037] tabular-nums"
+          >
+            <span>{pressure.toFixed(1).replace('.', ',')} bar</span>
+            <span className="text-[11px] text-[#3CA64C] font-extrabold uppercase">Alterar</span>
+          </button>
+        </div>
+      )}
 
       {/* 5. N.º de Setores (2D) / N.º de Níveis (3D) / Braços Pneumáticos / Canhão / Bicos */}
       {isPneumatic3d && onChangeArms && onStepSecondaryCount && onOpenSecondaryKeypad ? (

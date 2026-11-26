@@ -2,6 +2,7 @@
 import React from 'react';
 import { Building2, Mail, MapPin, Pencil, Phone, ShieldCheck, User } from 'lucide-react';
 import { useTranslation } from '../../../context/LanguageContext.tsx';
+import type { UserProfileRegulatoryData } from './UserProfileRegulatorySection.tsx';
 
 export interface UserProfileSummaryCardProps {
   firstName: string;
@@ -15,13 +16,14 @@ export interface UserProfileSummaryCardProps {
   address: string;
   postalCode: string;
   city: string;
+  regulatory?: UserProfileRegulatoryData;
   isLoadingProfile: boolean;
   errorMessage: string | null;
   onEdit: () => void;
 }
 
 export const UserProfileSummaryCard: React.FC<UserProfileSummaryCardProps> = ({
-  firstName, lastName, email, mobile, company, role, jobTitle, nif, address, postalCode, city,
+  firstName, lastName, email, mobile, company, role, jobTitle, nif, address, postalCode, city, regulatory,
   isLoadingProfile, errorMessage, onEdit
 }) => {
   const { t } = useTranslation();
@@ -120,6 +122,27 @@ export const UserProfileSummaryCard: React.FC<UserProfileSummaryCardProps> = ({
           <span className="font-bold text-slate-800 break-words block mt-0.5">{fullAddress}</span>
         </div>
       </div>
+
+      {regulatory && Object.values(regulatory).some((v) => v.trim().length > 0) && (
+        <div className="flex flex-wrap gap-2 pt-1">
+          {[
+            { label: 'Cartão Aplicador', value: regulatory.cartaoAplicadorNumero },
+            { label: 'Cédula Técnico', value: regulatory.cedulaTecnicoResponsavel },
+            { label: 'Operador UAS ANAC', value: regulatory.registoOperadorUasAnac },
+            { label: 'Piloto Remoto ANAC', value: regulatory.certificadoPilotoRemotoAnac },
+            { label: 'Op. Aéreo DGAV', value: regulatory.autorizacaoOperadorAereoDgav }
+          ]
+            .filter((item) => item.value.trim().length > 0)
+            .map((item) => (
+              <span
+                key={item.label}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-[#114037] font-mono tabular-nums"
+              >
+                <span className="font-sans text-[#1D734B]">{item.label}:</span> {item.value.trim()}
+              </span>
+            ))}
+        </div>
+      )}
     </div>
   );
 };

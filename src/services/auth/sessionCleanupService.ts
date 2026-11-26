@@ -19,7 +19,8 @@ export const SENSITIVE_LOCAL_STORAGE_KEYS = [
   'DATERRA_ACTIVE_NOZZLE_PROFILE',
   'daterra_chat_subscriptions',
   'daterra_simulated_tier',
-  'daterra_mock_env'
+  'daterra_mock_env',
+  'DATERRA_SUBSCRIPTION_GATE_CACHE_V1'
 ] as const;
 
 export const PRESERVED_DEVICE_STORAGE_KEYS = [
@@ -78,23 +79,35 @@ export async function clearUserIndexedDbData(
   ];
 
   try {
-    await db.transaction('rw', [...userTables, db.equipments], async () => {
-      for (const table of userTables) {
+    await db.transaction(
+      'rw',
+      [...userTables, db.equipments, db.field_inspections, db.field_map_features, db.application_efficiency_tests, db.cultural_operation_drafts, db.compliance_reports],
+      async () => {
+        for (const table of userTables) {
+          if (isPurgeAll) {
+            await table.clear();
+          } else if (targetUserId) {
+            await table.where('userId').equals(targetUserId).delete();
+          }
+        }
+
         if (isPurgeAll) {
-          await table.clear();
+          await db.equipments.clear();
+          await db.field_inspections.clear();
+          await db.field_map_features.clear();
+          await db.application_efficiency_tests.clear();
+          await db.cultural_operation_drafts.clear();
+          await db.compliance_reports.clear();
         } else if (targetUserId) {
-          // Apaga todos os registos pertencentes ao utilizador que está a fechar sessão
-          await table.where('userId').equals(targetUserId).delete();
+          await db.equipments.filter((row) => row.userId === targetUserId).delete();
+          await db.field_inspections.where('uid').equals(targetUserId).delete();
+          await db.field_map_features.where('uid').equals(targetUserId).delete();
+          await db.application_efficiency_tests.where('uid').equals(targetUserId).delete();
+          await db.cultural_operation_drafts.where('uid').equals(targetUserId).delete();
+          await db.compliance_reports.where('uid').equals(targetUserId).delete();
         }
       }
-
-      // Tabela v12 `equipments` não indexa `userId`: filtro seguro sem alterar schema v12
-      if (isPurgeAll) {
-        await db.equipments.clear();
-      } else if (targetUserId) {
-        await db.equipments.filter((row) => row.userId === targetUserId).delete();
-      }
-    });
+    );
   } catch (err) {
     console.warn('[SessionCleanup] Aviso ao purgar tabelas de utilizador no Dexie:', err);
   }

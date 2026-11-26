@@ -52,7 +52,7 @@ export const DroneComplianceView: React.FC = () => {
     distanceToWaterBodyM
   ]);
 
-  // Função para exportar / descarregar o Dossiê Pericial PDF
+  // Função para exportar / descarregar o Dossier Pericial PDF
   const handleGeneratePdf = async () => {
     setIsExportingPdf(true);
     setPdfSuccessMessage('');
@@ -91,7 +91,7 @@ export const DroneComplianceView: React.FC = () => {
         document.body.appendChild(a);
         a.click();
         a.remove();
-        setPdfSuccessMessage('Dossiê pericial PDF transferido com sucesso.');
+        setPdfSuccessMessage('Dossier pericial PDF transferido com sucesso.');
       } else {
         throw new Error('Serviço FastAPI indisponível');
       }
@@ -152,7 +152,7 @@ export const DroneComplianceView: React.FC = () => {
             ) : (
               <Download className="w-4 h-4 text-daterra-accent" />
             )}
-            <span>{isExportingPdf ? 'A gerar dossiê...' : 'Gerar Dossiê PDF (GlobalGAP)'}</span>
+            <span>{isExportingPdf ? 'A gerar dossier...' : 'Gerar Dossier PDF (GlobalGAP)'}</span>
           </button>
         </div>
 

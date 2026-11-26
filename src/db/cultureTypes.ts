@@ -21,6 +21,14 @@ export type Culture3DGroundCoverMode = 'sem_enrelvamento' | 'parcial' | 'permane
 export type Culture3DConductionMode = 'sebe_continua' | 'arvores_isoladas';
 export type CultureWindbreakBarrier = 'sem_barreira' | 'sebe_inferior' | 'sebe_igual_superior';
 
+export interface CultureSubBlock {
+  id: string;
+  code: string;
+  label: string;
+  areaHa: number;
+  boundaryGeoJson?: string;
+}
+
 export interface ProfileCultureGeometryExtension {
   geometry_mode?: CultureGeometryMode;
   crop_height_2d_cm?: number;
@@ -34,6 +42,16 @@ export interface ProfileCultureGeometryExtension {
   sensitive_zone_distance_m?: number;
   row_azimuth_deg?: number;
   parcel_slope_pct?: number;
+  /** Campos regulamentares opcionais da parcela (iSIP/IFAP e envolventes sensíveis). */
+  numeroParcelarioIsip?: string;
+  distanciaLinhasAguaM?: number;
+  distanciaHabitacoesM?: number;
+  distanciaApiariosM?: number;
+  redeNatura2000?: boolean;
+  /** Delimitação geográfica da parcela (GeoJSON Polygon WGS84; área métrica em EPSG:3763). */
+  boundaryGeoJson?: string;
+  /** Subdivisões opcionais de modalidades/talhões (ex.: MOD 1, MOD 2, MOD 3). */
+  subBlocks?: CultureSubBlock[];
 }
 
 export interface ProfileCropMomentSnapshot {

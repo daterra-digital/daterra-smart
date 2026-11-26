@@ -77,6 +77,9 @@ export function buildCultureSave({ form, momentDraft, momentEditorOpen, dateVali
   const referenceVolume2dLha = parseOptionalPositiveNum(form.referenceVolume2dLha, 'referenceVolume2dLha', 'Volume de referência (L/ha)', errs);
   const cleanTrunkHeightM = parseOptionalPositiveNum(form.cleanTrunkHeightM, 'cleanTrunkHeightM', 'Altura do tronco limpo (m)', errs);
   const sensitiveZoneDistanceM = parseBoundedNum(form.sensitiveZoneDistanceM, 'sensitiveZoneDistanceM', 'Distância zona sensível (m)', 0, 5000, errs);
+  const distanciaLinhasAguaM = parseBoundedNum(form.distanciaLinhasAguaM, 'distanciaLinhasAguaM', 'Distância linhas de água (m)', 0, 5000, errs);
+  const distanciaHabitacoesM = parseBoundedNum(form.distanciaHabitacoesM, 'distanciaHabitacoesM', 'Distância habitações (m)', 0, 5000, errs);
+  const distanciaApiariosM = parseBoundedNum(form.distanciaApiariosM, 'distanciaApiariosM', 'Distância apiários (m)', 0, 5000, errs);
   const rowAzimuthDeg = parseBoundedNum(form.rowAzimuthDeg, 'rowAzimuthDeg', 'Azimute (0–180°)', 0, 180, errs);
   const parcelSlopePct = parseBoundedNum(form.parcelSlopePct, 'parcelSlopePct', 'Declive (%)', 0, 100, errs);
 
@@ -122,7 +125,16 @@ export function buildCultureSave({ form, momentDraft, momentEditorOpen, dateVali
         windbreak_barrier: form.windbreakBarrier || undefined,
         sensitive_zone_distance_m: sensitiveZoneDistanceM,
         row_azimuth_deg: rowAzimuthDeg,
-        parcel_slope_pct: parcelSlopePct
+        parcel_slope_pct: parcelSlopePct,
+        numeroParcelarioIsip: form.numeroParcelarioIsip.trim() || undefined,
+        distanciaLinhasAguaM,
+        distanciaHabitacoesM,
+        distanciaApiariosM,
+        redeNatura2000: form.redeNatura2000 ? true : undefined,
+        boundaryGeoJson: form.boundaryGeoJson.trim() || undefined,
+        subBlocks: form.subBlocks.length > 0 ? form.subBlocks : undefined,
+        latitude: form.latitude,
+        longitude: form.longitude
       },
       momentInput: momentEditorOpen ? {
         momentId: momentDraft.editingMomentId, observedAt: momentDraft.observedAt, stageOptionId: momentDraft.stageOptionId || undefined,

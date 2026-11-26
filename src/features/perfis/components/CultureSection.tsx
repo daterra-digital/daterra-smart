@@ -12,6 +12,7 @@ import { CultureCoreFieldsCard } from './CultureCoreFieldsCard';
 import { CultureFocusedEditorModal } from './CultureFocusedEditorModal';
 import { CultureGuideModal } from './CultureGuideModal';
 import { CultureParcelDataAccordion } from './CultureParcelDataAccordion';
+import { CultureParcelBoundaryCard } from './CultureParcelBoundaryCard';
 import { CultureLocationAccordion } from './CultureLocationAccordion';
 import { CultureMomentsAccordion } from './CultureMomentsAccordion';
 import { CultureMomentEditorBox } from './CultureMomentEditorBox';
@@ -132,6 +133,18 @@ export const CultureSection: React.FC<CultureSectionProps> = ({
               <p className="text-[11px] font-bold tracking-wide uppercase text-[#114037] border-b border-slate-200 pb-1.5">
                 2. LOCALIZAÇÃO E CONTEXTO ESPACIAL
               </p>
+              <CultureParcelBoundaryCard
+                parcelName={ctrl.form.name} municipality={ctrl.form.municipality} adminRegion={ctrl.form.adminRegion}
+                boundaryGeoJson={ctrl.form.boundaryGeoJson} subBlocks={ctrl.form.subBlocks}
+                onChangeBoundary={(geoJson, computedAreaHa, centroid) =>
+                  ctrl.updateForm({
+                    boundaryGeoJson: geoJson,
+                    ...(computedAreaHa && computedAreaHa > 0 ? { area: computedAreaHa.toFixed(2).replace('.', ',') } : {}),
+                    ...(centroid ? { latitude: centroid.latitude, longitude: centroid.longitude } : {})
+                  })
+                }
+                onChangeSubBlocks={(subBlocks) => ctrl.updateForm({ subBlocks })}
+              />
               <CultureLocationAccordion mode="editor" form={ctrl.form} fieldErrors={ctrl.fieldErrors} onUpdate={ctrl.updateForm} onOpenKeypad={(f) => ctrl.setKeypadField(f)} />
             </div>
           </div>

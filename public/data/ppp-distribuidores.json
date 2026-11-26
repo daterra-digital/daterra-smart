@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ascenza",
+    "nome_comercial": "ASCENZA Agro, S.A.",
+    "titulares_associados": ["ASCENZA", "SAPEC", "SAPEC AGRO", "TRADECORP", "ROVENSANEXT"],
+    "morada": "Avenida do Rio Tejo, Herdade das Praias, 2910-440 Setúbal, Portugal",
+    "telefone": "+351 265 710 100",
+    "email": "info.pt@ascenza.rovensa.com",
+    "website": "https://www.ascenza.pt",
+    "descricao_tecnica": "Empresa distribuidora e formuladora portuguesa de referência em proteção e nutrição das culturas."
+  },
+  {
+    "id": "bayer",
+    "nome_comercial": "Bayer Crop Science Portugal",
+    "titulares_associados": ["BAYER", "BAYER CROPSCIENCE", "MONSANTO"],
+    "morada": "Rua da Quinta do Pinheiro, 5, 2794-003 Carnaxide, Portugal",
+    "telefone": "+351 214 172 121",
+    "email": "cropscience.pt@bayer.com",
+    "website": "https://www.cropscience.bayer.pt",
+    "descricao_tecnica": "Comercialização de soluções fitofarmacêuticas, biológicas e suporte digital agronómico em Portugal."
+  },
+  {
+    "id": "syngenta",
+    "nome_comercial": "Syngenta Crop Protection Portugal",
+    "titulares_associados": ["SYNGENTA", "SYNGENTA AGRO"],
+    "morada": "Av. da República, 57, 4.º, 1050-189 Lisboa, Portugal",
+    "telefone": "+351 217 943 300",
+    "email": "syngenta.portugal@syngenta.com",
+    "website": "https://www.syngenta.pt",
+    "descricao_tecnica": "Distribuidora de soluções para proteção de culturas, sementes e programas de agricultura sustentável."
+  },
+  {
+    "id": "basf",
+    "nome_comercial": "BASF Portuguesa, S.A. — Soluções para a Agricultura",
+    "titulares_associados": ["BASF", "BASFAGRI", "BASF SE"],
+    "morada": "Rua 25 de Abril, 1, 2689-538 Prior Velho, Portugal",
+    "telefone": "+351 219 499 900",
+    "email": "agro.pt@basf.com",
+    "website": "https://www.agro.basf.pt",
+    "descricao_tecnica": "Fornecimento de fungicidas, herbicidas, inseticidas e ferramentas digitais de apoio à decisão."
+  },
+  {
+    "id": "corteva",
+    "nome_comercial": "Corteva Agriscience Portugal",
+    "titulares_associados": ["CORTEVA", "CTVA", "DOW", "DUPONT"],
+    "morada": "Edifício Ramazzotti, Av. do Forte, 6-6A, 2790-072 Carnaxide, Portugal",
+    "telefone": "+351 214 257 600",
+    "email": "portugal.info@corteva.com",
+    "website": "https://www.corteva.pt",
+    "descricao_tecnica": "Distribuição de produtos fitofarmacêuticos e biológicos orientados para culturas mediterrânicas e arvenses."
+  },
+  {
+    "id": "adama",
+    "nome_comercial": "ADAMA Portugal, Lda.",
+    "titulares_associados": ["ADAMA", "MAKHTESHIM"],
+    "morada": "Torres de Lisboa, Rua Tomás da Fonseca, Torre E, 5.º, 1600-209 Lisboa, Portugal",
+    "telefone": "+351 217 220 790",
+    "email": "portugal@adama.com",
+    "website": "https://www.adama.com/portugal/pt",
+    "descricao_tecnica": "Portefólio amplo de proteção fitossanitária para vinha, olival, pomóideas, hortícolas e cereais."
+  },
+  {
+    "id": "sipcam",
+    "nome_comercial": "Sipcam Portugal, S.A.",
+    "titulares_associados": ["SIPCAM", "SIPCAM P", "SIPCAMOX", "SIPCAM INAGRA"],
+    "morada": "Rua Quinta do Pinheiro, 12, 2794-069 Carnaxide, Portugal",
+    "telefone": "+351 214 164 490",
+    "email": "sipcam@sipcam.pt",
+    "website": "https://www.sipcam.pt",
+    "descricao_tecnica": "Especialista em proteção das plantas, bioestimulação e soluções integradas para fruticultura e vinha."
+  },
+  {
+    "id": "nufarm",
+    "nome_comercial": "Nufarm Portugal, Lda.",
+    "titulares_associados": ["NUFARM", "NUFARM_P", "NUFARM GMBH"],
+    "morada": "Av. Dom João II, 41, 7.º, Parque das Nações, 1990-084 Lisboa, Portugal",
+    "telefone": "+351 218 923 440",
+    "email": "info.pt@nufarm.com",
+    "website": "https://nufarm.com/pt",
+    "descricao_tecnica": "Desenvolvimento e comercialização de herbicidas, fungicidas, inseticidas e formulações cúpricas."
+  },
+  {
+    "id": "upl",
+    "nome_comercial": "UPL Portugal (Arysta / Natural Plant Protection)",
+    "titulares_associados": ["UPL", "UPLHCOOP", "UPL LTD", "ARYSTABN", "ARYSTA"],
+    "morada": "Av. dos Cavaleiros, 70, 2794-059 Carnaxide, Portugal",
+    "telefone": "+351 214 245 100",
+    "email": "upl.portugal@upl-ltd.com",
+    "website": "https://www.upl-ltd.com/pt",
+    "descricao_tecnica": "Distribuição de soluções convencionais e de bioproteção para agricultura sustentável."
+  },
+  {
+    "id": "fmc",
+    "nome_comercial": "FMC Agricultural Solutions Portugal",
+    "titulares_associados": ["FMC", "FMC_ES", "CHE", "CHEMINOVA"],
+    "morada": "Edifício Atlas I, Av. José Gomes Ferreira, 9, 1495-139 Algés, Portugal",
+    "telefone": "+351 214 121 930",
+    "email": "portugal.agro@fmc.com",
+    "website": "https://ag.fmc.com/pt/pt",
+    "descricao_tecnica": "Inovação em inseticidas, herbicidas e biossoluções com suporte técnico em campo."
+  },
+  {
+    "id": "certis-belchim",
+    "nome_comercial": "Certis Belchim Portugal",
+    "titulares_associados": ["CERTBEL", "CERTIS", "BELCHIM", "ISK"],
+    "morada": "Rua de São Sebastião da Pedreira, 122, 1050-210 Lisboa, Portugal",
+    "telefone": "+351 213 513 000",
+    "email": "info.pt@certisbelchim.com",
+    "website": "https://www.certisbelchim.pt",
+    "descricao_tecnica": "Distribuidora especializada em proteção integrada, biorracionais e culturas especiais."
+  },
+  {
+    "id": "selectis",
+    "nome_comercial": "Selectis — Produtos Agrícolas, S.A.",
+    "titulares_associados": ["SELECTIS", "AGROTART", "LAINCO", "IQV", "GLOBAC", "GLOQUIM", "SHAESP", "SHARDA", "ALBTKI", "RBAGROEU", "BECESANE", "EGCF", "AFRASA", "AUVERONE", "GOWAN CP", "SUMITOMO", "SBM", "QEMETICA"],
+    "morada": "Zona Industrial da Batalha, Lote 14, 2440-489 Batalha, Portugal",
+    "telefone": "+351 244 769 200",
+    "email": "geral@selectis.pt",
+    "website": "https://www.selectis.pt",
+    "descricao_tecnica": "Comercialização e distribuição nacional de produtos fitofarmacêuticos e parcerias técnicas europeias em Portugal."
+  }
+]

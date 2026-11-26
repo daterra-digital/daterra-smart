@@ -1,5 +1,6 @@
 // src/features/perfis/components/calibration/CalibrationSection.tsx
 import React, { useMemo, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { DaterraKeypadModal } from '../../../../components/keypad/DaterraKeypadModal.tsx';
 import { useSubscription } from '../../../../context/SubscriptionContext.tsx';
 import { computeCalibrationEppoBalance, evaluateContextualDriftRisk } from '../../../../lib/agri-math/calibration-eppo-bridge.ts';
@@ -13,6 +14,7 @@ import {
 import { CalibrationNozzleChartCard } from './CalibrationNozzleChartCard.tsx';
 import { CalibrationParamsCard } from './CalibrationParamsCard.tsx';
 import { CalibrationProModal } from './CalibrationProModal.tsx';
+import { CalibrationReportChecklistModal, type CalibrationPdfChecklistSelection } from './CalibrationReportChecklistModal.tsx';
 import { CalibrationResultsBento } from './CalibrationResultsBento.tsx';
 import { CalibrationSaveModeModal } from './CalibrationSaveModeModal.tsx';
 import { CalibrationSavedListCard } from './CalibrationSavedListCard.tsx';
@@ -30,9 +32,11 @@ const modeTitle = (mode: PdfAuditReportMode) =>
   mode === 'ISO_16122_INSPECTION' ? 'PDF Inspeção ISO 16122' : 'PDF Calibração Agronómica';
 
 export const CalibrationSection: React.FC<CalibrationSectionProps> = ({ userId, notifySaved, failValidation, onOpenNozzlesSubmenu }) => {
+  const navigate = useNavigate();
   const ctrl = useCalibrationController(userId, notifySaved, failValidation);
   const { isPro, openUpgradeModal } = useSubscription();
   const [isGuideOpen, setIsGuideOpen] = useState(false);
+  const [isPdfModalOpen, setIsPdfModalOpen] = useState(false);
   const [isGeneratingPdf, setIsGeneratingPdf] = useState(false);
   const [proModalLabel, setProModalLabel] = useState<string | null>(null);
 
@@ -108,6 +112,12 @@ export const CalibrationSection: React.FC<CalibrationSectionProps> = ({ userId, 
     }));
   };
 
+  const handleConfirmChecklistExport = async (sel: CalibrationPdfChecklistSelection) => {
+    setIsPdfModalOpen(false);
+    if (sel.includeAgronomicCalibration) await handleSelectPdfExport('CALIBRATION_AGRONOMIC');
+    if (sel.includeCippPreInspection) await handleSelectPdfExport('ISO_16122_INSPECTION');
+  };
+
   const kp = ctrl.keypadField
     ? buildCalibrationKeypadConfig(ctrl.keypadField, {
         speedKmh: ctrl.speedKmh, pressaoBar: ctrl.pressaoBar, pressaoBaseBar: ctrl.pressaoBaseBicoBar,
@@ -130,13 +140,14 @@ export const CalibrationSection: React.FC<CalibrationSectionProps> = ({ userId, 
         onResetPressure={ctrl.resetPressureToNozzleBase} onApplySafeSpeed={ctrl.applySafeSuggestedSpeed}
         onChangeGearRatio={ctrl.setRelacaoEngrenagem} onApplySuggestedAirflow={ctrl.applySuggestedAirflow}
         onOpenKeypad={ctrl.setKeypadField} onOpenGuide={() => setIsGuideOpen(true)}
+        isPro={isPro} isSaving={ctrl.isSaving} isGeneratingPdf={isGeneratingPdf}
+        editingRecord={ctrl.editingRecord} hasUnsavedChanges={ctrl.hasUnsavedChanges}
+        onSaveCalibration={ctrl.handleRequestSave} onOpenPdfModal={() => { const q = new URLSearchParams({ tab: 'relatorios' }); if (ctrl.selectedCultureId) q.set('cropId', ctrl.selectedCultureId); if (ctrl.selectedEquipmentKey) q.set('equipmentId', ctrl.selectedEquipmentKey); navigate(`/definicoes?${q.toString()}`); }} onStartNewRecord={ctrl.handleStartNewRecord}
       />
       <CalibrationResultsBento
         balance={ctrl.balance} driftRisk={ctrl.driftRisk} activeCulture={ctrl.activeCulture} activeEquipment={ctrl.activeEquipment}
         parcelWeather={ctrl.parcelWeather} isLoadingWeather={ctrl.isLoadingWeather} nozzleBounds={ctrl.nozzleBounds}
-        autonomyHa={ctrl.autonomyHa} parcelTanks={ctrl.parcelTanks} pressaoBar={ctrl.pressaoBar} selectedPdfMode={ctrl.selectedPdfMode}
-        isPro={isPro} isGeneratingPdf={isGeneratingPdf} isSaving={ctrl.isSaving} editingRecord={ctrl.editingRecord} hasUnsavedChanges={ctrl.hasUnsavedChanges}
-        onSaveCalibration={ctrl.handleRequestSave} onStartNewRecord={ctrl.handleStartNewRecord} onSelectPdfPreview={handleSelectPdfExport}
+        autonomyHa={ctrl.autonomyHa} parcelTanks={ctrl.parcelTanks} pressaoBar={ctrl.pressaoBar}
       />
       <CalibrationNozzleChartCard
         userId={userId}
@@ -160,6 +171,10 @@ export const CalibrationSection: React.FC<CalibrationSectionProps> = ({ userId, 
       <CalibrationSaveModeModal
         isOpen={ctrl.isSaveModeModalOpen} recordName={ctrl.editingRecord?.nomePerfil ?? ''} isSaving={ctrl.isSaving}
         onClose={() => ctrl.setIsSaveModeModalOpen(false)} onConfirmUpdate={ctrl.confirmSaveAsUpdate} onConfirmCreateNew={ctrl.confirmSaveAsNew}
+      />
+      <CalibrationReportChecklistModal
+        isOpen={isPdfModalOpen} equipmentName={ctrl.activeEquipment?.name} equipmentType={ctrl.activeEquipment?.recordV12?.type}
+        isGenerating={isGeneratingPdf} isPro={isPro} onClose={() => setIsPdfModalOpen(false)} onConfirmExport={handleConfirmChecklistExport}
       />
       {kp && (
         <DaterraKeypadModal

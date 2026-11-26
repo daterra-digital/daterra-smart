@@ -9,6 +9,7 @@ import {
   PUMP_TYPE_OPTIONS, addEquipmentCustomOption, loadEquipmentCustomOptions
 } from './equipmentCatalogData.ts';
 import { EquipmentBinaryToggle } from './EquipmentBinaryToggle.tsx';
+import { EquipmentCippRegulatoryFields } from './EquipmentCippRegulatoryFields.tsx';
 import type { EquipmentAccordionId, EquipmentKeypadField, EquipmentV12FormState } from './equipmentFormState.ts';
 
 export interface EquipmentEditorIsoAccordionsProps {
@@ -179,6 +180,7 @@ export const EquipmentEditorIsoAccordions: React.FC<EquipmentEditorIsoAccordions
               Em Portugal (DL 86/2010 · DL 78/2020): validade de <strong>{form.type === 'MANUAL_LANCE' ? '5 anos (pistolas / lanças manuais)' : '3 anos'}</strong> a contar da última inspeção ou data de aquisição.
             </p>
             {fieldErrors.lastInspectionDate && <p role="alert" className="text-xs font-semibold text-rose-700">{fieldErrors.lastInspectionDate}</p>}
+            <EquipmentCippRegulatoryFields form={form} onUpdate={onUpdate} onDateValidityChange={onDateValidityChange} />
             <div>
               <label className="block text-xs font-semibold text-[#114037] mb-1.5">Notas e Observações Técnicas</label>
               <textarea rows={2} value={form.notes} onChange={(e) => onUpdate({ notes: e.target.value })}

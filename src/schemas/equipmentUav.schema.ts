@@ -20,7 +20,10 @@ export const UavEquipmentDetailsSchema = z.object({
   cdaDiscRpm: z.optional(z.number().check(z.gt(0))),
   dropletDv50Um: z.optional(z.number().check(z.gt(0))),
   dropletDv10Um: z.optional(z.number().check(z.gt(0))),
-  nozzlePlacement: z.optional(UavNozzlePlacementSchema)
+  nozzlePlacement: z.optional(UavNozzlePlacementSchema),
+  /** Campos regulamentares ANAC / DGAV opcionais para UAV/Drones. */
+  numeroSerieOuMatricula: z.optional(z.string()),
+  mtomKg: z.optional(z.number().check(z.gt(0)))
 });
 
 export type UavEquipmentDetails = z.infer<typeof UavEquipmentDetailsSchema>;

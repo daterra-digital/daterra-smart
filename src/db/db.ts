@@ -11,7 +11,11 @@ import type {
   ProfileCropMoment, ProfileMomentRevision, ProfileCustomOption
 } from './types.ts';
 import type { EquipmentRecord } from '../schemas/equipment.schema.ts';
-import { V11_STORES, V12_STORES, V13_STORES, upgradeDaterraDbToV11 } from './dbCultureMigration.ts';
+import type { FieldInspectionRecord, FieldMapFeatureRecord } from '../features/field-inspections/field-inspection.types.ts';
+import type { ApplicationEfficiencyTestRecord } from '../features/application-efficiency/application-efficiency.types.ts';
+import type { CulturalOperationDraftRecord } from '../features/cultural-operations/production-inputs.types.ts';
+import type { ComplianceReportRecord } from '../features/compliance-reports/compliance-reports.types.ts';
+import { V11_STORES, V12_STORES, V13_STORES, V14_STORES, V15_STORES, V16_STORES, V17_STORES, upgradeDaterraDbToV11 } from './dbCultureMigration.ts';
 
 export * from './types.ts';
 
@@ -33,6 +37,11 @@ export class DaterraDatabase extends Dexie {
   active_substances!: Table<ActiveSubstance, string>;
   eppo_history!: Table<EppoHistoryRecord>;
   mutation_outbox!: Table<MutationOutboxRecord, number>;
+  field_inspections!: Table<FieldInspectionRecord, number>;
+  field_map_features!: Table<FieldMapFeatureRecord, number>;
+  application_efficiency_tests!: Table<ApplicationEfficiencyTestRecord, number>;
+  cultural_operation_drafts!: Table<CulturalOperationDraftRecord, number>;
+  compliance_reports!: Table<ComplianceReportRecord, number>;
 
   constructor(databaseName = 'DaterraSmartDB') {
     super(databaseName);
@@ -174,16 +183,14 @@ export class DaterraDatabase extends Dexie {
     });
 
     this.version(11).stores(V11_STORES).upgrade(upgradeDaterraDbToV11);
-
-    // Versão 12: Adição aditiva da tabela canónica equipments (Bloco 1 Fundação & Domínio)
     this.version(12).stores(V12_STORES);
-
-    // Versão 13: Índices auditáveis em profiles_calibrations e userId em equipments
     this.version(13).stores(V13_STORES);
+    this.version(14).stores(V14_STORES);
+    this.version(15).stores(V15_STORES);
+    this.version(16).stores(V16_STORES);
+    this.version(17).stores(V17_STORES);
   }
 }
 
 export const db = new DaterraDatabase();
-
-// Executar seed na inicialização
 seedMicrolearningIfEmpty(db).catch(console.error);

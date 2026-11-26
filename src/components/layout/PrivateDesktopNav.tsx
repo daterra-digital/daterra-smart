@@ -23,7 +23,10 @@ export const PrivateDesktopNav: React.FC<PrivateDesktopNavProps> = ({
   const [accountOpen, setAccountOpen] = useState(false);
   const accountRef = useRef<HTMLDivElement>(null);
 
-  const isActive = (path: string) => location.pathname === path;
+  const isActive = (path: string) =>
+    path === '/ferramentas'
+      ? location.pathname === '/ferramentas' || location.pathname.startsWith('/ferramentas/') || location.pathname.startsWith('/tools/')
+      : location.pathname === path;
   const initials = (userFullName || 'U').trim().split(/\s+/).slice(0, 2).map((p) => p.charAt(0).toUpperCase()).join('');
   const planText = userPlanLabel || t('dashboard.freePlan', 'Plano Free');
   const shortPlan = userPlanShort || 'Free';

@@ -13,7 +13,8 @@ export type UavKeypadField =
   | 'uavSwathWidthM'
   | 'uavCdaDiscRpm'
   | 'uavDropletDv50Um'
-  | 'uavDropletDv10Um';
+  | 'uavDropletDv10Um'
+  | 'uavMtomKg';
 
 export const UAV_WEIGHT_CLASS_OPTIONS: CatalogSelectOption[] = [
   { id: 'LIGHT_LT_15L', label: 'Ligeiro (< 15 L)' },
@@ -49,7 +50,9 @@ export function mapUavDetailsToForm(uav?: UavEquipmentDetails) {
     uavCdaDiscRpm: fmt(uav?.cdaDiscRpm),
     uavDropletDv50Um: fmt(uav?.dropletDv50Um),
     uavDropletDv10Um: fmt(uav?.dropletDv10Um),
-    uavNozzlePlacement: (uav?.nozzlePlacement || 'UNDER_ROTOR') as UavNozzlePlacement
+    uavNozzlePlacement: (uav?.nozzlePlacement || 'UNDER_ROTOR') as UavNozzlePlacement,
+    uavNumeroSerieOuMatricula: uav?.numeroSerieOuMatricula || '',
+    uavMtomKg: fmt(uav?.mtomKg)
   };
 }
 
@@ -70,7 +73,9 @@ export function buildUavDetailsFromForm(
     cdaDiscRpm: form.uavAtomizationSystem === 'CENTRIFUGAL_CDA' ? parsePosNum(form.uavCdaDiscRpm) : undefined,
     dropletDv50Um: parsePosNum(form.uavDropletDv50Um),
     dropletDv10Um: parsePosNum(form.uavDropletDv10Um),
-    nozzlePlacement: form.uavNozzlePlacement || 'UNDER_ROTOR'
+    nozzlePlacement: form.uavNozzlePlacement || 'UNDER_ROTOR',
+    numeroSerieOuMatricula: form.uavNumeroSerieOuMatricula.trim() || undefined,
+    mtomKg: parsePosNum(form.uavMtomKg)
   };
 }
 
@@ -80,7 +85,8 @@ export function getUavKeypadConfig(field: UavKeypadField, form: EquipmentV12Form
     uavSwathWidthM: { label: 'Largura efetiva / Swath', unit: 'm', initialValue: form.uavSwathWidthM, commonValues: [3.5, 4.5, 5.5, 6.5, 8.0, 10.0], maxDecimals: 1, allowDecimal: true },
     uavCdaDiscRpm: { label: 'Rotação dos Discos CDA', unit: 'RPM', initialValue: form.uavCdaDiscRpm, commonValues: [6000, 8000, 10000, 12000, 14000, 16000], maxDecimals: 0, allowDecimal: false },
     uavDropletDv50Um: { label: 'Diâmetro Mediano Dv0,5', unit: 'µm', initialValue: form.uavDropletDv50Um, commonValues: [150, 200, 250, 300, 350, 450], maxDecimals: 0, allowDecimal: false },
-    uavDropletDv10Um: { label: 'Percentil Fino Dv0,1', unit: 'µm', initialValue: form.uavDropletDv10Um, commonValues: [75, 100, 125, 150, 180, 220], maxDecimals: 0, allowDecimal: false }
+    uavDropletDv10Um: { label: 'Percentil Fino Dv0,1', unit: 'µm', initialValue: form.uavDropletDv10Um, commonValues: [75, 100, 125, 150, 180, 220], maxDecimals: 0, allowDecimal: false },
+    uavMtomKg: { label: 'MTOM (Massa Máxima à Descolagem)', unit: 'kg', initialValue: form.uavMtomKg, commonValues: [24.9, 45, 65, 90, 101], maxDecimals: 1, allowDecimal: true }
   };
   return map[field];
 }

@@ -14,6 +14,9 @@ export type CultureKeypadField =
   | 'referenceVolume2dLha'
   | 'cleanTrunkHeightM'
   | 'sensitiveZoneDistanceM'
+  | 'distanciaLinhasAguaM'
+  | 'distanciaHabitacoesM'
+  | 'distanciaApiariosM'
   | 'rowAzimuthDeg'
   | 'parcelSlopePct';
 
@@ -45,6 +48,9 @@ export function buildCultureKeypadConfig(
     referenceVolume2dLha: { label: 'Volume de referência 2D (L/ha)', unit: 'L/ha', initialValue: form.referenceVolume2dLha, commonValues: [150, 200, 300, 400, 500, 600], min: 10, max: 2000, allowDecimal: false, maxDecimals: 0 },
     cleanTrunkHeightM: { label: 'Altura do tronco limpo (m)', unit: 'm', initialValue: form.cleanTrunkHeightM, commonValues: [0.4, 0.6, 0.8, 1.0, 1.2, 1.5], min: 0.1, max: 5 },
     sensitiveZoneDistanceM: { label: 'Distância a zona sensível (m)', unit: 'm', initialValue: form.sensitiveZoneDistanceM, commonValues: [5, 10, 20, 30, 50, 100], min: 0, minInclusive: true, max: 5000, allowDecimal: true, maxDecimals: 1 },
+    distanciaLinhasAguaM: { label: 'Distância a linhas de água (m)', unit: 'm', initialValue: form.distanciaLinhasAguaM, commonValues: [5, 10, 15, 20, 30, 50], min: 0, minInclusive: true, max: 5000, allowDecimal: true, maxDecimals: 1 },
+    distanciaHabitacoesM: { label: 'Distância a habitações (m)', unit: 'm', initialValue: form.distanciaHabitacoesM, commonValues: [10, 25, 50, 100, 200, 500], min: 0, minInclusive: true, max: 5000, allowDecimal: true, maxDecimals: 1 },
+    distanciaApiariosM: { label: 'Distância a apiários (m)', unit: 'm', initialValue: form.distanciaApiariosM, commonValues: [25, 50, 100, 200, 300, 500], min: 0, minInclusive: true, max: 5000, allowDecimal: true, maxDecimals: 1 },
     rowAzimuthDeg: { label: 'Orientação das linhas (0–180°)', unit: '°', initialValue: form.rowAzimuthDeg, commonValues: [0, 30, 45, 90, 135, 180], min: 0, minInclusive: true, max: 180, allowDecimal: false, maxDecimals: 0 },
     parcelSlopePct: { label: 'Declive da parcela (%)', unit: '%', initialValue: form.parcelSlopePct, commonValues: [0, 2, 5, 10, 15, 25], min: 0, minInclusive: true, max: 100, allowDecimal: true, maxDecimals: 1 }
   };

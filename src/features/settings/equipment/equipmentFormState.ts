@@ -40,12 +40,9 @@ export interface EquipmentV12FormState {
   uavTerrainRadar: boolean;
   uavAtomizationSystem: UavAtomizationSystem;
   uavCdaDiscRpm: string;
-  uavDropletDv50Um: string;
-  uavDropletDv10Um: string;
-  uavNozzlePlacement: UavNozzlePlacement;
-  lanceCount: string;
-  hoseLengthM: string;
-  hasHoseReel?: boolean;
+  uavDropletDv50Um: string; uavDropletDv10Um: string; uavNozzlePlacement: UavNozzlePlacement;
+  uavNumeroSerieOuMatricula: string; uavMtomKg: string;
+  lanceCount: string; hoseLengthM: string; hasHoseReel?: boolean;
   pumpManufacturer: string;
   pumpModel: string;
   pumpType: string;
@@ -71,12 +68,9 @@ export interface EquipmentV12FormState {
   manometerMaxPressureBar: string;
   manometerNotes: string;
   lastInspectionDate: string | null;
-  pressureGaugeOk: boolean;
-  antiDripValveOk: boolean;
-  nozzleWearWithin10Pct: boolean;
-  hoseAndTriggerOk: boolean;
-  pumpAndFiltersOk: boolean;
-  controlsAndRegulationOk: boolean;
+  cippSeloNumero: string; cippEntidade: string; cippUltimaInspecao: string | null; cippValidade: string | null;
+  pressureGaugeOk: boolean; antiDripValveOk: boolean; nozzleWearWithin10Pct: boolean;
+  hoseAndTriggerOk: boolean; pumpAndFiltersOk: boolean; controlsAndRegulationOk: boolean;
   notes: string;
 }
 
@@ -115,12 +109,9 @@ export const INITIAL_EQUIPMENT_V12_FORM: EquipmentV12FormState = {
   manometerMaxPressureBar: '',
   manometerNotes: '',
   lastInspectionDate: null,
-  pressureGaugeOk: true,
-  antiDripValveOk: true,
-  nozzleWearWithin10Pct: true,
-  hoseAndTriggerOk: true,
-  pumpAndFiltersOk: true,
-  controlsAndRegulationOk: true,
+  cippSeloNumero: '', cippEntidade: '', cippUltimaInspecao: null, cippValidade: null,
+  pressureGaugeOk: true, antiDripValveOk: true, nozzleWearWithin10Pct: true,
+  hoseAndTriggerOk: true, pumpAndFiltersOk: true, controlsAndRegulationOk: true,
   notes: ''
 };
 
@@ -183,12 +174,13 @@ export function mapEquipmentRecordToForm(eq: EquipmentRecord): EquipmentV12FormS
     manometerMaxPressureBar: fmtNum(eq.manometer?.maxPressureBar),
     manometerNotes: eq.manometer?.notes || '',
     lastInspectionDate: eq.iso16122Inspection.lastInspectionDate || null,
-    pressureGaugeOk: eq.iso16122Inspection.pressureGaugeOk,
-    antiDripValveOk: eq.iso16122Inspection.antiDripValveOk,
-    nozzleWearWithin10Pct: eq.iso16122Inspection.nozzleWearWithin10Pct,
-    hoseAndTriggerOk: eq.iso16122Inspection.hoseAndTriggerOk ?? true,
-    pumpAndFiltersOk: eq.iso16122Inspection.pumpAndFiltersOk ?? true,
-    controlsAndRegulationOk: eq.iso16122Inspection.controlsAndRegulationOk ?? true,
+    cippSeloNumero: eq.iso16122Inspection.cippSeloNumero || '',
+    cippEntidade: eq.iso16122Inspection.cippEntidade || '',
+    cippUltimaInspecao: eq.iso16122Inspection.cippUltimaInspecao || null,
+    cippValidade: eq.iso16122Inspection.cippValidade || null,
+    pressureGaugeOk: eq.iso16122Inspection.pressureGaugeOk, antiDripValveOk: eq.iso16122Inspection.antiDripValveOk,
+    nozzleWearWithin10Pct: eq.iso16122Inspection.nozzleWearWithin10Pct, hoseAndTriggerOk: eq.iso16122Inspection.hoseAndTriggerOk ?? true,
+    pumpAndFiltersOk: eq.iso16122Inspection.pumpAndFiltersOk ?? true, controlsAndRegulationOk: eq.iso16122Inspection.controlsAndRegulationOk ?? true,
     notes: eq.notes || ''
   };
 }

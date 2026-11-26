@@ -18,6 +18,7 @@ import { SettingsSubmenuNav, type SettingsSubmenu } from '../features/settings/S
 import { SettingsNotificationsTab } from '../features/settings/SettingsNotificationsTab';
 import { UserProfileSummaryCard } from '../features/settings/profile/UserProfileSummaryCard';
 import { UserProfileFocusedEditor } from '../features/settings/profile/UserProfileFocusedEditor';
+import { EMPTY_USER_REGULATORY, type UserProfileRegulatoryData } from '../features/settings/profile/UserProfileRegulatorySection';
 import { CoBrandingSummaryCard } from '../features/settings/branding/CoBrandingSummaryCard';
 import { CoBrandingFocusedEditor } from '../features/settings/branding/CoBrandingFocusedEditor';
 import { PreferencesSummaryCard } from '../features/settings/preferences/PreferencesSummaryCard';
@@ -41,7 +42,7 @@ export const SettingsView: React.FC = () => {
   const getSubmenuFromLocation = (pathname: string, search: string): SettingsSubmenu => {
     const params = new URLSearchParams(search);
     const tabParam = params.get('tab');
-    if (tabParam === 'exploracao' || tabParam === 'cultura' || tabParam === 'equipamento' || tabParam === 'bicos' || tabParam === 'calibracao') {
+    if (tabParam === 'exploracao' || tabParam === 'cultura' || tabParam === 'equipamento' || tabParam === 'bicos' || tabParam === 'calibracao' || tabParam === 'relatorios') {
       return 'exploracao';
     }
     if (pathname.includes('/ajuda') || tabParam === 'ajuda') return 'ajuda';
@@ -55,7 +56,7 @@ export const SettingsView: React.FC = () => {
   const getExplorationTabFromLocation = (search: string): ExplorationTab => {
     const params = new URLSearchParams(search);
     const tabParam = params.get('tab');
-    if (tabParam === 'equipamento' || tabParam === 'bicos' || tabParam === 'calibracao') {
+    if (tabParam === 'equipamento' || tabParam === 'bicos' || tabParam === 'calibracao' || tabParam === 'relatorios') {
       return tabParam;
     }
     return 'cultura';
@@ -115,6 +116,7 @@ export const SettingsView: React.FC = () => {
   const [address, setAddress] = useState('');
   const [postalCode, setPostalCode] = useState('');
   const [city, setCity] = useState('');
+  const [regulatory, setRegulatory] = useState<UserProfileRegulatoryData>(EMPTY_USER_REGULATORY);
 
   // ---------------------------------------------------------------------------
   // ESTADOS 1.1: CO-BRANDING E PERSONALIZAÇÃO INSTITUCIONAL
@@ -303,6 +305,13 @@ export const SettingsView: React.FC = () => {
     setAddress(profile.address ?? '');
     setPostalCode(profile.postal_code ?? '');
     setCity(profile.city ?? '');
+    setRegulatory({
+      cartaoAplicadorNumero: profile.cartaoAplicadorNumero ?? '',
+      cedulaTecnicoResponsavel: profile.cedulaTecnicoResponsavel ?? '',
+      registoOperadorUasAnac: profile.registoOperadorUasAnac ?? '',
+      certificadoPilotoRemotoAnac: profile.certificadoPilotoRemotoAnac ?? '',
+      autorizacaoOperadorAereoDgav: profile.autorizacaoOperadorAereoDgav ?? ''
+    });
   }, [profile]);
 
   // ---------------------------------------------------------------------------
@@ -367,6 +376,11 @@ export const SettingsView: React.FC = () => {
         role: role.trim() || null,
         job_title: jobTitle.trim() || null,
         nif: nif.trim() || null,
+        cartaoAplicadorNumero: regulatory.cartaoAplicadorNumero.trim() || null,
+        cedulaTecnicoResponsavel: regulatory.cedulaTecnicoResponsavel.trim() || null,
+        registoOperadorUasAnac: regulatory.registoOperadorUasAnac.trim() || null,
+        certificadoPilotoRemotoAnac: regulatory.certificadoPilotoRemotoAnac.trim() || null,
+        autorizacaoOperadorAereoDgav: regulatory.autorizacaoOperadorAereoDgav.trim() || null,
         address: address.trim() || null,
         postal_code: postalCode.trim() || null,
         city: city.trim() || null,
@@ -414,6 +428,13 @@ export const SettingsView: React.FC = () => {
       setAddress(originalProfile.address ?? '');
       setPostalCode(originalProfile.postal_code ?? '');
       setCity(originalProfile.city ?? '');
+      setRegulatory({
+        cartaoAplicadorNumero: originalProfile.cartaoAplicadorNumero ?? '',
+        cedulaTecnicoResponsavel: originalProfile.cedulaTecnicoResponsavel ?? '',
+        registoOperadorUasAnac: originalProfile.registoOperadorUasAnac ?? '',
+        certificadoPilotoRemotoAnac: originalProfile.certificadoPilotoRemotoAnac ?? '',
+        autorizacaoOperadorAereoDgav: originalProfile.autorizacaoOperadorAereoDgav ?? ''
+      });
     }
     setErrorMessage(null);
     setIsProfileEditorOpen(false);
@@ -576,6 +597,7 @@ export const SettingsView: React.FC = () => {
               address={address}
               postalCode={postalCode}
               city={city}
+              regulatory={regulatory}
               isLoadingProfile={isLoadingProfile}
               errorMessage={errorMessage}
               onEdit={() => {
@@ -612,6 +634,7 @@ export const SettingsView: React.FC = () => {
             address={address}
             postalCode={postalCode}
             city={city}
+            regulatory={regulatory}
             onChangeFirstName={setFirstName}
             onChangeLastName={setLastName}
             onChangeMobile={setMobile}
@@ -622,6 +645,7 @@ export const SettingsView: React.FC = () => {
             onChangeAddress={setAddress}
             onChangePostalCode={setPostalCode}
             onChangeCity={setCity}
+            onChangeRegulatory={(patch) => setRegulatory((prev) => ({ ...prev, ...patch }))}
             onClose={handleCancelProfileEdit}
             onSave={async () => {
               const saved = await handleSaveProfile();

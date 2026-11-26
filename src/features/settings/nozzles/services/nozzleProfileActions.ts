@@ -1,10 +1,7 @@
 // src/features/settings/nozzles/services/nozzleProfileActions.ts
-import type {
-  NozzleProfile,
-  NozzleSlotConfig,
-  SlotSectionSide,
-  TunnelOrientation,
-  UavNozzleMode
+import {
+  resolveNozzleAtomizationType, type AtomizationType, type NozzleProfile,
+  type NozzleSlotConfig, type SlotSectionSide, type TunnelOrientation, type UavNozzleMode
 } from '../../../../schemas/nozzle-profile.schema.ts';
 import type { EquipmentType } from '../../../../schemas/equipment.schema.ts';
 import type { Nozzle } from '../../../nozzle-comparison/nozzleComparison.types.ts';
@@ -35,12 +32,14 @@ export function isLevelSymmetric(slots: NozzleSlotConfig[], targetSlot?: NozzleS
 }
 
 export function finalizeProfile(updated: NozzleProfile): NozzleProfile {
-  const rec = recalculateSlotsFlow(updated.slots, updated.referencePressureBar);
+  const isCda = resolveNozzleAtomizationType(updated) === 'centrifugal_cda';
+  const rec = recalculateSlotsFlow(updated.slots, isCda ? Math.max(1, updated.referencePressureBar || 3) : updated.referencePressureBar);
   return {
     ...updated,
+    atomizationType: isCda ? 'centrifugal_cda' : 'hydraulic',
     slots: rec.slots,
-    totalActiveFlowLMin: rec.totalFlow,
-    activeSlotsCount: rec.activeCount,
+    totalActiveFlowLMin: isCda && updated.pumpFlowRateLMin && updated.pumpFlowRateLMin > 0 ? updated.pumpFlowRateLMin : rec.totalFlow,
+    activeSlotsCount: isCda && updated.activeAtomizersCount ? updated.activeAtomizersCount : rec.activeCount,
     totalSlotsCount: rec.slots.length,
     updatedAt: new Date().toISOString()
   };
@@ -137,30 +136,40 @@ export function applyNozzleToSlots(
   return applyNozzleToMatchingSlots(profile, nozzle, (s) => s.slotIndex === targetSlotIndex);
 }
 
-export function applyMeasuredFlowToSlots(
-  profile: NozzleProfile,
-  targetSlotIndex: number,
-  measuredFlowLMin: number | undefined
-): NozzleSlotConfig[] {
+export function applyMeasuredFlowToSlots(profile: NozzleProfile, targetSlotIndex: number, measuredFlowLMin: number | undefined): NozzleSlotConfig[] {
   return profile.slots.map((s) => (s.slotIndex === targetSlotIndex ? { ...s, measuredFlowLMin } : s));
 }
 
-export function toggleSlotActiveInSlots(
-  profile: NozzleProfile,
-  index: number
-): NozzleSlotConfig[] {
-  const target = profile.slots.find((s) => s.slotIndex === index);
-  const nextActive = !(target?.isActive ?? true);
+export function toggleSlotActiveInSlots(profile: NozzleProfile, index: number): NozzleSlotConfig[] {
+  const nextActive = !(profile.slots.find((s) => s.slotIndex === index)?.isActive ?? true);
   return profile.slots.map((s) => (s.slotIndex === index ? { ...s, isActive: nextActive } : s));
 }
 
 export function buildUpdatedMetadataProfile(
   profile: NozzleProfile,
-  params: { name: string; equipmentType: EquipmentType; equipmentId?: string; equipmentName?: string; pressure: number; airAssisted?: boolean; threeDSectors?: 2 | 4 | 6; tunnelOrientation?: TunnelOrientation; boomSectors?: number; pneumaticArms?: number; pneumaticNozzlesPerArm?: number; cannonDeflectorCount?: number; uavMode?: UavNozzleMode; slots: NozzleSlotConfig[] }
+  params: {
+    name: string; equipmentType: EquipmentType; equipmentId?: string; equipmentName?: string; pressure: number;
+    atomizationType?: AtomizationType; rotorRpm?: number; targetVmdUm?: number; nominalDv10Um?: number; nominalDv90Um?: number;
+    pumpFlowRateLMin?: number; activeAtomizersCount?: number; recommendedFlightSpeedMs?: number; recommendedSwathWidthM?: number;
+    airAssisted?: boolean; threeDSectors?: 2 | 4 | 6; tunnelOrientation?: TunnelOrientation; boomSectors?: number;
+    pneumaticArms?: number; pneumaticNozzlesPerArm?: number; cannonDeflectorCount?: number; uavMode?: UavNozzleMode; slots: NozzleSlotConfig[];
+  }
 ): NozzleProfile {
-  const { slots: nextSlots, totalFlow, activeCount } = recalculateSlotsFlow(params.slots, params.pressure);
+  const isCda = params.atomizationType === 'centrifugal_cda' || params.uavMode === 'ROTARY_CDA';
+  const { slots: nextSlots, totalFlow, activeCount } = recalculateSlotsFlow(params.slots, isCda ? Math.max(1, params.pressure || 3) : params.pressure);
   return {
-    ...profile, name: params.name.trim() || profile.name, equipmentType: params.equipmentType, equipmentId: params.equipmentId || undefined, equipmentName: params.equipmentName || undefined, referencePressureBar: params.pressure, airAssisted: params.airAssisted, boomSectors: params.boomSectors, boomNozzlesPerSector: params.boomSectors ? Math.max(1, Math.round(nextSlots.length / params.boomSectors)) : undefined, threeDSectors: params.threeDSectors, tunnelOrientation: params.tunnelOrientation, pneumaticArms: params.pneumaticArms, pneumaticNozzlesPerArm: params.pneumaticNozzlesPerArm, cannonDeflectorCount: params.cannonDeflectorCount, uavMode: params.uavMode, slots: nextSlots, totalSlotsCount: nextSlots.length, activeSlotsCount: activeCount, totalActiveFlowLMin: totalFlow
+    ...profile, name: params.name.trim() || profile.name, equipmentType: params.equipmentType, equipmentId: params.equipmentId || undefined, equipmentName: params.equipmentName || undefined,
+    atomizationType: isCda ? 'centrifugal_cda' : 'hydraulic', referencePressureBar: isCda ? 0 : params.pressure,
+    rotorRpm: isCda ? params.rotorRpm : undefined, uavRotaryRpm: isCda ? params.rotorRpm : undefined,
+    targetVmdUm: params.targetVmdUm, uavTargetDv50Um: isCda ? params.targetVmdUm : undefined,
+    nominalDv10Um: params.nominalDv10Um, nominalDv90Um: params.nominalDv90Um,
+    pumpFlowRateLMin: isCda ? params.pumpFlowRateLMin : undefined, activeAtomizersCount: isCda ? params.activeAtomizersCount : undefined,
+    recommendedFlightSpeedMs: isCda ? params.recommendedFlightSpeedMs : undefined, recommendedSwathWidthM: isCda ? params.recommendedSwathWidthM : undefined,
+    airAssisted: params.airAssisted, boomSectors: params.boomSectors, boomNozzlesPerSector: params.boomSectors ? Math.max(1, Math.round(nextSlots.length / params.boomSectors)) : undefined,
+    threeDSectors: params.threeDSectors, tunnelOrientation: params.tunnelOrientation, pneumaticArms: params.pneumaticArms, pneumaticNozzlesPerArm: params.pneumaticNozzlesPerArm,
+    cannonDeflectorCount: params.cannonDeflectorCount, uavMode: isCda ? 'ROTARY_CDA' : params.uavMode,
+    slots: nextSlots, totalSlotsCount: nextSlots.length, activeSlotsCount: isCda && params.activeAtomizersCount ? params.activeAtomizersCount : activeCount,
+    totalActiveFlowLMin: isCda && params.pumpFlowRateLMin ? params.pumpFlowRateLMin : totalFlow
   };
 }
 

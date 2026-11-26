@@ -1,8 +1,7 @@
 // src/features/perfis/components/calibration/CalibrationResultsBento.tsx
 import React from 'react';
-import { AlertTriangle, CheckCircle2, CloudOff, FilePlus2, FileText, MapPin, Save, Sparkles, Wind } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, CloudOff, MapPin, Sparkles, Wind } from 'lucide-react';
 import type { CalibrationEppoBalanceResult, ContextualDriftRiskResult } from '../../../../lib/agri-math/calibration-eppo-bridge.ts';
-import type { CalibrationAuditRecord, PdfAuditReportMode } from '../../../../types/calibration-audit.ts';
 import type { ParcelWeatherResolution } from '../../../weather/services/parcelWeatherResolver.ts';
 import type { CalibrationCultureOption, CalibrationEquipmentOption } from '../../hooks/useCalibrationController.ts';
 import { formatPtGroupedInt, formatPtNumber, type ParcelTanksSummary } from '../../services/calibrationFormatters.ts';
@@ -11,9 +10,7 @@ interface CalibrationResultsBentoProps {
   balance: CalibrationEppoBalanceResult; driftRisk: ContextualDriftRiskResult; activeCulture: CalibrationCultureOption | null;
   activeEquipment: CalibrationEquipmentOption | null; parcelWeather: ParcelWeatherResolution | null; isLoadingWeather: boolean;
   nozzleBounds: { minBar: number | null; maxBar: number | null }; autonomyHa: number | null; parcelTanks: ParcelTanksSummary | null;
-  pressaoBar: number | null; selectedPdfMode: PdfAuditReportMode; isPro?: boolean; isGeneratingPdf?: boolean; isSaving?: boolean;
-  editingRecord?: CalibrationAuditRecord | null; hasUnsavedChanges?: boolean;
-  onSaveCalibration: () => void; onStartNewRecord?: () => void; onSelectPdfPreview: (mode: PdfAuditReportMode) => void;
+  pressaoBar: number | null;
 }
 
 const DRIFT_STYLES: Record<ContextualDriftRiskResult['nivelRisco'], { label: string; cls: string }> = {
@@ -35,8 +32,7 @@ function buildRefBadge(balance: CalibrationEppoBalanceResult): { label: string; 
 
 export const CalibrationResultsBento: React.FC<CalibrationResultsBentoProps> = ({
   balance, driftRisk, activeCulture, activeEquipment, parcelWeather, isLoadingWeather,
-  nozzleBounds, autonomyHa, parcelTanks, pressaoBar, selectedPdfMode, isPro = false, isGeneratingPdf = false, isSaving = false,
-  editingRecord = null, hasUnsavedChanges = false, onSaveCalibration, onStartNewRecord, onSelectPdfPreview
+  nozzleBounds, autonomyHa, parcelTanks, pressaoBar
 }) => {
   const eppoBadge = buildRefBadge(balance);
   const driftBadge = DRIFT_STYLES[driftRisk.nivelRisco];
@@ -142,41 +138,6 @@ export const CalibrationResultsBento: React.FC<CalibrationResultsBentoProps> = (
             )}
           </div>
           {balance.alertaVelocidadePt && <p className="text-[10px] text-amber-900 bg-amber-50 border border-amber-200 rounded-xl p-2 leading-snug">{balance.alertaVelocidadePt}</p>}
-        </div>
-      </div>
-
-      <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 bg-white p-4 rounded-3xl border border-slate-200 shadow-2xs">
-        <div className="flex flex-wrap items-center gap-2">
-          <button type="button" disabled={isSaving} onClick={onSaveCalibration} className="min-h-[48px] px-5 bg-[#3CA64C] hover:bg-[#359445] text-white font-black text-xs rounded-2xl shadow-md flex items-center justify-center gap-2 cursor-pointer touch-target disabled:opacity-60">
-            <Save className="w-4 h-4" /><span>{isSaving ? 'A gravar…' : 'Gravar Ficha de Calibração'}</span>
-          </button>
-          {editingRecord && (
-            <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-2xl bg-slate-100 border border-slate-200 text-xs">
-              <span className="font-bold text-[#114037] truncate max-w-[170px]" title={editingRecord.nomePerfil}>{editingRecord.nomePerfil}</span>
-              {hasUnsavedChanges && <span className="px-2 py-0.5 rounded-full bg-amber-100 border border-amber-300 text-amber-950 text-[10px] font-black">Alterado</span>}
-              {onStartNewRecord && (
-                <button type="button" onClick={onStartNewRecord} className="min-h-[32px] px-2.5 rounded-xl bg-white hover:bg-emerald-50 border border-slate-300 text-[#114037] text-[11px] font-extrabold inline-flex items-center gap-1 cursor-pointer">
-                  <FilePlus2 className="w-3.5 h-3.5 text-[#3CA64C]" /><span>Nova Ficha</span>
-                </button>
-              )}
-            </div>
-          )}
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          {[
-            { mode: 'CALIBRATION_AGRONOMIC' as const, label: 'PDF Calibração Agronómica' },
-            { mode: 'ISO_16122_INSPECTION' as const, label: 'PDF Inspeção ISO 16122' }
-          ].map((btn) => {
-            const busy = isGeneratingPdf && selectedPdfMode === btn.mode;
-            return (
-              <button key={btn.mode} type="button" disabled={isGeneratingPdf} onClick={() => onSelectPdfPreview(btn.mode)}
-                className={`min-h-[44px] px-3.5 rounded-2xl border text-xs font-extrabold flex items-center gap-2 cursor-pointer touch-target disabled:opacity-60 ${selectedPdfMode === btn.mode ? 'border-[#114037] bg-emerald-50 text-[#114037]' : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100'}`}>
-                <FileText className="w-4 h-4 text-[#1D734B]" />
-                <span>{busy ? 'A gerar PDF…' : btn.label}</span>
-                {!isPro && <span className="px-1.5 py-0.5 rounded-md bg-[#114037] text-white text-[9px] font-black uppercase">Pro</span>}
-              </button>
-            );
-          })}
         </div>
       </div>
     </div>

@@ -2,16 +2,9 @@
 // Estado de formulário completo do perfil Cultura (v11) com mapeamento seguro (<= 200 LOC).
 
 import type {
-  CanopyDensityTierId,
-  CanopyThicknessTierId,
-  Culture2DTargetMode,
-  Culture3DConductionMode,
-  Culture3DGroundCoverMode,
-  CultureGeometryMode,
-  CultureMomentMeasurementSource,
-  CultureWindbreakBarrier,
-  ProfileCropMoment,
-  ProfileCulture
+  CanopyDensityTierId, CanopyThicknessTierId, Culture2DTargetMode, Culture3DConductionMode,
+  Culture3DGroundCoverMode, CultureGeometryMode, CultureMomentMeasurementSource,
+  CultureSubBlock, CultureWindbreakBarrier, ProfileCropMoment, ProfileCulture
 } from '../../../db/types.ts';
 import { isChronologicallyLatest, todayIsoCivil } from './cultureDateUtils.ts';
 import { CULTURE_CATALOG_OPTIONS } from '../data/cultureCatalogData.ts';
@@ -70,6 +63,15 @@ export interface CultureV11FormState {
   sensitiveZoneDistanceM: string;
   rowAzimuthDeg: string;
   parcelSlopePct: string;
+  numeroParcelarioIsip: string;
+  distanciaLinhasAguaM: string;
+  distanciaHabitacoesM: string;
+  distanciaApiariosM: string;
+  redeNatura2000: boolean;
+  boundaryGeoJson: string;
+  subBlocks: CultureSubBlock[];
+  latitude?: number;
+  longitude?: number;
 }
 
 export function createInitialCultureForm(): CultureV11FormState {
@@ -79,7 +81,9 @@ export function createInitialCultureForm(): CultureV11FormState {
     countryCode: 'PT', adminRegion: '', municipality: '', parish: '', notes: '',
     geometryMode: '3D', cropHeight2dCm: '', groundCover2dPct: '', applicationTarget2d: '', referenceVolume2dLha: '',
     interrowCover3d: '', conductionMode3d: '', cleanTrunkHeightM: '',
-    windbreakBarrier: '', sensitiveZoneDistanceM: '', rowAzimuthDeg: '', parcelSlopePct: ''
+    windbreakBarrier: '', sensitiveZoneDistanceM: '', rowAzimuthDeg: '', parcelSlopePct: '',
+    numeroParcelarioIsip: '', distanciaLinhasAguaM: '', distanciaHabitacoesM: '', distanciaApiariosM: '',
+    redeNatura2000: false, boundaryGeoJson: '', subBlocks: []
   };
 }
 
@@ -148,7 +152,16 @@ export function mapCultureToFormState(c: ProfileCulture): CultureV11FormState {
     windbreakBarrier: c.windbreak_barrier || '',
     sensitiveZoneDistanceM: formatNumField(c.sensitive_zone_distance_m),
     rowAzimuthDeg: formatNumField(c.row_azimuth_deg),
-    parcelSlopePct: formatNumField(c.parcel_slope_pct)
+    parcelSlopePct: formatNumField(c.parcel_slope_pct),
+    numeroParcelarioIsip: c.numeroParcelarioIsip || '',
+    distanciaLinhasAguaM: formatNumField(c.distanciaLinhasAguaM),
+    distanciaHabitacoesM: formatNumField(c.distanciaHabitacoesM),
+    distanciaApiariosM: formatNumField(c.distanciaApiariosM),
+    redeNatura2000: Boolean(c.redeNatura2000),
+    boundaryGeoJson: c.boundaryGeoJson || '',
+    subBlocks: c.subBlocks ? [...c.subBlocks] : [],
+    latitude: c.latitude,
+    longitude: c.longitude
   };
 }
 

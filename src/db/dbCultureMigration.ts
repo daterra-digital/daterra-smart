@@ -33,6 +33,27 @@ export const V13_STORES = {
   equipments: 'id, userId, type, name, lastUpdatedAt'
 };
 
+export const V14_STORES = {
+  ...V13_STORES,
+  field_inspections: '++id, uid, cropId, createdAt, category, syncStatus'
+};
+
+export const V15_STORES = {
+  ...V14_STORES,
+  field_map_features: '++id, uid, cropId, type, createdAt'
+};
+
+export const V16_STORES = {
+  ...V15_STORES,
+  application_efficiency_tests: '++id, uid, cropId, equipmentId, createdAt, origemLeitura',
+  cultural_operation_drafts: '++id, uid, cropId, campanha, updatedAt'
+};
+
+export const V17_STORES = {
+  ...V16_STORES,
+  compliance_reports: '++id, uid, reportRef, planTier, finality, moment, nif, cropId, equipmentId, issuedAt, revisionCount, status'
+};
+
 
 /**
  * Migração conservadora Dexie v10 -> v11:

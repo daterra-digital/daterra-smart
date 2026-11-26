@@ -35,7 +35,7 @@ export const GEOMETRY_MODE_OPTIONS: CatalogSelectOption[] = [
 
 export const TARGET_2D_OPTIONS: CatalogSelectOption[] = [
   { id: 'solo_pre_emergencia', label: 'Solo / Pré-emergência' },
-  { id: 'folha_dossel', label: 'Folha / Dossel' }
+  { id: 'folha_dossel', label: 'Folha / Copa' }
 ];
 
 export const INTERROW_3D_OPTIONS: CatalogSelectOption[] = [

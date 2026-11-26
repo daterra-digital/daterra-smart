@@ -10,6 +10,10 @@ export const UAV_NOZZLE_MODES = ['HYDRAULIC', 'ROTARY_CDA'] as const;
 export const UavNozzleModeSchema = z.enum(UAV_NOZZLE_MODES);
 export type UavNozzleMode = z.infer<typeof UavNozzleModeSchema>;
 
+export const ATOMIZATION_TYPES = ['hydraulic', 'centrifugal_cda'] as const;
+export const AtomizationTypeSchema = z.enum(ATOMIZATION_TYPES);
+export type AtomizationType = z.infer<typeof AtomizationTypeSchema>;
+
 export const TUNNEL_ORIENTATIONS = ['OUTER', 'INNER', 'BOTH'] as const;
 export const TunnelOrientationSchema = z.enum(TUNNEL_ORIENTATIONS);
 export type TunnelOrientation = z.infer<typeof TunnelOrientationSchema>;
@@ -66,7 +70,8 @@ export const NozzleProfileSchema = z.object({
   equipmentType: EquipmentTypeSchema,
   equipmentId: z.optional(z.string()),
   equipmentName: z.optional(z.string()),
-  referencePressureBar: z.number().check(z.gt(0)),
+  atomizationType: z.optional(AtomizationTypeSchema),
+  referencePressureBar: z.number().check(z.gte(0)),
   airAssisted: z.optional(z.boolean()),
   boomDirection: z.optional(NozzleBoomDirectionSchema),
   boomSectors: z.optional(z.number().check(z.int(), z.gte(1), z.lte(12))),
@@ -77,8 +82,16 @@ export const NozzleProfileSchema = z.object({
   pneumaticNozzlesPerArm: z.optional(z.number().check(z.int(), z.gte(1), z.lte(6))),
   cannonDeflectorCount: z.optional(z.number().check(z.int(), z.gte(0), z.lte(6))),
   uavMode: z.optional(UavNozzleModeSchema),
-  uavRotaryRpm: z.optional(z.number().check(z.gte(0))),
-  uavTargetDv50Um: z.optional(z.number().check(z.gte(0))),
+  uavRotaryRpm: z.optional(z.number().check(z.gte(0), z.lte(25000))),
+  uavTargetDv50Um: z.optional(z.number().check(z.gte(0), z.lte(1000))),
+  rotorRpm: z.optional(z.number().check(z.gte(0), z.lte(25000))),
+  targetVmdUm: z.optional(z.number().check(z.gte(0), z.lte(1000))),
+  nominalDv10Um: z.optional(z.number().check(z.gte(0), z.lte(1000))),
+  nominalDv90Um: z.optional(z.number().check(z.gte(0), z.lte(2000))),
+  pumpFlowRateLMin: z.optional(z.number().check(z.gte(0), z.lte(100))),
+  activeAtomizersCount: z.optional(z.number().check(z.int(), z.gte(1), z.lte(16))),
+  recommendedFlightSpeedMs: z.optional(z.number().check(z.gte(0), z.lte(30))),
+  recommendedSwathWidthM: z.optional(z.number().check(z.gte(0), z.lte(30))),
   slots: z.array(NozzleSlotConfigSchema).check(z.minLength(1)),
   totalActiveFlowLMin: z.number().check(z.gte(0)),
   activeSlotsCount: z.number().check(z.int(), z.gte(0)),
@@ -86,4 +99,15 @@ export const NozzleProfileSchema = z.object({
   updatedAt: z.string()
 });
 export type NozzleProfile = z.infer<typeof NozzleProfileSchema>;
+
+/** Resolve a tecnologia de atomização com retrocompatibilidade total ('hydraulic' por defeito). */
+export function resolveNozzleAtomizationType(
+  profile?: Pick<NozzleProfile, 'atomizationType' | 'uavMode'> | null
+): AtomizationType {
+  if (profile?.atomizationType === 'centrifugal_cda' || profile?.uavMode === 'ROTARY_CDA') {
+    return 'centrifugal_cda';
+  }
+  return 'hydraulic';
+}
+
 export { EQUIPMENT_TYPES, type EquipmentType };
