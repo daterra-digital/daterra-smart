@@ -15,7 +15,10 @@ build
 .env.development.local
 .env.test.local
 .env.production.local
+functions/.env
+functions/.env.*
 !.env.example
+!functions/.env.example
 
 # Logs
 logs
@@ -67,4 +70,23 @@ __pycache__/
 venv/
 ENV/
 env/
+
+# Sistema Operativo (Windows & macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Firebase & Supabase (Caches e Logs Locais)
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+supabase/.temp/
+
 
