@@ -1,0 +1,11 @@
+{
+  "daterra-session-prep": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ../scripts/session-inactivity-hook.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}
