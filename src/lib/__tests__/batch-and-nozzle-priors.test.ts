@@ -88,10 +88,14 @@ describe('Etapa 5B — Esquema 2D, Importação em Lote, Priors de Bicos & Granu
 
   it('2. Priors hidráulicos Albuz ATR ajustam Dv50 por pressão/ventilador e filtro rejeita riscos lineares', () => {
     const profile: NozzleProfile = {
-      id: 'np-atr', name: 'Albuz ATR Amarelo', category: 'pulverizador',
-      referencePressureBar: 10, totalActiveFlowLMin: 14.5, totalActiveCount: 12,
-      slots: [{ position: 1, brand: 'Albuz', model: 'ATR', color: 'Amarelo', referenceFlowLMin: 1.2, referencePressureBar: 10, isActive: true }],
-      createdAt: '2026-11-26T00:00:00Z', updatedAt: '2026-11-26T00:00:00Z'
+      id: '11111111-1111-4111-8111-111111111111', name: 'Albuz ATR Amarelo', equipmentType: '3D_AXIAL',
+      referencePressureBar: 10, totalActiveFlowLMin: 14.5, activeSlotsCount: 12, totalSlotsCount: 12,
+      slots: [{
+        slotIndex: 0, slotLabel: 'Pos. 1', isActive: true, nozzleId: 'atr-amarelo',
+        brand: 'Albuz', model: 'ATR', color: 'Amarelo', referencePressureBar: 10,
+        nominalFlowLMin: 1.2, flowAtPressureLMin: 1.2
+      }],
+      updatedAt: '2026-11-26T00:00:00Z'
     };
     const ref = resolveNozzleReferenceFromProfile(profile);
     assert.equal(ref.dv50Um, 155);
@@ -117,8 +121,8 @@ describe('Etapa 5B — Esquema 2D, Importação em Lote, Priors de Bicos & Granu
   it('3. Anexo Analítico PDF inclui síntese 01..12, Dv10/Dv50/Dv90, Amplitude Relativa e Simetria', async () => {
     const input = buildCompliancePdfInput({
       reportRef: 'DT-2026-5B01', issuedAt: new Date('2026-11-26T10:00:00Z'), isDraft: false,
-      versionLabel: 'Original', hashSha256: 'abc123', finality: 'auditoria_interna',
-      identityLock: { nif: '501234567', entityName: 'Quinta Teste', parcelId: '1', parcelName: 'Vinha Norte', equipmentId: 'eq1', equipmentName: 'Atomizador', serialOrPlate: 'AT-01' },
+      versionLabel: 'Original', hashSha256: 'abc123', finality: 'globalgap',
+      identityLock: { nif: '501234567', entityName: 'Quinta Teste', cropId: '1', parcelarioIsip: '', equipmentId: 'eq1', serialOrPlate: 'AT-01', finality: 'globalgap' },
       selectedSections: ['identificacao_entidade', 'eficiencia_aplicacao'], includeAnalyticalAnnex: true,
       customBrandingEnabled: false, profile: { company_name: 'Quinta Teste', nif: '501234567' },
       culture: null, equipment: null, calibration: null, inspections: [], mapFeatures: [], operationDrafts: [],

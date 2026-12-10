@@ -96,7 +96,7 @@ export const ApplicationEfficiencyModal: React.FC<ApplicationEfficiencyModalProp
 
         <div className="p-4 bg-slate-50 border-t border-slate-200 flex items-center justify-end gap-2.5">
           <button type="button" onClick={onClose} className="min-h-[48px] px-4 rounded-2xl bg-white border border-slate-300 text-slate-700 font-bold text-xs cursor-pointer touch-target">Cancelar</button>
-          <button type="button" disabled={vm.isSaving || vm.isBatchRunning} onClick={vm.handleSave} className="min-h-[48px] px-5 rounded-2xl bg-[#3CA64C] hover:bg-[#329040] text-white font-black text-xs cursor-pointer touch-target disabled:opacity-50">{vm.isSaving ? 'A guardar…' : 'Guardar Ensaio'}</button>
+          <button type="button" disabled={vm.isSaving || vm.isBatchRunning} onClick={() => { void vm.handleSave(); }} className="min-h-[48px] px-5 rounded-2xl bg-[#3CA64C] hover:bg-[#329040] text-white font-black text-xs cursor-pointer touch-target disabled:opacity-50">{vm.isSaving ? 'A guardar…' : 'Guardar Ensaio'}</button>
         </div>
       </div>
 

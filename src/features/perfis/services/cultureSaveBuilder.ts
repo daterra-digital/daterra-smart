@@ -18,7 +18,7 @@ export function resolveCultureEditorMeta(
   editingMomentId?: number,
   observedAt?: string | null
 ): { title: string; subtitle: string; submitLabel: string } {
-  const name = parcelName.trim() || 'Nova Parcela';
+  const name = (parcelName ?? '').trim() || 'Nova Parcela';
   if (card === 'parcel_core' || card === 'parcel_data' || card === 'parcel_location') {
     return {
       title: editingCultureId ? `A editar: Dados e localização da parcela · ${name}` : 'Nova Cultura — Dados e localização da parcela',
@@ -52,6 +52,8 @@ export interface CultureSaveBuildResult {
   needsMomentEditor: boolean;
 }
 
+const trimStr = (v?: string | null): string => (typeof v === 'string' ? v.trim() : '');
+
 function parseBoundedNum(raw: string | undefined, key: string, label: string, min: number, max: number, errs: Record<string, string>): number | undefined {
   const t = (raw ?? '').trim();
   if (!t) return undefined;
@@ -65,8 +67,8 @@ function parseBoundedNum(raw: string | undefined, key: string, label: string, mi
 
 export function buildCultureSave({ form, momentDraft, momentEditorOpen, dateValid }: CultureSaveInput): CultureSaveBuildResult {
   const errs: Record<string, string> = {};
-  if (!form.cropLabel.trim()) errs.cropType = 'Selecione a cultura.';
-  if (!form.name.trim()) errs.name = 'Indique o nome da parcela.';
+  if (!trimStr(form.cropLabel)) errs.cropType = 'Selecione a cultura.';
+  if (!trimStr(form.name)) errs.name = 'Indique o nome da parcela.';
   const areaHa = parseOptionalPositiveNum(form.area, 'area', 'Área (ha)', errs);
   const rowDistanceM = parseOptionalPositiveNum(form.rowDistance, 'rowDistance', 'Distância entrelinha (m)', errs);
   const canopyHeightM = parseOptionalPositiveNum(momentDraft.canopyHeight, 'canopyHeight', 'Altura da vegetação (m)', errs);
@@ -91,7 +93,7 @@ export function buildCultureSave({ form, momentDraft, momentEditorOpen, dateVali
     needsMomentEditor = true;
     errs.stage = 'Para guardar medições da vegetação, selecione o estádio fenológico no momento da cultura.';
   } else if (momentEditorOpen) {
-    if (!momentDraft.stageLabel.trim()) errs.stage = 'Selecione o estádio fenológico do momento.';
+    if (!trimStr(momentDraft.stageLabel)) errs.stage = 'Selecione o estádio fenológico do momento.';
     if (!dateValid || (momentDraft.observedAt !== null && !isValidIsoCivilDate(momentDraft.observedAt)) || (!momentDraft.editingMomentId && !momentDraft.observedAt)) {
       errs.observedAt = 'Indique uma data válida no formato DD-MM-AAAA.';
     }
@@ -99,7 +101,7 @@ export function buildCultureSave({ form, momentDraft, momentEditorOpen, dateVali
   if (Object.keys(errs).length > 0) return { errors: errs, needsMomentEditor };
 
   const hasPendingCustomOption = [form.cropKey, form.varietyOptionId, form.installationOptionId, form.conductionOptionId, momentDraft.stageOptionId]
-    .some((id) => id.startsWith('loc-'));
+    .some((id) => typeof id === 'string' && id.startsWith('loc-'));
   const geoMode = form.geometryMode ?? '3D';
 
   return {
@@ -108,12 +110,12 @@ export function buildCultureSave({ form, momentDraft, momentEditorOpen, dateVali
     params: {
       cultureId: form.editingCultureId,
       culturePayload: {
-        name: form.name.trim(), crop_type: form.cropLabel.trim(), culture_key: form.cropKey || undefined, area_ha: areaHa,
-        season_label: form.seasonLabel.trim() || undefined, variety: form.varietyLabel.trim() || undefined, variety_option_id: form.varietyOptionId || undefined,
-        installation_system: form.installationLabel.trim() || undefined, installation_option_id: form.installationOptionId || undefined,
-        training_system: form.conductionLabel.trim() || undefined, conduction_option_id: form.conductionOptionId || undefined,
-        row_distance_m: rowDistanceM, country_code: form.countryCode || undefined, admin_region: form.adminRegion.trim() || undefined,
-        municipality: form.municipality.trim() || undefined, parish: form.parish.trim() || undefined, location: formatCultureLocationSummary(form), notes: form.notes.trim() || undefined,
+        name: trimStr(form.name), crop_type: trimStr(form.cropLabel), culture_key: form.cropKey || undefined, area_ha: areaHa,
+        season_label: trimStr(form.seasonLabel) || undefined, variety: trimStr(form.varietyLabel) || undefined, variety_option_id: form.varietyOptionId || undefined,
+        installation_system: trimStr(form.installationLabel) || undefined, installation_option_id: form.installationOptionId || undefined,
+        training_system: trimStr(form.conductionLabel) || undefined, conduction_option_id: form.conductionOptionId || undefined,
+        row_distance_m: rowDistanceM, country_code: form.countryCode || undefined, admin_region: trimStr(form.adminRegion) || undefined,
+        municipality: trimStr(form.municipality) || undefined, parish: trimStr(form.parish) || undefined, location: formatCultureLocationSummary(form), notes: trimStr(form.notes) || undefined,
         geometry_mode: geoMode,
         crop_height_2d_cm: geoMode === '2D' ? cropHeight2dCm : undefined,
         ground_cover_2d_pct: geoMode === '2D' ? groundCover2dPct : undefined,
@@ -126,19 +128,19 @@ export function buildCultureSave({ form, momentDraft, momentEditorOpen, dateVali
         sensitive_zone_distance_m: sensitiveZoneDistanceM,
         row_azimuth_deg: rowAzimuthDeg,
         parcel_slope_pct: parcelSlopePct,
-        numeroParcelarioIsip: form.numeroParcelarioIsip.trim() || undefined,
+        numeroParcelarioIsip: trimStr(form.numeroParcelarioIsip) || undefined,
         distanciaLinhasAguaM,
         distanciaHabitacoesM,
         distanciaApiariosM,
         redeNatura2000: form.redeNatura2000 ? true : undefined,
-        boundaryGeoJson: form.boundaryGeoJson.trim() || undefined,
-        subBlocks: form.subBlocks.length > 0 ? form.subBlocks : undefined,
+        boundaryGeoJson: trimStr(form.boundaryGeoJson) || undefined,
+        subBlocks: form.subBlocks?.length ? form.subBlocks : undefined,
         latitude: form.latitude,
         longitude: form.longitude
       },
       momentInput: momentEditorOpen ? {
         momentId: momentDraft.editingMomentId, observedAt: momentDraft.observedAt, stageOptionId: momentDraft.stageOptionId || undefined,
-        stageLabel: momentDraft.stageLabel.trim(), stageCode: momentDraft.stageCode || undefined, canopyHeightM, canopyWidthM,
+        stageLabel: trimStr(momentDraft.stageLabel), stageCode: momentDraft.stageCode || undefined, canopyHeightM, canopyWidthM,
         thicknessTierManual: momentDraft.thicknessTierManual, densityTier: momentDraft.densityTier, lai,
         measurementSource: momentDraft.measurementSource, copiedFromMomentId: momentDraft.copiedFromMomentId, revisionReason: momentDraft.revisionReason
       } : undefined,

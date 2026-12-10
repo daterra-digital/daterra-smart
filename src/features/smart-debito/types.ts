@@ -164,6 +164,7 @@ export interface EnsaioParseResult {
 export interface CoBrandingConfig {
   isEnabled: boolean;
   companyName: string;
+  technicianName?: string;
   logoUrl: string | null;
   address: string;
   postalCode: string;

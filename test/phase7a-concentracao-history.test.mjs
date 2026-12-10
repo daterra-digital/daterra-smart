@@ -176,7 +176,7 @@ describe('Fase 7A: Migração do Histórico da Calculadora de Concentração par
     const toolsViewCode = fs.readFileSync(
       path.resolve('src/views/ToolsView.tsx'),
       'utf8'
-    );
+    ).replace(/\r\n/g, '\n');
     // Verifica que o bloco calc_concentracao não tem onSaveCalculation que grave na tabela legada
     assert.ok(!toolsViewCode.includes("currentViewTool === 'calc_concentracao'\n    return (\n      <UniversalCalculatorTemplate\n        definition={concentracaoCalculatorConfig}\n        onBack={handleBackToCatalog}\n        saveButtonLabel="));
     assert.ok(toolsViewCode.includes("if (currentViewTool === 'calc_concentracao') {\n    return (\n      <UniversalCalculatorTemplate\n        definition={concentracaoCalculatorConfig}\n        onBack={handleBackToCatalog}\n      />\n    );"));
@@ -442,7 +442,7 @@ describe('Fase 7A: Migração do Histórico da Calculadora de Concentração par
     const toolsViewCode = fs.readFileSync(
       path.resolve('src/views/ToolsView.tsx'),
       'utf8'
-    );
+    ).replace(/\r\n/g, '\n');
     assert.ok(toolsViewCode.includes("currentViewTool === 'calc_area_parede_foliar'"));
   });
 

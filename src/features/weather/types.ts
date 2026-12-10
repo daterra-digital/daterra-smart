@@ -1,5 +1,7 @@
 // src/features/weather/types.ts
 
+export type { WeatherLocation } from './weatherService.ts';
+
 export type SprayDecisionLevel = 'optimal' | 'marginal' | 'unfavorable';
 
 export interface SprayEvaluation {

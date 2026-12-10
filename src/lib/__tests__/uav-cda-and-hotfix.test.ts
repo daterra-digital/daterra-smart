@@ -101,7 +101,7 @@ describe('Hotfix + Etapa 5C — Crash TypeError, Perfis CDA vs. Hidráulicos & T
     const pdfInput = buildCompliancePdfInput({
       reportRef: 'DT-2026-5C01', issuedAt: new Date('2026-11-26T12:00:00Z'), isDraft: false,
       versionLabel: 'Original', hashSha256: 'hash5c', finality: 'anac_uas',
-      identityLock: { nif: '501234567', entityName: 'AeroAgro Lda', parcelId: '1', parcelName: 'Olival Sul', equipmentId: 'uav1', equipmentName: 'Drone T50', serialOrPlate: 'PT-UAS-01' },
+      identityLock: { nif: '501234567', entityName: 'AeroAgro Lda', cropId: '1', parcelarioIsip: '', equipmentId: 'uav1', serialOrPlate: 'PT-UAS-01', finality: 'anac_uas' },
       selectedSections: ['identificacao_entidade', 'eficiencia_aplicacao'], includeAnalyticalAnnex: true,
       customBrandingEnabled: false, profile: { company_name: 'AeroAgro Lda', nif: '501234567' },
       culture: null, equipment: null, calibration: null, inspections: [], mapFeatures: [], operationDrafts: [],

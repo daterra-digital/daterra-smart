@@ -95,8 +95,8 @@ describe('Equipamentos (Bloco 1) — Motor Matemático Puro, Schema Zod & Migra�
     assert.ok(sumWithAir.includes('Manga de Ar (14000 m³/h), Cortina: +15° (Frente — penetração)') && !sumWithAir.includes('Ótimo'));
   });
 
-  it('5. Migra Dexie v11 -> v13 preservando intactas as tabelas existentes e indexando equipments', async () => {
-    assert.equal(db.verno, 13);
+  it('5. Migra Dexie v11 -> v17 preservando intactas as tabelas existentes e indexando equipments', async () => {
+    assert.equal(db.verno, 17);
     assert.equal(V12_STORES.equipments, 'id, type, name, lastUpdatedAt');
 
     const dbName = `DaterraEquipV12_${Date.now()}`;
@@ -114,7 +114,7 @@ describe('Equipamentos (Bloco 1) — Motor Matemático Puro, Schema Zod & Migra�
 
     const v12Db = new DaterraDatabase(dbName);
     await v12Db.open();
-    assert.equal(v12Db.verno, 13);
+    assert.equal(v12Db.verno, 17);
 
     const preservedCulture = await v12Db.profiles_cultures.get(Number(cultureId));
     assert.equal(preservedCulture?.name, 'Vinha Preservar');

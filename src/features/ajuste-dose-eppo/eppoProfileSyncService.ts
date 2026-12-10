@@ -132,7 +132,8 @@ export async function syncCultureTelemetryToProfile(
     if (isNew && typeof db.profiles_cultures.delete === 'function') {
       await db.profiles_cultures.delete(resolvedId).catch(() => {});
     } else if (existingSnapshot) {
-      await db.profiles_cultures.update(resolvedId, existingSnapshot).catch(() => {});
+      const { last_lwa_m2_ha, last_trv_m3_ha, last_calculated_at, last_phenological_stage, canopy_height_m, row_distance_m, canopy_width_m, training_system } = existingSnapshot;
+      await db.profiles_cultures.update(resolvedId, { last_lwa_m2_ha, last_trv_m3_ha, last_calculated_at, last_phenological_stage, canopy_height_m, row_distance_m, canopy_width_m, training_system }).catch(() => {});
     }
     throw err;
   }

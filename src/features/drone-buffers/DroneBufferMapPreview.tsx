@@ -11,11 +11,12 @@ interface DroneBufferMapPreviewProps {
   initialCenter: { longitude: number; latitude: number; zoom: number; label: string };
 }
 
-function toPolygonFeatureCollection(ring: ReadonlyArray<readonly [number, number]> | null) {
-  if (!ring || ring.length < 4) return { type: 'FeatureCollection' as const, features: [] };
+function toPolygonFeatureCollection(ring: ReadonlyArray<readonly [number, number]> | null): GeoJSON.FeatureCollection<GeoJSON.Polygon> {
+  if (!ring || ring.length < 4) return { type: 'FeatureCollection', features: [] };
+  const mutableRing: Array<[number, number]> = ring.map(([lon, lat]) => [lon, lat]);
   return {
-    type: 'FeatureCollection' as const,
-    features: [{ type: 'Feature' as const, properties: {}, geometry: { type: 'Polygon' as const, coordinates: [ring] } }]
+    type: 'FeatureCollection',
+    features: [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [mutableRing] } }]
   };
 }
 

@@ -42,7 +42,7 @@ describe('Etapa 6A — Geometria Parcela EPSG:3763, Evolução Plurianual, 4 Tab
 
     // Propagação para Limites Operacionais (EPSG:3763 buffers)
     const buf = computeDroneBuffers(restored, 10, 'Vinha da Encosta');
-    assert.ok(buf.parcelAreaHa > 0.8 && buf.outerBufferAreaHa > buf.parcelAreaHa);
+    assert.ok(buf !== null && buf.parcelAreaHa > 0.8 && buf.outerBufferAreaHa > buf.parcelAreaHa);
 
     // Modo Rápido (Sem Perfil): importação direta de GeoJSON
     const quick = parseKmlOrGeoJsonBoundary(geoJson, 'parcela_rapida.geojson');

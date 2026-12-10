@@ -46,7 +46,8 @@ export async function loadMapLibreWithWorker() {
     import('maplibre-gl'),
     import('maplibre-gl/dist/maplibre-gl.css')
   ]);
-  const maplibregl = mod.default ?? mod;
+  const modWithDefault = mod as typeof mod & { default?: typeof mod };
+  const maplibregl = modWithDefault.default ?? mod;
   if (typeof maplibregl.setWorkerUrl === 'function' && typeof workerMod?.default === 'string') {
     maplibregl.setWorkerUrl(workerMod.default);
   }
